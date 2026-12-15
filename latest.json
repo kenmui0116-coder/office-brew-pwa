@@ -1,0 +1,261 @@
+{
+  "vocabDay": {
+    "day": 15,
+    "packId": "day-15",
+    "category": "談判報價",
+    "title": "報價與議價技巧",
+    "subtitle": "傾價錢唔傷和氣必備 10 詞",
+    "icon": "💼",
+    "words": [
+      {
+        "id": "v15-01",
+        "rarity": "R",
+        "word": "quote",
+        "pos": "n. / v.",
+        "phonetic": "/kwəʊt/",
+        "zhMeaning": "報價單、報價",
+        "cantoneseVibe": "「問供應商攞報價單，講 send over a quote 最自然！」",
+        "exampleEn": "Could you send over an updated quote by Thursday?",
+        "exampleZh": "可唔可以喺星期四前發一份最新報價單過嚟？"
+      },
+      {
+        "id": "v15-02",
+        "rarity": "R",
+        "word": "budget cap",
+        "pos": "n. phr.",
+        "phonetic": "/ˈbʌdʒ.ɪt kæp/",
+        "zhMeaning": "預算上限",
+        "cantoneseVibe": "「講明公司嘅 budget cap，等對方識做唔好開天殺價！」",
+        "exampleEn": "Our annual budget cap for this software is HKD 80,000.",
+        "exampleZh": "我哋呢套軟件嘅全年預算上限係港幣八萬。"
+      },
+      {
+        "id": "v15-03",
+        "rarity": "R",
+        "word": "breakdown",
+        "pos": "n.",
+        "phonetic": "/ˈbreɪk.daʊn/",
+        "zhMeaning": "費用明細、細項分拆",
+        "cantoneseVibe": "「對方報個總數嚇死人？叫佢比個 cost breakdown 睇清楚！」",
+        "exampleEn": "Could you share an itemized cost breakdown for the production?",
+        "exampleZh": "可唔可以提供製作費用嘅逐項明細？"
+      },
+      {
+        "id": "v15-04",
+        "rarity": "R",
+        "word": "retainer",
+        "pos": "n.",
+        "phonetic": "/rɪˈteɪ.nər/",
+        "zhMeaning": "長期月費合約、顧問費",
+        "cantoneseVibe": "「同 Agency 簽長期合作叫 monthly retainer，通常可以傾平啲！」",
+        "exampleEn": "We're open to a 12-month retainer if the monthly fee drops 10%.",
+        "exampleZh": "如果月費減一成，我哋好樂意簽十二個月長期合約。"
+      },
+      {
+        "id": "v15-05",
+        "rarity": "R",
+        "word": "renewal",
+        "pos": "n.",
+        "phonetic": "/rɪˈnjuː.əl/",
+        "zhMeaning": "續約、續期",
+        "cantoneseVibe": "「就快到期續約？續約前一個月係講價最好時機！」",
+        "exampleEn": "Ahead of our Q2 renewal, let's review the active user seats.",
+        "exampleZh": "喺第二季續約之前，我哋先覆核一下實際活躍帳號數目。"
+      },
+      {
+        "id": "v15-06",
+        "rarity": "R",
+        "word": "tier",
+        "pos": "n.",
+        "phonetic": "/tɪər/",
+        "zhMeaning": "收費等級、方案級別",
+        "cantoneseVibe": "「SaaS 或供應商報價成日分唔同 pricing tiers！」",
+        "exampleEn": "Which pricing tier includes priority phone support?",
+        "exampleZh": "邊一個收費方案先包優先電話支援？"
+      },
+      {
+        "id": "v15-07",
+        "rarity": "SR",
+        "word": "itemized",
+        "pos": "adj.",
+        "phonetic": "/ˈaɪ.tə.maɪzd/",
+        "zhMeaning": "逐項列明的",
+        "cantoneseVibe": "「叫財務或 Vendor 出 itemized quote，避免隱藏收費！」",
+        "exampleEn": "Finance requires an itemized invoice before releasing payment.",
+        "exampleZh": "財務部批款前需要一張逐項列明明細嘅發票。"
+      },
+      {
+        "id": "v15-08",
+        "rarity": "SR",
+        "word": "waive",
+        "pos": "v.",
+        "phonetic": "/weɪv/",
+        "zhMeaning": "豁免、免除（手續費／設定費）",
+        "cantoneseVibe": "「減唔到月費？問佢可唔可以 waive the onboarding fee（免設定費）！」",
+        "exampleEn": "Would you be able to waive the setup fee if we sign this week?",
+        "exampleZh": "如果我哋今個星期簽約，可唔可以豁免一次性設定費？"
+      },
+      {
+        "id": "v15-09",
+        "rarity": "SR",
+        "word": "ballpark figure",
+        "pos": "n. phr.",
+        "phonetic": "/ˈbɔːl.pɑːk ˈfɪɡ.ər/",
+        "zhMeaning": "粗略報價範圍",
+        "cantoneseVibe": "「未正式落單前先問個大約銀碼，方便向老細申請 Budget！」",
+        "exampleEn": "Could you share a ballpark figure before we draft the SOW?",
+        "exampleZh": "喺起草正式工作說明書前可唔可以先比個大概報價範圍？"
+      },
+      {
+        "id": "v15-10",
+        "rarity": "SSR",
+        "word": "wiggle room",
+        "pos": "idiom",
+        "phonetic": "/ˈwɪɡ.əl ruːm/",
+        "zhMeaning": "商量餘地、講價轉圜空間",
+        "cantoneseVibe": "「商務議價神詞！問 'Is there any wiggle room?' 比直接叫減價斯文一百倍！」",
+        "exampleEn": "Is there any wiggle room on pricing if we commit annually?",
+        "exampleZh": "如果我哋承諾簽年約，價錢方面有冇商量空間？"
+      }
+    ]
+  },
+  "sentencePack": {
+    "id": "day-15",
+    "day": 15,
+    "category": "談判報價",
+    "title": "報價與議價技巧",
+    "subtitle": "傾價錢唔傷和氣嘅實戰句",
+    "icon": "💼",
+    "cards": [
+      {
+        "id": "d15-1",
+        "rarity": "R",
+        "category": "談判報價",
+        "phrase": "Could you share an itemized breakdown so we can review it with Finance?",
+        "shortPhrase": "share an itemized breakdown",
+        "zhMeaning": "可唔可以提供逐項明細，方便我哋同財務部一齊審核？",
+        "cantoneseInner": "「條數點計出嚟貴咁多呀？拆細啲比我睇清楚先！」",
+        "tone": "中性專業",
+        "scrambleChunks": ["Could you share", "an itemized breakdown", "so we can review it", "with Finance?"],
+        "tip": "把查數責任溫和交畀「財務部流程（review with Finance）」，供應商唔會覺得你針對佢。",
+        "email": {
+          "subject": "Re: Q2 Campaign Production Quote",
+          "highlightText": "Could you share an itemized breakdown so we can review it with Finance?",
+          "body": "Hi Kevin,\n\nThanks for turning the proposal around so quickly. Could you share an itemized breakdown so we can review it with Finance?\n\nOnce we confirm the line items, we'll aim to wrap up approval by Friday.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d15-2",
+        "rarity": "SR",
+        "category": "談判報價",
+        "phrase": "Would you be open to waiving the setup fee if we sign by Friday?",
+        "shortPhrase": "waiving the setup fee if we sign by Friday",
+        "zhMeaning": "如果我哋星期五前簽約，你方唔方便豁免一次性設定費？",
+        "cantoneseInner": "「我爽快今個星期落實簽約，你免咗我筆開戶費雙贏啦！」",
+        "tone": "溫和",
+        "scrambleChunks": ["Would you be open to", "waiving the setup fee", "if we sign", "by Friday?"],
+        "tip": "談判黃金法則：永遠用「我畀到你嘅好處（快啲簽約）」去換「對方嘅讓步（免設定費）」。",
+        "email": {
+          "subject": "Re: Annual CRM Subscription Renewal",
+          "highlightText": "Would you be open to waiving the setup fee if we sign by Friday?",
+          "body": "Hi Rachel,\n\nThe Pro tier looks like a strong fit for our Macau and HK teams. Would you be open to waiving the setup fee if we sign by Friday?\n\nHappy to jump on a quick call if helpful.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d15-3",
+        "rarity": "SSR",
+        "category": "談判報價",
+        "phrase": "This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?",
+        "shortPhrase": "sits above our cap — any wiggle room?",
+        "zhMeaning": "呢個報價比我哋 Q2 上限高咗少少——如果簽足一年約，有冇商量空間？",
+        "cantoneseInner": "「超出咗我預算少少啦，我同你簽長約，價錢有冇得傾平啲？」",
+        "tone": "堅定企硬",
+        "scrambleChunks": ["This sits slightly above", "our Q2 cap —", "is there any wiggle room", "if we commit to", "a 12-month term?"],
+        "tip": "用 'sits slightly above our cap' 代替 'too expensive'，完全客觀唔傷和氣，成功率極高！",
+        "email": {
+          "subject": "Re: Creative Agency Retainer Proposal",
+          "highlightText": "This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?",
+          "body": "Hi David,\n\nWe really loved the creative direction your team pitched. This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?\n\nLooking forward to finding a structure that works for both sides.\n\nWarm regards,\nAlex"
+        }
+      }
+    ]
+  },
+  "sweeper": [
+    {
+      "id": "sw-33",
+      "sentence": "Your quote is way too expensive. Give us 20% off.",
+      "isSafe": false,
+      "category": "談判報價",
+      "verdictTag": "壓價太衝易談崩",
+      "cantoneseExplain": "直接貶低對方貴兼命令減兩成，供應商好易企硬或者偷工減料。",
+      "betterAlternative": "This sits slightly above our budget cap — is there any wiggle room if we adjust the scope?"
+    },
+    {
+      "id": "sw-34",
+      "sentence": "Could you share an itemized breakdown so we can align with Finance?",
+      "isSafe": true,
+      "category": "談判報價",
+      "verdictTag": "專業又客觀",
+      "cantoneseExplain": "用財務部審核作為理由要求拆明細，大方得體零火藥味！",
+      "betterAlternative": "順手寫明預計批核時間，對方會更加快覆你。"
+    },
+    {
+      "id": "sw-35",
+      "sentence": "Other vendors are much cheaper than you. Please match their price.",
+      "isSafe": false,
+      "category": "談判報價",
+      "verdictTag": "硬踩對方失大方",
+      "cantoneseExplain": "直接話人哋唔值呢個價容易激嬲合作夥伴，就算勉強接單合作體驗都唔好。",
+      "betterAlternative": "We're comparing two proposals within a tighter budget — would you be open to revisiting the licensing tier?"
+    },
+    {
+      "id": "sw-36",
+      "sentence": "Would you be open to waiving the setup fee if we sign this week?",
+      "isSafe": true,
+      "category": "談判報價",
+      "verdictTag": "雙贏談判神句",
+      "cantoneseExplain": "以「今星期落實簽約」交換豁免設定費，銷售人員最鍾意聽！",
+      "betterAlternative": "月尾或季尾同 SaaS 供應商傾呢招成功率最高！"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-27",
+      "tag": "報價高出預算 15%",
+      "situation": "心儀嘅設計公司報價超出你 Q2 預算 15%，但你真心想搵佢哋做。點寫信議價最穩陣？",
+      "options": [
+        {
+          "text": "We loved your pitch, though this sits slightly above our Q2 cap. Is there any wiggle room if we commit to a 12-month term?",
+          "isCorrect": true,
+          "outcomeTitle": "✅ 成功拎到 12% 折扣兼贏得好感！",
+          "outcomeDetail": "先肯定專業，再用長約換取空間，供應商爽快答應讓步。"
+        },
+        {
+          "text": "Your price is too expensive. Please cut 15% immediately or we will find another agency.",
+          "isCorrect": false,
+          "outcomeTitle": "💀 對方禮貌拒接，你要臨急重搵供應商",
+          "outcomeDetail": "威脅式壓價會嚇走優質合作夥伴。"
+        }
+      ]
+    },
+    {
+      "id": "sc-28",
+      "tag": "報價單得一個總數",
+      "situation": "外判商發咗份報價單，上面只寫咗一句「活動製作費：MOP 80,000」，完全無寫細項。你點問？",
+      "options": [
+        {
+          "text": "Thanks for sending this over! Could you share an itemized breakdown so we can review it smoothly with Finance?",
+          "isCorrect": true,
+          "outcomeTitle": "✅ 半個鐘內收到清清楚楚嘅明細表！",
+          "outcomeDetail": "搬出財務部流程客觀要求拆細項，對方即刻明白兼照做。"
+        },
+        {
+          "text": "Why is it MOP 80,000? Are you overcharging us?",
+          "isCorrect": false,
+          "outcomeTitle": "💀 氣氛即刻變僵，合作未開始就結怨",
+          "outcomeDetail": "未了解細節就質疑對方劏客係商務大忌。"
+        }
+      ]
+    }
+  ]
+}

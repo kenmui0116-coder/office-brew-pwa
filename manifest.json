@@ -1,0 +1,26 @@
+{
+  "name": "Office Brew · 返工嘆英文",
+  "short_name": "Office Brew",
+  "description": "每日 10 連抽辦公室生字盲盒＋45 封實戰 Email 例子庫＋4 款句子小遊戲（支援離線與每日自動同步）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F1E6",
+  "theme_color": "#18795F",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
