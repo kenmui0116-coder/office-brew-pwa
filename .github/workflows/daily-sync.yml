@@ -1,0 +1,38 @@
+name: Daily Sync from Google Sheet & Drive (Office Brew · 返工嘆英文)
+
+on:
+  schedule:
+    # Daily sync at 08:15 (Asia/Macau) -> UTC cron "15 0 * * *"
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-daily-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run zero-secret Sheet & Drive sync
+        run: node scripts/sync-from-sheet.mjs
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "Office Brew · 返工嘆英文 Sync Bot"
+          git config user.email "bot@daily-sync.local"
+          git add data/daily-packs.json
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            DATE_STR=$(TZ="Asia/Macau" date +"%Y.%m.%d")
+            git commit -m "chore(sync): daily sync data (${DATE_STR})"
+            git push
+          fi

@@ -2045,11 +2045,20 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
   </script>
   <script id="ob-app-block">
 /* === js/data-loader.js === */
-/* Data Loader v2: supports external JSON files (static hosting),
-   embedded window.OFFICE_BREW_DATA (Gemini Canvas / single-file HTML),
-   and live Gemini Daily Update JSON packs stored in localStorage. */
+/* Data Loader v3: supports:
+   1. Embedded window.OFFICE_BREW_DATA (instant zero-latency boot & offline fallback)
+   2. Zero-secret Google Sheet -> GitHub Actions synced ./data/daily-packs.json (cache: "no-cache")
+   3. Secondary ./latest.json cloud fallback
+   4. Manual Gemini Daily Update JSON paste/upload stored in localStorage */
 (function (global) {
   const GEMINI_UPDATES_KEY = "office_brew_gemini_updates_v2";
+  const SHEET_SYNC_CACHE_KEY = "office_brew_sheet_sync_v3";
+
+  function parseDayNum(val) {
+    if (typeof val === "number" && !Number.isNaN(val)) return val;
+    const m = String(val || "").match(/\d+/);
+    return m ? Number(m[0]) : 0;
+  }
 
   function getGeminiUpdates() {
     try {
@@ -2070,11 +2079,26 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
     localStorage.removeItem(GEMINI_UPDATES_KEY);
   }
 
+  function getCachedSheetRows() {
+    try {
+      const raw = localStorage.getItem(SHEET_SYNC_CACHE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveCachedSheetRows(rows) {
+    try {
+      localStorage.setItem(SHEET_SYNC_CACHE_KEY, JSON.stringify(rows));
+    } catch (e) {
+      // Ignore storage quota issues
+    }
+  }
+
   function normalizeUpdatePayload(payload, allowEmpty) {
-    // Accepts:
-    // 1. Unified Gemini Daily Update: { vocabDay, sentencePack, sweeper?, scenarios? }
-    // 2. Canvas flat Daily Drop: { day, icon, category, title, subtitle, words, emails, sweeper?, scenarios? }
-    // 3. Array of either format (or empty {} / [] when allowEmpty is true)
     if (!payload || (typeof payload === "object" && !Array.isArray(payload) && Object.keys(payload).length === 0)) {
       if (allowEmpty) return [];
       throw new Error("JSON 內容為空");
@@ -2084,16 +2108,20 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
 
     items.forEach((item) => {
       if (!item || typeof item !== "object") return;
-      if (item.vocabDay || item.sentencePack || item.sweeper || item.scenarios) {
+      if (item.vocabDay || item.sentencePack) {
         normalized.push(item);
-      } else if (Array.isArray(item.words) && Array.isArray(item.emails)) {
-        const dayNum = Number(item.day) || 15;
+      } else if (Array.isArray(item.words) && (Array.isArray(item.emails) || Array.isArray(item.cards))) {
+        const dayNum = parseDayNum(item.day) || 15;
         const pid = item.packId || `day-${String(dayNum).padStart(2, "0")}`;
+        const cat = item.category || "每日更新";
+        const emailList = Array.isArray(item.emails) ? item.emails : item.cards;
         normalized.push({
+          date: item.date || "",
           vocabDay: {
             day: dayNum,
+            date: item.date || "",
             packId: pid,
-            category: item.category || "每日更新",
+            category: cat,
             title: item.title || `Day ${dayNum} 主題`,
             subtitle: item.subtitle || "每日 10 詞辦公室生字",
             icon: item.icon || "✨",
@@ -2102,73 +2130,170 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
           sentencePack: {
             id: pid,
             day: dayNum,
-            category: item.category || "每日更新",
+            date: item.date || "",
+            category: cat,
             title: item.title || `Day ${dayNum} 主題`,
             subtitle: item.subtitle || "實戰 Email 句子",
             icon: item.icon || "✨",
-            cards: item.emails.map((c) => Object.assign({ category: item.category || "每日更新" }, c))
+            cards: emailList.map((c) => Object.assign({ category: cat }, c))
           },
           sweeper: Array.isArray(item.sweeper) ? item.sweeper : [],
           scenarios: Array.isArray(item.scenarios) ? item.scenarios : []
         });
       } else if (Array.isArray(item.words)) {
-        normalized.push({ vocabDay: item });
+        const dayNum = parseDayNum(item.day) || 15;
+        normalized.push({
+          date: item.date || "",
+          vocabDay: Object.assign({}, item, { day: dayNum })
+        });
       } else if (Array.isArray(item.cards)) {
-        normalized.push({ sentencePack: item });
+        const dayNum = parseDayNum(item.day) || 15;
+        normalized.push({
+          date: item.date || "",
+          sentencePack: Object.assign({}, item, { day: dayNum })
+        });
       }
     });
 
     if (normalized.length === 0 && !allowEmpty) {
-      throw new Error("JSON 入面搵唔到 vocabDay（每日 10 生字）或 sentencePack（Email 句子包）欄位");
+      throw new Error("JSON 入面搵唔到 vocabDay（每日 10 生字）或 words / emails 欄位");
     }
     return normalized;
   }
 
-  async function fetchLatestUpdate(currentMaxDay) {
-    // Only attempt network fetch over http/https (skip silently on file://)
+  function mergeUpdatesIntoBase(baseData, updates) {
+    updates.forEach((upd) => {
+      if (upd.vocabDay && Array.isArray(upd.vocabDay.words) && upd.vocabDay.words.length > 0) {
+        const dNum = parseDayNum(upd.vocabDay.day) || baseData.vocab.dailyVocabPacks.length + 1;
+        const pid = upd.vocabDay.packId || `day-${String(dNum).padStart(2, "0")}`;
+        const cleanVp = Object.assign({}, upd.vocabDay, {
+          day: dNum,
+          packId: pid,
+          date: upd.vocabDay.date || upd.date || ""
+        });
+        const idx = baseData.vocab.dailyVocabPacks.findIndex((vp) => vp.day === dNum || vp.packId === pid);
+        if (idx >= 0) baseData.vocab.dailyVocabPacks[idx] = cleanVp;
+        else baseData.vocab.dailyVocabPacks.push(cleanVp);
+      }
+
+      if (upd.sentencePack && Array.isArray(upd.sentencePack.cards) && upd.sentencePack.cards.length > 0) {
+        const dNum = parseDayNum(upd.sentencePack.day) || baseData.packs.dailyPacks.length + 1;
+        const pid = upd.sentencePack.id || `day-${String(dNum).padStart(2, "0")}`;
+        const cleanSp = Object.assign({}, upd.sentencePack, {
+          day: dNum,
+          id: pid,
+          date: upd.sentencePack.date || upd.date || ""
+        });
+        const idx = baseData.packs.dailyPacks.findIndex((sp) => sp.day === dNum || sp.id === pid);
+        if (idx >= 0) baseData.packs.dailyPacks[idx] = cleanSp;
+        else baseData.packs.dailyPacks.push(cleanSp);
+      }
+
+      if (Array.isArray(upd.sweeper)) {
+        const existingSw = new Set(baseData.sweeper.map((s) => s.id));
+        upd.sweeper.forEach((s) => {
+          if (s && s.id && !existingSw.has(s.id)) {
+            baseData.sweeper.push(s);
+            existingSw.add(s.id);
+          }
+        });
+      }
+
+      if (Array.isArray(upd.scenarios)) {
+        const existingSc = new Set(baseData.scenarios.map((s) => s.id));
+        upd.scenarios.forEach((s) => {
+          if (s && s.id && !existingSc.has(s.id)) {
+            baseData.scenarios.push(s);
+            existingSc.add(s.id);
+          }
+        });
+      }
+    });
+  }
+
+  async function fetchCloudSync(currentMaxDay) {
     if (global.location && global.location.protocol === "file:") {
       return { status: "skipped", reason: "file-protocol" };
     }
-    const res = await fetch(`./latest.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!res.ok) return { status: "none", reason: `HTTP ${res.status}` };
-    const payload = await res.json();
-    const normalized = normalizeUpdatePayload(payload, true);
-    if (!normalized.length) return { status: "empty" };
 
-    // Keep only packs whose day is strictly newer than currentMaxDay
-    const newer = normalized.filter((item) => {
-      const vd = item.vocabDay && Number(item.vocabDay.day);
-      const sd = item.sentencePack && Number(item.sentencePack.day);
-      const d = Math.max(vd || 0, sd || 0);
-      return d > currentMaxDay;
-    });
-    if (!newer.length) {
-      return { status: "up-to-date", maxDay: currentMaxDay };
-    }
-
-    const existing = getGeminiUpdates();
-    const existingDays = new Set(
-      existing.map((u) => Math.max((u.vocabDay && Number(u.vocabDay.day)) || 0, (u.sentencePack && Number(u.sentencePack.day)) || 0))
-    );
-    const toAppend = newer.filter((item) => {
-      const d = Math.max((item.vocabDay && Number(item.vocabDay.day)) || 0, (item.sentencePack && Number(item.sentencePack.day)) || 0);
-      return !existingDays.has(d);
-    });
-    if (!toAppend.length) {
-      return { status: "up-to-date", maxDay: currentMaxDay };
-    }
-
-    saveGeminiUpdates(existing.concat(toAppend));
+    let updated = false;
     let latestDay = currentMaxDay;
     let latestTitle = "";
-    toAppend.forEach((item) => {
-      const d = Math.max((item.vocabDay && Number(item.vocabDay.day)) || 0, (item.sentencePack && Number(item.sentencePack.day)) || 0);
-      if (d > latestDay) {
-        latestDay = d;
-        latestTitle = (item.vocabDay && item.vocabDay.title) || (item.sentencePack && item.sentencePack.title) || "";
+    let sourceName = "";
+
+    // 1. Primary: GitHub Actions zero-secret synced Google Sheet JSON (./data/daily-packs.json)
+    try {
+      const sheetRes = await fetch("./data/daily-packs.json", { cache: "no-cache" });
+      if (sheetRes.ok) {
+        const rows = await sheetRes.json();
+        const normalized = normalizeUpdatePayload(rows, true);
+        if (normalized.length > 0) {
+          saveCachedSheetRows(normalized);
+          sourceName = "data/daily-packs.json";
+          normalized.forEach((item) => {
+            const d = Math.max(
+              parseDayNum(item.vocabDay && item.vocabDay.day),
+              parseDayNum(item.sentencePack && item.sentencePack.day)
+            );
+            if (d > latestDay) {
+              latestDay = d;
+              latestTitle = (item.vocabDay && item.vocabDay.title) || (item.sentencePack && item.sentencePack.title) || "";
+              updated = true;
+            }
+          });
+        }
       }
-    });
-    return { status: "updated", addedCount: toAppend.length, latestDay, latestTitle };
+    } catch (e) {
+      // Fall through to secondary latest.json check
+    }
+
+    // 2. Secondary fallback: ./latest.json?t=Date.now()
+    try {
+      const latestRes = await fetch(`./latest.json?t=${Date.now()}`, { cache: "no-store" });
+      if (latestRes.ok) {
+        const payload = await latestRes.json();
+        const normalized = normalizeUpdatePayload(payload, true);
+        const newer = normalized.filter((item) => {
+          const d = Math.max(
+            parseDayNum(item.vocabDay && item.vocabDay.day),
+            parseDayNum(item.sentencePack && item.sentencePack.day)
+          );
+          return d > latestDay;
+        });
+        if (newer.length > 0) {
+          const existing = getGeminiUpdates();
+          const existingDays = new Set(
+            existing.map((u) => Math.max(parseDayNum(u.vocabDay && u.vocabDay.day), parseDayNum(u.sentencePack && u.sentencePack.day)))
+          );
+          const toAppend = newer.filter((item) => {
+            const d = Math.max(parseDayNum(item.vocabDay && item.vocabDay.day), parseDayNum(item.sentencePack && item.sentencePack.day));
+            return !existingDays.has(d);
+          });
+          if (toAppend.length > 0) {
+            saveGeminiUpdates(existing.concat(toAppend));
+            sourceName = sourceName ? `${sourceName} + latest.json` : "latest.json";
+            toAppend.forEach((item) => {
+              const d = Math.max(parseDayNum(item.vocabDay && item.vocabDay.day), parseDayNum(item.sentencePack && item.sentencePack.day));
+              if (d > latestDay) {
+                latestDay = d;
+                latestTitle = (item.vocabDay && item.vocabDay.title) || (item.sentencePack && item.sentencePack.title) || "";
+                updated = true;
+              }
+            });
+          }
+        }
+      }
+    } catch (e) {
+      // Ignore if offline or missing
+    }
+
+    if (updated) {
+      return { status: "updated", latestDay, latestTitle, source: sourceName };
+    }
+    if (sourceName) {
+      return { status: "up-to-date", maxDay: latestDay, source: sourceName };
+    }
+    return { status: "offline", maxDay: currentMaxDay };
   }
 
   async function loadAllData() {
@@ -2197,58 +2322,10 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
       baseData.vocab = { meta: { version: "2.0.0", wordsPerDay: 10 }, dailyVocabPacks: [] };
     }
 
-    // Merge saved Gemini Daily Updates
-    const updates = getGeminiUpdates();
-    updates.forEach((upd) => {
-      if (upd.vocabDay && Array.isArray(upd.vocabDay.words)) {
-        const exists = baseData.vocab.dailyVocabPacks.some(
-          (vp) => vp.packId === upd.vocabDay.packId || vp.day === upd.vocabDay.day
-        );
-        if (!exists) {
-          const nextDay = upd.vocabDay.day || baseData.vocab.dailyVocabPacks.length + 1;
-          baseData.vocab.dailyVocabPacks.push(
-            Object.assign({}, upd.vocabDay, {
-              day: nextDay,
-              packId: upd.vocabDay.packId || `day-${String(nextDay).padStart(2, "0")}`
-            })
-          );
-        }
-      }
-      if (upd.sentencePack && Array.isArray(upd.sentencePack.cards)) {
-        const exists = baseData.packs.dailyPacks.some(
-          (sp) => sp.id === upd.sentencePack.id || sp.day === upd.sentencePack.day
-        );
-        if (!exists) {
-          const nextDay = upd.sentencePack.day || baseData.packs.dailyPacks.length + 1;
-          baseData.packs.dailyPacks.push(
-            Object.assign({}, upd.sentencePack, {
-              day: nextDay,
-              id: upd.sentencePack.id || `day-${String(nextDay).padStart(2, "0")}`
-            })
-          );
-        }
-      }
-      if (Array.isArray(upd.sweeper)) {
-        const existingSw = new Set(baseData.sweeper.map((s) => s.id));
-        upd.sweeper.forEach((s) => {
-          if (s && s.id && !existingSw.has(s.id)) {
-            baseData.sweeper.push(s);
-            existingSw.add(s.id);
-          }
-        });
-      }
-      if (Array.isArray(upd.scenarios)) {
-        const existingSc = new Set(baseData.scenarios.map((s) => s.id));
-        upd.scenarios.forEach((s) => {
-          if (s && s.id && !existingSc.has(s.id)) {
-            baseData.scenarios.push(s);
-            existingSc.add(s.id);
-          }
-        });
-      }
-    });
+    // Merge cached Sheet-synced rows first, then manual Gemini updates on top
+    mergeUpdatesIntoBase(baseData, getCachedSheetRows());
+    mergeUpdatesIntoBase(baseData, getGeminiUpdates());
 
-    // Sort daily packs by day number
     baseData.vocab.dailyVocabPacks.sort((a, b) => a.day - b.day);
     baseData.packs.dailyPacks.sort((a, b) => a.day - b.day);
 
@@ -2294,11 +2371,14 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
 
   global.OBDataLoader = {
     loadAllData,
+    parseDayNum,
     getGeminiUpdates,
     saveGeminiUpdates,
     clearGeminiUpdates,
+    getCachedSheetRows,
     normalizeUpdatePayload,
-    fetchLatestUpdate
+    fetchLatestUpdate: fetchCloudSync,
+    fetchCloudSync
   };
 })(window);
 
@@ -2395,6 +2475,24 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
     }
 
     function getRealGlobalDayNumber() {
+      const packs = data.vocab.dailyVocabPacks || [];
+      if (packs.length === 0) return 1;
+
+      // 1. If Google Sheet synced packs carry explicit YYYY-MM-DD dates, match today's date or latest published date <= today
+      const todayStr = getLocalDateKey(new Date());
+      const dated = packs.filter((p) => p.date && /^\d{4}-\d{2}-\d{2}$/.test(String(p.date)));
+      if (dated.length > 0) {
+        const exact = dated.find((p) => p.date === todayStr);
+        if (exact) return exact.day;
+        const pastOrToday = dated.filter((p) => p.date <= todayStr).sort((a, b) => b.day - a.day);
+        if (pastOrToday.length > 0) return pastOrToday[0].day;
+        return dated[dated.length - 1].day;
+      }
+
+      // 2. Fallback: if packs grew beyond initial 14 days via sync, show newest day; else global calendar rotation
+      const maxDay = packs.reduce((m, p) => Math.max(m, Number(p.day) || 0), 1);
+      if (maxDay > 14) return maxDay;
+
       const total = getTotalDailyDays();
       const epochStr = (data.packs.meta && data.packs.meta.epochDate) || "2026-12-15";
       const [ey, em, ed] = epochStr.split("-").map(Number);
@@ -4538,14 +4636,14 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
       return `
         <div class="ob-card" style="margin-bottom:14px;">
           <div class="flex-wrap" style="justify-content:space-between;">
-            <h2 class="ob-h2">🔄 雲端自動同步（latest.json）</h2>
+            <h2 class="ob-h2">🔄 每日自動同步（Google Sheet → GitHub Pages）</h2>
             <span class="ob-badge badge-R">${esc(ctx.cloudSyncStatus || "就緒")}</span>
           </div>
           <p class="ob-sub">
-            每次打開 App 會自動檢查同網址嘅 <code>./latest.json</code>；只要更新咗新一集（<code>day</code> 比現有大），就會自動下載並存入本機，離線都睇得返！
+            每日朝早 08:15（澳門時間）由 GitHub Actions 自動從 Google Sheet 同步至 <code>./data/daily-packs.json</code>；每次開 App 會自動拉取最新一日並寫入本機，離線都睇得返！
           </p>
           <div class="flex-wrap mt-12">
-            <button class="ob-btn ob-btn-primary ob-btn-sm" id="btn-sync-cloud-now">🔄 立即檢查雲端 latest.json 更新</button>
+            <button class="ob-btn ob-btn-primary ob-btn-sm" id="btn-sync-cloud-now">🔄 立即檢查雲端最新題庫</button>
           </div>
         </div>
 
@@ -5096,29 +5194,27 @@ window.OFFICE_BREW_DATA = {"vocab": {"meta": {"version": "2.0.0", "wordsPerDay":
     async function syncLatestFromCloud(manual) {
       try {
         const curMax = getCurrentMaxDay();
-        const res = await global.OBDataLoader.fetchLatestUpdate(curMax);
+        const res = await global.OBDataLoader.fetchCloudSync(curMax);
         if (res.status === "updated") {
           ctx.cloudSyncStatus = `已自動同步至 Day ${res.latestDay}${res.latestTitle ? `（${res.latestTitle}）` : ""}`;
-          await hotReloadData(res.latestDay);
+          await hotReloadData(null); // store.getRealGlobalDayNumber() automatically lands on today's / latest Sheet day!
           burstConfetti();
-          showToast(`🔄 已自動同步雲端最新 Day ${res.latestDay}${res.latestTitle ? `：${res.latestTitle}` : ""}！`);
+          showToast(`🔄 已從雲端試算表同步最新 Day ${res.latestDay}${res.latestTitle ? `：${res.latestTitle}` : ""}！`);
           return res;
         }
         if (res.status === "up-to-date") {
-          ctx.cloudSyncStatus = `已是最新（目前共 ${curMax} 日題庫）`;
+          ctx.cloudSyncStatus = `已同步最新（共 ${curMax} 日 · ${res.source || "Sheet"}）`;
+          await hotReloadData(null);
           if (manual) showToast(`✅ 已經係最新進度（共 ${curMax} 日）`);
-        } else if (res.status === "empty") {
-          ctx.cloudSyncStatus = `latest.json 暫無新日更（目前共 ${curMax} 日）`;
-          if (manual) showToast("latest.json 暫時未有更新日數");
         } else {
-          ctx.cloudSyncStatus = "本機模式／離線運行中";
+          ctx.cloudSyncStatus = "離線快取模式（待機自動同步）";
           if (manual) showToast("目前為本機或離線模式，可使用下方手動貼上 JSON");
         }
         if (currentTab === "deck") renderCurrentView();
         return res;
       } catch (err) {
         ctx.cloudSyncStatus = "離線模式（自動同步待機中）";
-        if (manual) showToast("⚠️ 暫時連唔到 latest.json（可能離線），可改用手動貼上 JSON");
+        if (manual) showToast("⚠️ 暫時連唔到雲端資料（可能離線），可改用手動貼上 JSON");
         if (currentTab === "deck") renderCurrentView();
         return { status: "error" };
       }

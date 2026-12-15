@@ -1,8 +1,8 @@
-/* Office Brew PWA Service Worker
-   - Precaches core shell & icons for instant offline launch on iPhone
-   - ALWAYS fetches latest.json fresh from network (never stale cache)
-   - Network-first for HTML navigation with offline cache fallback */
-const CACHE_NAME = "office-brew-pwa-v2";
+/* Office Brew PWA Service Worker v3
+   - Bumped cache name so iPhone Safari immediately picks up daily-packs.json auto-sync UI
+   - Network-first (cache: "no-cache") for ./data/daily-packs.json & ./latest.json with offline fallback
+   - Network-first for index.html navigation with offline fallback */
+const CACHE_NAME = "office-brew-pwa-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -31,13 +31,23 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  // Never serve stale cached latest.json — always hit network directly
-  if (url.pathname.endsWith("/latest.json") || url.pathname === "/latest.json") {
-    event.respondWith(fetch(req, { cache: "no-store" }));
+  // Dynamic daily sync JSON feeds: always hit network first, fall back to cache when offline
+  if (url.pathname.endsWith("/data/daily-packs.json") || url.pathname.endsWith("/latest.json")) {
+    event.respondWith(
+      fetch(req, { cache: "no-store" })
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(url.pathname, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(url.pathname))
+    );
     return;
   }
 
-  // Network-first for HTML / navigation so deployments propagate smoothly while offline still works
+  // Network-first for HTML navigation so PWA updates propagate smoothly while offline launch still works
   if (req.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname.endsWith("/")) {
     event.respondWith(
       fetch(req)

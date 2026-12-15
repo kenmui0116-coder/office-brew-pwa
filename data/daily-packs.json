@@ -1,0 +1,3815 @@
+[
+  {
+    "day": "Day 01",
+    "date": "2026-12-01",
+    "category": "催進度",
+    "title": "禮貌催進度",
+    "subtitle": "追數必備 10 個高頻職場生字",
+    "icon": "🔔",
+    "words": [
+      {
+        "id": "v01-01",
+        "rarity": "R",
+        "word": "follow up",
+        "pos": "phr. v.",
+        "phonetic": "/ˈfɒl.əʊ ʌp/",
+        "zhMeaning": "跟進、追蹤後續進度",
+        "cantoneseVibe": "「跟進下進度，返工每日講十次嘅基本功！」",
+        "exampleEn": "I'm writing to follow up on the Q2 contract draft.",
+        "exampleZh": "我寫信係想跟進一下 Q2 合約草稿嘅進度。"
+      },
+      {
+        "id": "v01-02",
+        "rarity": "R",
+        "word": "update",
+        "pos": "n. / v.",
+        "phonetic": "/ˈʌp.deɪt/",
+        "zhMeaning": "最新進展、更新情況",
+        "cantoneseVibe": "「問人有冇最新消息，加個 quick update 溫柔好多！」",
+        "exampleEn": "Could you share a quick update before our 3 PM sync?",
+        "exampleZh": "三點開會前可唔可以簡單更新一下進度？"
+      },
+      {
+        "id": "v01-03",
+        "rarity": "R",
+        "word": "deadline",
+        "pos": "n.",
+        "phonetic": "/ˈded.laɪn/",
+        "zhMeaning": "截止日期、死線",
+        "cantoneseVibe": "「死線！提醒人交貨記得講明具體時間。」",
+        "exampleEn": "Our internal deadline for final copy is Wednesday noon.",
+        "exampleZh": "我哋最終文案嘅內部截止時間係星期三中午。"
+      },
+      {
+        "id": "v01-04",
+        "rarity": "R",
+        "word": "EOD",
+        "pos": "abbr.",
+        "phonetic": "/ˌiː.əʊˈdiː/",
+        "zhMeaning": "當天下班前（End of Day）",
+        "cantoneseVibe": "「今日收工前！比寫 ASAP 清楚兼禮貌十倍！」",
+        "exampleEn": "Could we get your sign-off by EOD Thursday?",
+        "exampleZh": "可唔可以喺星期四下班前拿到你嘅批核？"
+      },
+      {
+        "id": "v01-05",
+        "rarity": "R",
+        "word": "timeline",
+        "pos": "n.",
+        "phonetic": "/ˈtaɪm.laɪn/",
+        "zhMeaning": "時間表、進度排程",
+        "cantoneseVibe": "「成個 Project 嘅時間線，催人嗰陣搬出嚟最客觀。」",
+        "exampleEn": "We want to keep the launch timeline intact.",
+        "exampleZh": "我哋想確保上線時間表唔受影響。"
+      },
+      {
+        "id": "v01-06",
+        "rarity": "R",
+        "word": "input",
+        "pos": "n.",
+        "phonetic": "/ˈɪn.pʊt/",
+        "zhMeaning": "意見、建議、投入資料",
+        "cantoneseVibe": "「問人攞意見用 input，比 opinion 更似一齊做嘢！」",
+        "exampleEn": "We'd love your input on the revised budget sheet.",
+        "exampleZh": "我哋好想聽下你對修訂版預算表嘅意見。"
+      },
+      {
+        "id": "v01-07",
+        "rarity": "SR",
+        "word": "pending",
+        "pos": "adj.",
+        "phonetic": "/ˈpen.dɪŋ/",
+        "zhMeaning": "待處理的、懸而未決的",
+        "cantoneseVibe": "「仲卡住等緊批／等緊覆，寫喺進度表最乾淨俐落！」",
+        "exampleEn": "Two vendor approvals are still pending from Finance.",
+        "exampleZh": "仲有兩份供應商批核等緊財務部處理。"
+      },
+      {
+        "id": "v01-08",
+        "rarity": "SR",
+        "word": "ballpark",
+        "pos": "n. / adj.",
+        "phonetic": "/ˈbɔːl.pɑːk/",
+        "zhMeaning": "大概範圍、粗略估算",
+        "cantoneseVibe": "「唔洗好準呀，俾個大約數／大約時間我心中有個底先！」",
+        "exampleEn": "Even a rough ballpark on timing would be super helpful.",
+        "exampleZh": "就算係大概嘅時間估算都已經好有幫助。"
+      },
+      {
+        "id": "v01-09",
+        "rarity": "SR",
+        "word": "on track",
+        "pos": "phr.",
+        "phonetic": "/ɒn træk/",
+        "zhMeaning": "按計劃進行、在正軌上",
+        "cantoneseVibe": "「keep us on track — 催人嗰陣用共同目標做擋箭牌超有效！」",
+        "exampleEn": "This keeps us on track for Friday's release.",
+        "exampleZh": "咁樣可以確保我哋如期喺星期五發佈。"
+      },
+      {
+        "id": "v01-10",
+        "rarity": "SSR",
+        "word": "slip through the cracks",
+        "pos": "idiom",
+        "phonetic": "/slɪp θruː ðə kræks/",
+        "zhMeaning": "被遺漏、忙中出錯看漏了",
+        "cantoneseVibe": "「比落台階對方：『驚你太忙睇漏咗』，絕對係催信神詞！」",
+        "exampleEn": "Just bumping this up in case it slipped through the cracks.",
+        "exampleZh": "將封信推返上頂，費事你太忙睇漏咗。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d01-1",
+        "rarity": "R",
+        "category": "催進度",
+        "phrase": "Just checking in to see if there's any update on this.",
+        "shortPhrase": "Just checking in on any update",
+        "zhMeaning": "輕輕跟進一下，睇下呢件事有冇最新進展",
+        "cantoneseInner": "「喂搞掂未呀？唔好扮睇唔到我之前封信喎！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Just checking in",
+          "to see if",
+          "there's any update",
+          "on this."
+        ],
+        "tip": "第一次催進度最安全嘅萬用句。千祈唔好寫 'Any update?' 兩個字就發出去，望落極似老細發脾氣。",
+        "email": {
+          "subject": "Re: Vendor contract review — Q2",
+          "highlightText": "Just checking in to see if there's any update on this.",
+          "body": "Hi Kevin,\n\nHope you're having a good week. Just checking in to see if there's any update on this.\n\nWe're aiming to lock the vendor list by Thursday, so even a quick ballpark on timing would be super helpful.\n\nThanks,\nAlex"
+        }
+      },
+      {
+        "id": "d01-2",
+        "rarity": "SR",
+        "category": "催進度",
+        "phrase": "Just bubbling this to the top of your inbox in case it slipped through the cracks.",
+        "shortPhrase": "bubbling this to the top of your inbox",
+        "zhMeaning": "幫你將呢封信推返上收件匣頂部，費事你忙到睇漏咗",
+        "cantoneseInner": "「你係咪已讀不回咗三日？我比個落台階你當你忙得滯睇漏啦！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Just bubbling this",
+          "to the top",
+          "of your inbox",
+          "in case it",
+          "slipped through the cracks."
+        ],
+        "tip": "外國職場超鍾意用 'bubble to the top' 同 'slip through the cracks'，主動將責任歸咎畀「收件匣太爆」而唔係怪對方懶，人哋見到大機會即刻覆你。",
+        "email": {
+          "subject": "Re: Budget sign-off for Macau pop-up",
+          "highlightText": "Just bubbling this to the top of your inbox in case it slipped through the cracks.",
+          "body": "Hi Rachel,\n\nJust bubbling this to the top of your inbox in case it slipped through the cracks.\n\nOnce we get your green light on the revised budget, the agency can kick off production tomorrow.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d01-3",
+        "rarity": "SSR",
+        "category": "催進度",
+        "phrase": "To keep us on track for Friday, could we get your input by EOD Wednesday?",
+        "shortPhrase": "keep us on track ... by EOD Wednesday",
+        "zhMeaning": "為咗確保星期五準時交貨，可唔可以星期三收工前比到意見我哋？",
+        "cantoneseInner": "「講到明星期三下晝六點前唔覆，星期五出唔到貨就係你孭飛！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "To keep us",
+          "on track for Friday,",
+          "could we get",
+          "your input",
+          "by EOD Wednesday?"
+        ],
+        "tip": "催進度最高境界係用「共同目標（To keep us on track）」加「具體死線（by EOD Wednesday）」代替 'ASAP'。溫柔得嚟完全無得走盞！",
+        "email": {
+          "subject": "Action needed: Final copy approval for Friday launch",
+          "highlightText": "To keep us on track for Friday, could we get your input by EOD Wednesday?",
+          "body": "Hi Sam,\n\nThe landing page visuals are now ready on staging. To keep us on track for Friday, could we get your input by EOD Wednesday?\n\nIf we don't hear back by then, we'll proceed with the current copy so we don't miss the release window.\n\nThanks,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-01",
+        "sentence": "Please revert back to me ASAP.",
+        "isSafe": false,
+        "category": "港式英文地雷",
+        "verdictTag": "中式英文 ＋ 語氣太衝",
+        "cantoneseExplain": "港澳職場頭號地雷！第一，'revert' 原意係「回復原狀」，配埋 'back' 仲係重複語病；第二，'ASAP' 無講明死線，望落似發脾氣催命。",
+        "betterAlternative": "Could you get back to me by 3 PM tomorrow?"
+      },
+      {
+        "id": "sw-02",
+        "sentence": "Just bubbling this to the top of your inbox in case it slipped through the cracks.",
+        "isSafe": true,
+        "category": "催進度",
+        "verdictTag": "高情商得體",
+        "cantoneseExplain": "主動將對方無覆信嘅責任推畀「收件匣太爆」，畀足落台階對方，係外企最受落嘅溫柔催信句！",
+        "betterAlternative": "溫馨提示：如果對方連續甩底兩次，就要加返具體死線（例如 by EOD Thursday）。"
+      },
+      {
+        "id": "sw-29",
+        "sentence": "Any update?",
+        "isSafe": false,
+        "category": "催進度",
+        "verdictTag": "冷酷追魂箭",
+        "cantoneseExplain": "淨係發兩個字 'Any update?' 毫無緩衝，對平級或外判商發出去極易畀人覺得你態度串、唔尊重人。",
+        "betterAlternative": "Just checking in to see if there's any update on this — no rush if it's still in review!"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-01",
+        "tag": "星期五 5:55pm 危機",
+        "situation": "仲有 5 分鐘就放工過 Weekend，老細突然發 Email 話下星期一朝早開會要加一份全新競品分析，但你手頭仲有兩份急件未交。你點覆？",
+        "options": [
+          {
+            "text": "Happy to prioritize this — between the Q2 forecast and vendor deck, which one should I push to Tuesday to make room?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 成功優雅拆彈，準時收工！",
+            "outcomeDetail": "你冇黑面講 No，而係把優先次序選擇權交返畀老細。老細睇完先醒起你仲有兩份急件，覆你「咁競品分析下星期三先交啦」！"
+          },
+          {
+            "text": "Sorry I am very busy and it is almost 6 PM on Friday. I cannot do this before Monday.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 觸發「老細已讀不回 3 日」結局",
+            "outcomeDetail": "雖然你講嘅係大實話，但語氣太硬似對著幹，老細覺得你無彈性，星期一開會全場氣氛凍過雪櫃。"
+          }
+        ]
+      },
+      {
+        "id": "sc-15",
+        "tag": "臨急改會議時間",
+        "situation": "下晝 3 點有個內部會議，但 2:40pm 突然有大客打電話嚟救火，你要將個會推遲半個鐘。點寫？",
+        "options": [
+          {
+            "text": "Apologies for the short notice! Something urgent just came up — would you mind if we pushed this by 30 minutes to 3:30 PM?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 同事爽快答應改去 3:30pm！",
+            "outcomeDetail": "先為臨時改動致歉，清楚講明 'pushed by 30 minutes' 同新時間，尊重度滿分。"
+          },
+          {
+            "text": "I have an urgent call, let's cancel 3 PM. Find another time later.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 同事白等一輪仲滿肚火",
+            "outcomeDetail": "唔道歉又唔比替代時間，似單方面命令取消，人哋以後都唔會預留時間畀你。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 02",
+    "date": "2026-12-02",
+    "category": "委婉拒絕",
+    "title": "委婉拒絕與推 Job",
+    "subtitle": "優雅講「唔得閒」必備 10 詞",
+    "icon": "🛡️",
+    "words": [
+      {
+        "id": "v02-01",
+        "rarity": "R",
+        "word": "capacity",
+        "pos": "n.",
+        "phonetic": "/kəˈpæs.ə.ti/",
+        "zhMeaning": "負荷能力、工作產能",
+        "cantoneseVibe": "「at full capacity＝做到爆廠，比 I'm busy 高級一百倍！」",
+        "exampleEn": "Our design team is at full capacity this sprint.",
+        "exampleZh": "設計組今個週期嘅工作量已經完全爆滿。"
+      },
+      {
+        "id": "v02-02",
+        "rarity": "R",
+        "word": "prioritize",
+        "pos": "v.",
+        "phonetic": "/praɪˈɒr.ə.taɪz/",
+        "zhMeaning": "優先處理、排優次",
+        "cantoneseVibe": "「老細插單？同佢傾邊樣要 prioritize 最穩陣！」",
+        "exampleEn": "We need to prioritize the client audit before Friday.",
+        "exampleZh": "我哋星期五前必須優先處理客戶審計。"
+      },
+      {
+        "id": "v02-03",
+        "rarity": "R",
+        "word": "workload",
+        "pos": "n.",
+        "phonetic": "/ˈwɜːk.ləʊd/",
+        "zhMeaning": "工作量",
+        "cantoneseVibe": "「工作量！用數據講 workload 對方先會正視。」",
+        "exampleEn": "Given my current workload, Tuesday is the earliest I can start.",
+        "exampleZh": "以我目前嘅工作量，最快星期二先郁到手。"
+      },
+      {
+        "id": "v02-04",
+        "rarity": "R",
+        "word": "flexible",
+        "pos": "adj.",
+        "phonetic": "/ˈflek.sə.bəl/",
+        "zhMeaning": "有彈性的、可通融的",
+        "cantoneseVibe": "「問對方個死線有冇得傾、有冇彈性走盞！」",
+        "exampleEn": "If the timeline is flexible, I can pick this up next week.",
+        "exampleZh": "如果時間表有彈性，我下星期可以接手做。"
+      },
+      {
+        "id": "v02-05",
+        "rarity": "R",
+        "word": "take on",
+        "pos": "phr. v.",
+        "phonetic": "/teɪk ɒn/",
+        "zhMeaning": "承接、接手（任務／職責）",
+        "cantoneseVibe": "「接 Job！拒絕嗰陣講 won't be able to take this on。」",
+        "exampleEn": "I can't take on another deck while wrapping up Q3.",
+        "exampleZh": "收緊 Q3 尾，暫時接唔到多一份簡報。"
+      },
+      {
+        "id": "v02-06",
+        "rarity": "R",
+        "word": "revisit",
+        "pos": "v.",
+        "phonetic": "/ˌriːˈvɪz.ɪt/",
+        "zhMeaning": "日後再議、重新檢視",
+        "cantoneseVibe": "「即係『遲啲先算啦』嘅優雅職場翻譯！」",
+        "exampleEn": "Let's revisit this idea once the launch settles down.",
+        "exampleZh": "等上線穩定咗，我哋再拎返個諗法出嚟傾。"
+      },
+      {
+        "id": "v02-07",
+        "rarity": "SR",
+        "word": "bandwidth",
+        "pos": "n.",
+        "phonetic": "/ˈbænd.wɪdθ/",
+        "zhMeaning": "時間與精力餘裕（原指頻寬）",
+        "cantoneseVibe": "「外企口頭禪！I don't have the bandwidth = 真係無位再塞嘢！」",
+        "exampleEn": "I don't have the bandwidth to join the task force this month.",
+        "exampleZh": "我今個月真係抽唔出身加入呢個專責小組。"
+      },
+      {
+        "id": "v02-08",
+        "rarity": "SR",
+        "word": "overcommit",
+        "pos": "v.",
+        "phonetic": "/ˌəʊ.və.kəˈmɪt/",
+        "zhMeaning": "承諾過多、過度攬上身",
+        "cantoneseVibe": "「唔想亂應承到頭來交唔到貨，包裝成負責任嘅推 Job 藉口！」",
+        "exampleEn": "I don't want to overcommit and compromise the quality.",
+        "exampleZh": "我唔想應承得太多反而拉低成品水準。"
+      },
+      {
+        "id": "v02-09",
+        "rarity": "SR",
+        "word": "deprioritize",
+        "pos": "v.",
+        "phonetic": "/ˌdiː.praɪˈɒr.ə.taɪz/",
+        "zhMeaning": "降低優先級、押後處理",
+        "cantoneseVibe": "「問老細『要我 deprioritize 邊樣？』，完美反將一軍！」",
+        "exampleEn": "Which existing task should I deprioritize to fit this in?",
+        "exampleZh": "你想我押後手頭邊項工作嚟騰出時間？"
+      },
+      {
+        "id": "v02-10",
+        "rarity": "SSR",
+        "word": "drop the ball",
+        "pos": "idiom",
+        "phonetic": "/drɒp ðə bɔːl/",
+        "zhMeaning": "甩轆、失職、搞砸重要工作",
+        "cantoneseVibe": "「唔想甩轆！推 Job 同認錯都用得著嘅超高頻地道詞！」",
+        "exampleEn": "I'd rather say no now than overcommit and drop the ball.",
+        "exampleZh": "我寧願而家講清楚唔接，好過夾硬接咗最後甩轆。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d02-1",
+        "rarity": "R",
+        "category": "委婉拒絕",
+        "phrase": "I'm at full capacity this week, so I won't be able to take this on right away.",
+        "shortPhrase": "I'm at full capacity this week",
+        "zhMeaning": "我今個星期工作量已經爆晒，暫時接唔到呢單嘢",
+        "cantoneseInner": "「我做到踢晒腳啦，唔好再塞嘢過嚟，真係做唔切！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "I'm at full capacity",
+          "this week,",
+          "so I won't be able",
+          "to take this on",
+          "right away."
+        ],
+        "tip": "用 'at full capacity' 取代 'I am very busy'！講 'very busy' 好似喺度抱怨，講 'at full capacity' 聽落似冷靜匯報產能，老細同同事都會尊重好多。",
+        "email": {
+          "subject": "Re: Can you help pull the Q3 competitor deck?",
+          "highlightText": "I'm at full capacity this week, so I won't be able to take this on right away.",
+          "body": "Hi Janice,\n\nThanks for reaching out. I'm at full capacity this week, so I won't be able to take this on right away.\n\nIf the timeline is flexible, I can circle back next Tuesday. Otherwise, Ben might have some bandwidth to help.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d02-2",
+        "rarity": "SR",
+        "category": "委婉拒絕",
+        "phrase": "I'd love to help, though I want to make sure I don't overcommit and drop the ball.",
+        "shortPhrase": "don't overcommit and drop the ball",
+        "zhMeaning": "我都好想幫手，但唔想亂應承到頭來甩轆",
+        "cantoneseInner": "「唔係我唔幫你，係夾硬接咗盞兩頭唔到岸，陣間出事仲大鑊！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "I'd love to help,",
+          "though I want to",
+          "make sure I don't",
+          "overcommit and",
+          "drop the ball."
+        ],
+        "tip": "'drop the ball' 係「甩轆／搞砸」嘅地道說法。將拒絕包裝成「對質素負責」，對方聽完完全嬲你唔落。",
+        "email": {
+          "subject": "Re: Extra design request for Monday townhall",
+          "highlightText": "I'd love to help, though I want to make sure I don't overcommit and drop the ball",
+          "body": "Hi Tony,\n\nI'd love to help, though I want to make sure I don't overcommit and drop the ball while wrapping up the client audit.\n\nHappy to share our slide template so your team can plug the numbers in quickly.\n\nCheers,\nAlex"
+        }
+      },
+      {
+        "id": "d02-3",
+        "rarity": "SSR",
+        "category": "委婉拒絕",
+        "phrase": "Happy to prioritize this — which current task should I deprioritize to make room?",
+        "shortPhrase": "which current task should I deprioritize?",
+        "zhMeaning": "好樂意優先做呢樣——請問你想我將手頭邊項工作押後嚟騰出時間？",
+        "cantoneseInner": "「老細你又插單？唔該你自己揀棄車定保帥，唔好當我係神仙！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "Happy to prioritize this —",
+          "which current task",
+          "should I deprioritize",
+          "to make room?"
+        ],
+        "tip": "對付鍾意臨時加單嘅上司嘅終極神句！唔直接講 No，而係把「排優先次序嘅決定權」溫柔拋返畀老細，既顯得積極又成功護住自己唔洗無限 OT。",
+        "email": {
+          "subject": "Re: Urgent board summary needed by tomorrow",
+          "highlightText": "Happy to prioritize this — which current task should I deprioritize to make room?",
+          "body": "Hi Michael,\n\nGot it. Right now I'm focused on finalizing the monthly forecast and the vendor RFP, both due tomorrow.\n\nHappy to prioritize this — which current task should I deprioritize to make room?\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-06",
+        "sentence": "Happy to prioritize this — which task should I deprioritize to make room?",
+        "isSafe": true,
+        "category": "委婉拒絕",
+        "verdictTag": "向上管理神器",
+        "cantoneseExplain": "唔直接講「我唔得閒」，而係將排優先次序嘅波交返畀老細，既展現專業配合又成功防插單！",
+        "betterAlternative": "對平級同事可用：'I'm at full capacity this week — could we revisit this next Tuesday?'"
+      },
+      {
+        "id": "sw-23",
+        "sentence": "Sorry, I am very busy right now. Find someone else.",
+        "isSafe": false,
+        "category": "委婉拒絕",
+        "verdictTag": "太直接易得罪人",
+        "cantoneseExplain": "'Find someone else' 聽落似趕客兼發忟憎，喺辦公室好易搞差同事關係。",
+        "betterAlternative": "I'm at full capacity today, though Ben might have bandwidth to help with this."
+      },
+      {
+        "id": "sw-30",
+        "sentence": "Appreciate you turning this around so quickly.",
+        "isSafe": true,
+        "category": "萬能必備",
+        "verdictTag": "超地道讚美",
+        "cantoneseExplain": "'turn around' 精準又自然，同事或者 Vendor 幫你趕急件之後送呢句，好感度即刻爆棚！",
+        "betterAlternative": "想再親切少少可以加句：'Really saved the day!'"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-02",
+        "tag": "漏附檔社死現場",
+        "situation": "你啱啱發出咗一封好專業嘅信寫住 'Please find attached the proposal'，㩒完 Send 兩秒先發現根本無夾到檔！收件人係熟絡同事。",
+        "options": [
+          {
+            "text": "Helps if I actually attach the file! Here it is — sorry for the double email.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 輕鬆幽默化解尷尬！",
+            "outcomeDetail": "同事笑住覆你 'Happens to the best of us!'，完全唔會覺得你大頭蝦，仲覺得你性格好爽朗。"
+          },
+          {
+            "text": "I am so terribly sorry for my careless mistake! I forgot to attach it. Please forgive me.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 過度卑微令全場好尷尬",
+            "outcomeDetail": "明明一件超普通小事，寫到似炒咗十億單咁嚴重，同事仲要花時間安慰返你轉頭。"
+          }
+        ]
+      },
+      {
+        "id": "sc-16",
+        "tag": "Email 互射越覆越火滾",
+        "situation": "你同另一組嘅項目經理就數據計法已經來回覆咗 4 封長 Email，字裡行間越嚟越有火藥味，再寫落去就似鬧交。點收科？",
+        "options": [
+          {
+            "text": "I think we're aligned on most of this — rather than going back and forth over email, shall we hop on a quick 5-minute call at 2:30 PM?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 5 分鐘電話搞掂，化干戈為玉帛！",
+            "outcomeDetail": "聽返大家把聲先發現根本係誤會咗一個名詞定義，輕鬆笑住解決，慳返成個下晝。"
+          },
+          {
+            "text": "Let me write a 7-paragraph reply rebutting every single sentence you said, and CC both our bosses.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 演變成「全公司食花生 Email 大戰」",
+            "outcomeDetail": "兩邊阿頭被迫落場調停，大家最後仲要一齊加班寫檢討報告。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 03",
+    "date": "2026-12-03",
+    "category": "約會改期",
+    "title": "約會議與優雅改期",
+    "subtitle": "一封信約實時間必學 10 詞",
+    "icon": "📅",
+    "words": [
+      {
+        "id": "v03-01",
+        "rarity": "R",
+        "word": "slot",
+        "pos": "n.",
+        "phonetic": "/slɒt/",
+        "zhMeaning": "時間檔期、空檔",
+        "cantoneseVibe": "「比兩三個 time slots 對方揀，唔洗覆十封信！」",
+        "exampleEn": "Would any of these 30-minute slots work for you?",
+        "exampleZh": "以下呢幾個 30 分鐘時段你方唔方便？"
+      },
+      {
+        "id": "v03-02",
+        "rarity": "R",
+        "word": "sync",
+        "pos": "n. / v.",
+        "phonetic": "/sɪŋk/",
+        "zhMeaning": "簡短對齊會、同步資訊",
+        "cantoneseVibe": "「講 quick sync 聽落比 formal meeting 輕鬆唔少！」",
+        "exampleEn": "Let's have a 15-minute sync tomorrow morning.",
+        "exampleZh": "我哋聽朝開個 15 分鐘短會對齊一下啦。"
+      },
+      {
+        "id": "v03-03",
+        "rarity": "R",
+        "word": "reschedule",
+        "pos": "v.",
+        "phonetic": "/ˌriːˈʃed.juːl/",
+        "zhMeaning": "改期、重新安排時間",
+        "cantoneseVibe": "「改期！記得順手提供新嘅時間選擇先夠禮貌。」",
+        "exampleEn": "Could we reschedule our call to Thursday afternoon?",
+        "exampleZh": "我哋可唔可以將個電話會改去星期四下晝？"
+      },
+      {
+        "id": "v03-04",
+        "rarity": "R",
+        "word": "availability",
+        "pos": "n.",
+        "phonetic": "/əˌveɪ.ləˈbɪl.ə.ti/",
+        "zhMeaning": "空檔時間、可出席時段",
+        "cantoneseVibe": "「問人幾時得閒嘅正式說法：share your availability。」",
+        "exampleEn": "Could you share your availability for early next week?",
+        "exampleZh": "可唔可以話我知你下星期初邊啲時間得閒？"
+      },
+      {
+        "id": "v03-05",
+        "rarity": "R",
+        "word": "agenda",
+        "pos": "n.",
+        "phonetic": "/əˈdʒen.də/",
+        "zhMeaning": "會議議程、討論重點",
+        "cantoneseVibe": "「發 Meeting Invite 附埋 agenda，人哋會覺得你超專業！」",
+        "exampleEn": "I've attached a short agenda so we stay focused.",
+        "exampleZh": "我附上咗簡短議程，等開會可以直入主題。"
+      },
+      {
+        "id": "v03-06",
+        "rarity": "R",
+        "word": "conflict",
+        "pos": "n.",
+        "phonetic": "/ˈkɒn.flɪkt/",
+        "zhMeaning": "時間撞期、衝突",
+        "cantoneseVibe": "「撞會啦！I have a calendar conflict 乾淨又唔洗解釋細節。」",
+        "exampleEn": "Sorry, I have a conflict at 2 PM — does 3 PM work?",
+        "exampleZh": "唔好意思兩點撞咗會，三點方唔方便？"
+      },
+      {
+        "id": "v03-07",
+        "rarity": "SR",
+        "word": "push back",
+        "pos": "phr. v.",
+        "phonetic": "/pʊʃ bæk/",
+        "zhMeaning": "推遲時間（亦可指反對／婉拒）",
+        "cantoneseVibe": "「push back 30 minutes = 推遲半個鐘；千祈唔好同『提早』撈亂！」",
+        "exampleEn": "Mind if we push the walkthrough back by 30 minutes?",
+        "exampleZh": "介唔介意我哋將個簡介會推遲半個鐘？"
+      },
+      {
+        "id": "v03-08",
+        "rarity": "SR",
+        "word": "pull forward",
+        "pos": "phr. v.",
+        "phonetic": "/pʊl ˈfɔː.wəd/",
+        "zhMeaning": "提早、把排期往前挪",
+        "cantoneseVibe": "「同 push back 相反！提早開會或提早交貨就用 pull forward。」",
+        "exampleEn": "Can we pull the review forward to 10 AM instead?",
+        "exampleZh": "我哋可唔可以將檢討會提早去朝早十點？"
+      },
+      {
+        "id": "v03-09",
+        "rarity": "SR",
+        "word": "tentative",
+        "pos": "adj.",
+        "phonetic": "/ˈten.tə.tɪv/",
+        "zhMeaning": "暫定的、尚未完全落實的",
+        "cantoneseVibe": "「先 Hold 住個位！落實前叫 tentative hold。」",
+        "exampleEn": "I've put a tentative hold on Friday at 11 AM.",
+        "exampleZh": "我暫時幫大家預留咗星期五朝早十一點。"
+      },
+      {
+        "id": "v03-10",
+        "rarity": "SSR",
+        "word": "async",
+        "pos": "adj. / adv.",
+        "phonetic": "/ˈeɪ.sɪŋk/",
+        "zhMeaning": "非同步處理（用訊息／Email 代替即時開會）",
+        "cantoneseVibe": "「反廢會潮詞！handle this async = 唔洗開會，留言搞掂！」",
+        "exampleEn": "Since it's a minor tweak, let's handle this async over email.",
+        "exampleZh": "既然只係細微改動，不如用 Email 非同步搞掂佢算啦。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d03-1",
+        "rarity": "R",
+        "category": "約會改期",
+        "phrase": "Would any of these slots work on your end?",
+        "shortPhrase": "Would any of these slots work?",
+        "zhMeaning": "以下呢幾個時段你嗰邊方唔方便？",
+        "cantoneseInner": "「咪再問『你幾時得閒』啦，我直接掟三個時間畀你揀仲快！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Would any of",
+          "these slots",
+          "work",
+          "on your end?"
+        ],
+        "tip": "約人最忌淨係問 'When are you free?'，一次過比 2–3 個具體時段（寫埋時區如 HKT）再配呢句，對方一句就覆到你。",
+        "email": {
+          "subject": "Quick 20-min sync on Q3 roadmap",
+          "highlightText": "Would any of these slots work on your end?",
+          "body": "Hi Linda,\n\nWould love to align on the Q3 milestones before we share with the wider team. Would any of these slots work on your end?\n\n- Tue, 10:30–11:00 AM HKT\n- Wed, 2:30–3:00 PM HKT\n- Thu, 11:00–11:30 AM HKT\n\nHappy to send the invite once you pick one.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d03-2",
+        "rarity": "SR",
+        "category": "約會改期",
+        "phrase": "Something urgent just came up — would you mind if we pushed this by 30 minutes?",
+        "shortPhrase": "would you mind if we pushed this?",
+        "zhMeaning": "啱啱有突發急事——介唔介意我哋將個會推遲半個鐘？",
+        "cantoneseInner": "「臨時救緊火呀頂唔順，個會可唔可以遲半個鐘先開？」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Something urgent",
+          "just came up —",
+          "would you mind if",
+          "we pushed this",
+          "by 30 minutes?"
+        ],
+        "tip": "留意 'push' 係「推遲」，'pull forward / move up' 先係「提早」。臨急改期一定要自己先比出新時間，唔好淨係話 'Can we reschedule?'。",
+        "email": {
+          "subject": "Re: Design walkthrough at 3:00 PM",
+          "highlightText": "Something urgent just came up — would you mind if we pushed this by 30 minutes to 3:30 PM?",
+          "body": "Hi Grace,\n\nApologies for the short notice! Something urgent just came up — would you mind if we pushed this by 30 minutes to 3:30 PM?\n\nIf that clashes with another call, let's move it to tomorrow morning instead.\n\nThanks for understanding,\nAlex"
+        }
+      },
+      {
+        "id": "d03-3",
+        "rarity": "SSR",
+        "category": "約會改期",
+        "phrase": "Could we handle this over email instead to save everyone a meeting?",
+        "shortPhrase": "handle this over email to save a meeting",
+        "zhMeaning": "呢件事可唔可以喺 Email 直接搞掂，幫大家慳返一個會？",
+        "cantoneseInner": "「呢啲雞毛蒜皮嘢都要開半個鐘會？打兩行字覆咪得囉！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Could we handle this",
+          "over email instead",
+          "to save everyone",
+          "a meeting?"
+        ],
+        "tip": "反對無意義開會嘅超高情商講法！把「我唔想開會」講成「幫大家慳時間（save everyone a meeting）」，全組同事都會喺心入面多謝你。",
+        "email": {
+          "subject": "Re: Sync on brochure color tweaks",
+          "highlightText": "could we handle this over email instead to save everyone a meeting?",
+          "body": "Hi Eric,\n\nThanks for flagging the color adjustments. Since it's just two minor tweaks, could we handle this over email instead to save everyone a meeting?\n\nI've dropped both options below — just reply with A or B and we'll update the file today.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-03",
+        "sentence": "As per my last email, the budget was already finalized.",
+        "isSafe": false,
+        "category": "被動攻擊",
+        "verdictTag": "經典火藥味 (Passive-Aggressive)",
+        "cantoneseExplain": "外國職場公認嘅「禮貌版粗口」，潛台詞即係「你係咪唔識字？我上一封咪寫咗囉！」除非你真係想開火，否則千祈咪亂用。",
+        "betterAlternative": "Sharing the finalized budget again here for easy reference."
+      },
+      {
+        "id": "sw-10",
+        "sentence": "Could we handle this over email instead to save everyone a meeting?",
+        "isSafe": true,
+        "category": "約會改期",
+        "verdictTag": "反廢會神句",
+        "cantoneseExplain": "把「我唔想開會」包裝成「幫大家慳時間」，全組同事睇完只會覺得你極有效率！",
+        "betterAlternative": "配埋具體兩個選項喺信入面，對方更加無理由約你開會。"
+      },
+      {
+        "id": "sw-17",
+        "sentence": "Please be reminded that the deadline is tomorrow.",
+        "isSafe": false,
+        "category": "語氣太衝",
+        "verdictTag": "居高臨下似訓話",
+        "cantoneseExplain": "'Please be reminded that...' 係典型官僚訓導主任口吻，對平級同事或者客戶用好容易令人反感。",
+        "betterAlternative": "Just a quick reminder that we're aiming to wrap this up by tomorrow afternoon."
+      },
+      {
+        "id": "sw-19",
+        "sentence": "I have a meeting, so I can't attend your call. Reschedule please.",
+        "isSafe": false,
+        "category": "約會改期",
+        "verdictTag": "過份命令式",
+        "cantoneseExplain": "叫人 'Reschedule please' 而自己又唔俾新時間，似使喚對方幫你打工，印象大打折扣。",
+        "betterAlternative": "I have a conflict during that slot — would 2 PM or 4 PM tomorrow work instead?"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-03",
+        "tag": "供應商已讀不回",
+        "situation": "星期一已經發信叫供應商報價，今日星期四依然無聲氣，但你星期五下晝就要同老細匯報。點催先最快收到回覆？",
+        "options": [
+          {
+            "text": "Just bubbling this to the top of your inbox — to keep us on track for Friday's review, could you share the quote by noon tomorrow?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 30 分鐘內火速收到報價！",
+            "outcomeDetail": "畀足面子當佢收件匣太忙，同時鎖死「聽日中午」死線，對方即刻覺得有壓力又有禮貌，馬上回信。"
+          },
+          {
+            "text": "Please revert back ASAP!! Why haven't you replied since Monday?",
+            "isCorrect": false,
+            "outcomeTitle": "💀 觸發「供應商擺爛拖多兩日」結局",
+            "outcomeDetail": "雙感嘆號加質問再配 'revert back'，供應商覺得你態度惡劣，索性把你張單排到最後先處理。"
+          }
+        ]
+      },
+      {
+        "id": "sc-17",
+        "tag": "向老細匯報進度",
+        "situation": "你負責嘅系統更新一切順利，無問題亦唔需要老細幫手，但你想老細知道你有好好跟進住。點開頭？",
+        "options": [
+          {
+            "text": "Quick pulse check on where things stand — no action needed from you. QA passed and we're set to launch at 9 AM tomorrow.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 老細覆你「Awesome, thanks for keeping me posted!」",
+            "outcomeDetail": "有進度、有信心、又明確寫明唔洗老細操心，係最頂級嘅向上管理習慣。"
+          },
+          {
+            "text": "Hi Boss, just telling you I worked really hard today and tested everything until 8 PM. Everything is okay now.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 聽落似訴苦多過專業匯報",
+            "outcomeDetail": "強調自己好辛苦而非講成果與時間表，反而令老細擔心你係咪效率唔夠高。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 04",
+    "date": "2026-12-04",
+    "category": "道歉補鑊",
+    "title": "專業補鑊與道歉",
+    "subtitle": "認錯唔失專業形象 10 大關鍵詞",
+    "icon": "🧯",
+    "words": [
+      {
+        "id": "v04-01",
+        "rarity": "R",
+        "word": "patience",
+        "pos": "n.",
+        "phonetic": "/ˈpeɪ.ʃəns/",
+        "zhMeaning": "耐心、包容等候",
+        "cantoneseVibe": "「Thank you for your patience — 永遠好聽過狂講 Sorry！」",
+        "exampleEn": "Thank you for your patience while we resolved the billing issue.",
+        "exampleZh": "多謝你喺我哋處理賬單問題期間一直耐心等候。"
+      },
+      {
+        "id": "v04-02",
+        "rarity": "R",
+        "word": "correction",
+        "pos": "n.",
+        "phonetic": "/kəˈrek.ʃən/",
+        "zhMeaning": "更正、修正版",
+        "cantoneseVibe": "「發錯資料補發嗰陣，Subject 開頭加 [Correction:] 一目了然。」",
+        "exampleEn": "Please see the correction to the launch date below.",
+        "exampleZh": "請參閱以下關於發佈日期嘅更正資訊。"
+      },
+      {
+        "id": "v04-03",
+        "rarity": "R",
+        "word": "resolve",
+        "pos": "v.",
+        "phonetic": "/rɪˈzɒlv/",
+        "zhMeaning": "徹底解決、處理完畢",
+        "cantoneseVibe": "「補鑊完畢寫 Issue resolved，即刻令老細安心晒！」",
+        "exampleEn": "The login glitch has been fully resolved.",
+        "exampleZh": "登入異常問題已經完全解決。"
+      },
+      {
+        "id": "v04-04",
+        "rarity": "R",
+        "word": "apologies",
+        "pos": "n. (pl.)",
+        "phonetic": "/əˈpɒl.ə.dʒiz/",
+        "zhMeaning": "致歉、不好意思（精簡專業）",
+        "cantoneseVibe": "「Apologies for the short notice — 簡潔大方唔顯卑微！」",
+        "exampleEn": "Apologies for the mix-up on the attachment.",
+        "exampleZh": "唔好意思，啱啱份附件搞錯咗。"
+      },
+      {
+        "id": "v04-05",
+        "rarity": "R",
+        "word": "revise",
+        "pos": "v.",
+        "phonetic": "/rɪˈvaɪz/",
+        "zhMeaning": "修訂、修改完善",
+        "cantoneseVibe": "「改好咗份稿叫 revised version，比 changed version 專業得多。」",
+        "exampleEn": "I've uploaded the revised pricing sheet to Drive.",
+        "exampleZh": "我已經將修訂版報價單上傳到雲端。"
+      },
+      {
+        "id": "v04-06",
+        "rarity": "R",
+        "word": "double-check",
+        "pos": "v.",
+        "phonetic": "/ˌdʌb.əlˈtʃek/",
+        "zhMeaning": "再次核對、覆核",
+        "cantoneseVibe": "「多謝對方幫你捉錯，講句 Thanks for double-checking！」",
+        "exampleEn": "Thanks for double-checking those totals before we sent it.",
+        "exampleZh": "多謝你喺我哋發出前再核對過嗰啲總數。"
+      },
+      {
+        "id": "v04-07",
+        "rarity": "SR",
+        "word": "good catch",
+        "pos": "phr.",
+        "phonetic": "/ɡʊd kætʃ/",
+        "zhMeaning": "好眼力、捉得好準（稱讚指出錯漏）",
+        "cantoneseVibe": "「畀人發現打錯細字？一句 Good catch 大方化解尷尬！」",
+        "exampleEn": "Good catch — I've fixed the typo on slide 4.",
+        "exampleZh": "好眼力！我已經修正咗第 4 頁嘅錯別字。"
+      },
+      {
+        "id": "v04-08",
+        "rarity": "SR",
+        "word": "mix-up",
+        "pos": "n.",
+        "phonetic": "/ˈmɪks.ʌp/",
+        "zhMeaning": "混淆、搞錯、小烏龍",
+        "cantoneseVibe": "「把小失誤輕描淡寫成 mix-up，聽落無 mistake 咁刺耳！」",
+        "exampleEn": "Sorry for the mix-up with the meeting room booking.",
+        "exampleZh": "唔好意思，啱啱會議室預訂搞咗少少烏龍。"
+      },
+      {
+        "id": "v04-09",
+        "rarity": "SR",
+        "word": "rectify",
+        "pos": "v.",
+        "phonetic": "/ˈrek.tɪ.faɪ/",
+        "zhMeaning": "糾正、修正（較正式書面）",
+        "cantoneseVibe": "「對外大客正式補鑊用 rectify，聽落極度認真可靠！」",
+        "exampleEn": "We are taking immediate steps to rectify the invoice error.",
+        "exampleZh": "我哋正即時採取措施糾正發票錯誤。"
+      },
+      {
+        "id": "v04-10",
+        "rarity": "SSR",
+        "word": "oversight",
+        "pos": "n.",
+        "phonetic": "/ˈəʊ.və.saɪt/",
+        "zhMeaning": "無心疏忽、一時看漏（亦指監管）",
+        "cantoneseVibe": "「認大錯神器：an oversight on my part，唔搵藉口兼顯專業擔當！」",
+        "exampleEn": "Missing the embargo date was an oversight on my part.",
+        "exampleZh": "睇漏咗新聞解禁日期係我嘅疏忽。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d04-1",
+        "rarity": "R",
+        "category": "道歉補鑊",
+        "phrase": "Good catch — I've updated the file and replaced the link below.",
+        "shortPhrase": "Good catch — I've updated the file",
+        "zhMeaning": "好眼力捉到個錯——我已經改返好份檔並換咗下面條連結",
+        "cantoneseInner": "「好彩你捉到我計錯數，我即刻改好咗，扮鎮定當無嘢發生！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Good catch —",
+          "I've updated",
+          "the file and",
+          "replaced the link",
+          "below."
+        ],
+        "tip": "小失誤（例如打錯日期、寫漏細數）唔洗寫 'I am deeply sorry for my stupid mistake' 咁卑微，一句 'Good catch' 既讚咗對方細心，又顯得你大方冷靜。",
+        "email": {
+          "subject": "Re: Updated Q4 pricing sheet",
+          "highlightText": "Good catch — I've updated the file and replaced the link below",
+          "body": "Hi Vivian,\n\nGood catch — I've updated the file and replaced the link below so row 14 now reflects the 10% volume discount.\n\nEverything else remains unchanged. Thanks for double-checking!\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d04-2",
+        "rarity": "SR",
+        "category": "道歉補鑊",
+        "phrase": "Thank you for your patience while we sorted this out.",
+        "shortPhrase": "Thank you for your patience",
+        "zhMeaning": "多謝你喺我哋處理期間一直咁耐心等",
+        "cantoneseInner": "「知你等到頸都長，講句多謝你耐心等，比係咁講對唔住高級得多！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Thank you for",
+          "your patience",
+          "while we",
+          "sorted this out."
+        ],
+        "tip": "國際職場黃金心法：將 'Sorry for the delay' 換成 'Thank you for your patience'，把焦點由「你嘅過錯」轉去「讚賞對方大方」，對方嘅火氣會即刻少一半。",
+        "email": {
+          "subject": "Resolved: Invoice #4082 billing adjustment",
+          "highlightText": "Thank you for your patience while we sorted this out.",
+          "body": "Hi Mr. Chan,\n\nThank you for your patience while we sorted this out. The credit note has been issued and you'll see the corrected balance on Monday's statement.\n\nPlease let me know if there's anything else I can assist with.\n\nBest regards,\nAlex"
+        }
+      },
+      {
+        "id": "d04-3",
+        "rarity": "SSR",
+        "category": "道歉補鑊",
+        "phrase": "That was an oversight on my part. Here's how I'm fixing it right now:",
+        "shortPhrase": "That was an oversight on my part.",
+        "zhMeaning": "呢個係我嘅疏忽。以下係我而家即刻補救嘅方案：",
+        "cantoneseInner": "「係我睇漏眼，唔搵藉口卸膊，直接話你知點拆彈！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "That was an oversight",
+          "on my part.",
+          "Here's how I'm",
+          "fixing it",
+          "right now:"
+        ],
+        "tip": "真正大鑊少少嘅錯，老細同客最憎聽藉口。用 'oversight on my part' 乾脆認數（比 'my big mistake' 專業），跟手即刻比出解決方案，反而會贏返信任。",
+        "email": {
+          "subject": "Correction: Press release embargo date",
+          "highlightText": "That was an oversight on my part. Here's how I'm fixing it right now:",
+          "body": "Hi Team,\n\nThe draft sent earlier listed Nov 18 instead of Nov 15 as the embargo date. That was an oversight on my part. Here's how I'm fixing it right now:\n\n1. Re-sent the corrected copy to all media contacts.\n2. Confirmed receipt with our PR agency.\n\nNo further action needed on your end.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-04",
+        "sentence": "Thank you for your patience while we sorted this out.",
+        "isSafe": true,
+        "category": "道歉補鑊",
+        "verdictTag": "專業加分",
+        "cantoneseExplain": "把焦點由「對唔住我遲咗」轉去「多謝你咁大方耐心等」，既得體又顯得冷靜有自信。",
+        "betterAlternative": "延伸用法：遲到幾分鐘入會講 'Thanks for waiting!' 亦比不斷講 Sorry 好聽好多。"
+      },
+      {
+        "id": "sw-12",
+        "sentence": "Good catch — I've updated the file and replaced the link below.",
+        "isSafe": true,
+        "category": "道歉補鑊",
+        "verdictTag": "大方得體",
+        "cantoneseExplain": "小失誤畀人捉到唔洗喊苦喊忽，用 'Good catch' 讚對方細心再即刻交返修正版，大方又鎮定。",
+        "betterAlternative": "如屬重大對外錯誤，就要正式加一句 'That was an oversight on my part.'。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-04",
+        "tag": "無意義開會陷阱",
+        "situation": "隔籬組同事突然掉咗個 45 分鐘嘅會議邀請過嚟，內容只係問海報標題應該用藍色定綠色。你唔想嘥時間開會，點覆？",
+        "options": [
+          {
+            "text": "Thanks for flagging! Since it's just the headline color, could we handle this over email to save everyone a meeting? I vote for green!",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 幫自己同全組慳返 45 分鐘！",
+            "outcomeDetail": "以「幫大家慳時間」為由兼直接比咗自己意見，同事即刻 Cancel 咗個會，全組暗中稱你做英雄。"
+          },
+          {
+            "text": "This doesn't need a meeting. Just send me an email next time.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 被封為「辦公室冷面殺手」",
+            "outcomeDetail": "雖然慳到時間，但語氣太似教訓人，隔籬組同事從此有咩好事都唔再搵你。"
+          }
+        ]
+      },
+      {
+        "id": "sc-18",
+        "tag": "放假前交帶客戶",
+        "situation": "你星期四、五請咗年假去旅行，已經同同事 Mandy 交接好晒。你想放假前通知客戶免得佢哋搵你唔到發脾氣，點寫？",
+        "options": [
+          {
+            "text": "Quick heads-up that I'll be on leave Thu–Fri. Mandy (CC'd) is kindly covering for me and has full context on our Q4 deliverables.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 全程安心放假，零奪命追魂 Call！",
+            "outcomeDetail": "提早預告＋CC 代理人＋講明對方有 full context，客戶即刻覺得你哋公司交接超專業。"
+          },
+          {
+            "text": "I am on vacation tomorrow so please don't email me until Monday.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 客戶覺得被冷落，直接打電話去總機搵你阿頭",
+            "outcomeDetail": "無交接人選又叫客唔好搵你，最後老細喺你上機前打嚟問你份檔喺邊。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 05",
+    "date": "2026-12-05",
+    "category": "釐清需求",
+    "title": "釐清含糊需求",
+    "subtitle": "套出對方真實要求必備 10 詞",
+    "icon": "🔍",
+    "words": [
+      {
+        "id": "v05-01",
+        "rarity": "R",
+        "word": "clarify",
+        "pos": "v.",
+        "phonetic": "/ˈklær.ə.faɪ/",
+        "zhMeaning": "澄清、釐清細節",
+        "cantoneseVibe": "「唔明唔好自己估！問 clarify 幫自己慳返做白工。」",
+        "exampleEn": "Could we clarify the target audience before drafting?",
+        "exampleZh": "落筆之前可唔可以先釐清目標受眾？"
+      },
+      {
+        "id": "v05-02",
+        "rarity": "R",
+        "word": "align",
+        "pos": "v.",
+        "phonetic": "/əˈlaɪn/",
+        "zhMeaning": "對齊、達成一致共識",
+        "cantoneseVibe": "「返工萬能動詞！對齊想法、目標、日期全部都用 align。」",
+        "exampleEn": "Let's align on the main KPI before kicking off.",
+        "exampleZh": "開工前我哋先對齊主要績效指標。"
+      },
+      {
+        "id": "v05-03",
+        "rarity": "R",
+        "word": "scope",
+        "pos": "n. / v.",
+        "phonetic": "/skəʊp/",
+        "zhMeaning": "工作範圍、範疇評估",
+        "cantoneseVibe": "「開波前一定要白紙黑字鎖實 scope，否則改到天荒地老！」",
+        "exampleEn": "Let's confirm the exact scope of the Macau roadshow.",
+        "exampleZh": "我哋先確認澳門路演嘅具體工作範圍。"
+      },
+      {
+        "id": "v05-04",
+        "rarity": "R",
+        "word": "brief",
+        "pos": "n. / v.",
+        "phonetic": "/briːf/",
+        "zhMeaning": "需求簡報、向團隊交代任務",
+        "cantoneseVibe": "「設計／外判開工前嘅要求單就係 brief！」",
+        "exampleEn": "I'll brief the agency as soon as you confirm the copy.",
+        "exampleZh": "你一確認文案，我就即刻向廣告公司交代需求。"
+      },
+      {
+        "id": "v05-05",
+        "rarity": "R",
+        "word": "deliverable",
+        "pos": "n.",
+        "phonetic": "/dɪˈlɪv.ər.ə.bəl/",
+        "zhMeaning": "具體交付成果、產出物",
+        "cantoneseVibe": "「唔好只講『要做啲嘢』，問清楚具體 deliverables 有邊幾件！」",
+        "exampleEn": "Our main deliverables are one backdrop and three teasers.",
+        "exampleZh": "我哋主要嘅交付物係一塊背板同三條預告片。"
+      },
+      {
+        "id": "v05-06",
+        "rarity": "R",
+        "word": "specify",
+        "pos": "v.",
+        "phonetic": "/ˈspes.ɪ.faɪ/",
+        "zhMeaning": "具體說明、指明",
+        "cantoneseVibe": "「老細講到好虛？禮貌請佢 specify 想要邊個版本。」",
+        "exampleEn": "Could you specify which regional markets to include?",
+        "exampleZh": "可唔可以指明需要涵蓋邊幾個區域市場？"
+      },
+      {
+        "id": "v05-07",
+        "rarity": "SR",
+        "word": "on the same page",
+        "pos": "idiom",
+        "phonetic": "/ɒn ðə seɪm peɪdʒ/",
+        "zhMeaning": "理解一致、有共識",
+        "cantoneseVibe": "「確保大家諗緊同一件事，避免做到尾先發現貨不對辦！」",
+        "exampleEn": "Just to make sure we're on the same page, are we picking Option A?",
+        "exampleZh": "確保我哋理解一致，我哋係揀方案 A 冇錯吖嘛？"
+      },
+      {
+        "id": "v05-08",
+        "rarity": "SR",
+        "word": "walk through",
+        "pos": "phr. v.",
+        "phonetic": "/wɔːk θruː/",
+        "zhMeaning": "逐步講解、帶對方走一遍",
+        "cantoneseVibe": "「比 explain 更親切互動：Could you walk me through...」",
+        "exampleEn": "Could you walk me through your expectations for this report?",
+        "exampleZh": "可唔可以同我講解一下你對呢份報告嘅期望？"
+      },
+      {
+        "id": "v05-09",
+        "rarity": "SR",
+        "word": "assumption",
+        "pos": "n.",
+        "phonetic": "/əˈsʌmp.ʃən/",
+        "zhMeaning": "前提假設",
+        "cantoneseVibe": "「寫明你嘅 working assumptions，對方唔反對就當默認！」",
+        "exampleEn": "I'm working off the assumption that our budget cap is MOP 25,000.",
+        "exampleZh": "我目前係基於預算上限為澳門幣兩萬五呢個前提去規劃。"
+      },
+      {
+        "id": "v05-10",
+        "rarity": "SSR",
+        "word": "nuance",
+        "pos": "n.",
+        "phonetic": "/ˈnjuː.ɑːns/",
+        "zhMeaning": "細微差別、言外之意",
+        "cantoneseVibe": "「'if I missed any nuance' — 講出呢個字即刻顯得英文高兩個層次！」",
+        "exampleEn": "Please jump in if I've missed any nuance from our call.",
+        "exampleZh": "如果我有遺漏任何通話入面嘅細節微意，請隨時補充。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d05-1",
+        "rarity": "R",
+        "category": "釐清需求",
+        "phrase": "Just to make sure we're on the same page, are you thinking A or B?",
+        "shortPhrase": "make sure we're on the same page",
+        "zhMeaning": "為咗確保我哋理解一致，你係諗緊方案 A 定方案 B？",
+        "cantoneseInner": "「你講到九唔搭八，不如我俾兩個選擇你揀，免得我白做！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Just to make sure",
+          "we're on the same page,",
+          "are you thinking",
+          "A or B?"
+        ],
+        "tip": "問開放式問題 'What do you mean?' 好易顯得無禮貌兼引出另一段含糊回覆；收窄成 A 定 B 選擇題，效率高十倍。",
+        "email": {
+          "subject": "Quick clarification on homepage banner brief",
+          "highlightText": "Just to make sure we're on the same page, are you thinking A or B?",
+          "body": "Hi Marcus,\n\nBefore design kicks off the mockups, I wanted to double-check the main CTA. Just to make sure we're on the same page, are you thinking A or B?\n\nA) Drive users straight to the pricing page\nB) Open a quick demo request form\n\nOnce confirmed, we'll have drafts ready by Thursday.\n\nThanks,\nAlex"
+        }
+      },
+      {
+        "id": "d05-2",
+        "rarity": "SR",
+        "category": "釐清需求",
+        "phrase": "Could you walk me through what success looks like for this piece?",
+        "shortPhrase": "what success looks like for this",
+        "zhMeaning": "可唔可以同我講下呢項工作做到點樣先算達標？",
+        "cantoneseInner": "「老細你淨係話『整靚啲、大氣啲』，可唔可以講人話講清楚標準呀？」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Could you walk me through",
+          "what success",
+          "looks like",
+          "for this piece?"
+        ],
+        "tip": "外企管理層超受落呢句！問 'what success looks like' 聽落好有大局觀，實質係逼對方交出具體驗收標準，費事改稿改到第 18 版。",
+        "email": {
+          "subject": "Aligning on the Q2 customer survey goals",
+          "highlightText": "could you walk me through what success looks like for this piece?",
+          "body": "Hi Joanne,\n\nExcited to get the customer survey rolling. Before drafting the questions, could you walk me through what success looks like for this piece?\n\nSpecifically, are we prioritizing response volume, or deep feedback from enterprise accounts?\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d05-3",
+        "rarity": "SSR",
+        "category": "釐清需求",
+        "phrase": "Here's my understanding so far — please jump in if I've missed any nuance.",
+        "shortPhrase": "jump in if I've missed any nuance",
+        "zhMeaning": "以下係我目前嘅理解——如果我有咩細節理解錯咗，唔該隨時出聲指正",
+        "cantoneseInner": "「我寫晒白紙黑字喺度啦，你唔出聲即係同意，陣間唔好轉口風呀！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Here's my understanding",
+          "so far —",
+          "please jump in",
+          "if I've missed",
+          "any nuance."
+        ],
+        "tip": "職場防甩鑊必學技！對方口頭講完一堆模糊要求，用呢句將你嘅理解寫成 3 點 Bullet 覆返佢，既專業又有文字留底。",
+        "email": {
+          "subject": "Confirming scope for the Macau roadshow",
+          "highlightText": "Here's my understanding so far — please jump in if I've missed any nuance.",
+          "body": "Hi Raymond,\n\nThanks for the quick chat earlier. Here's my understanding so far — please jump in if I've missed any nuance.\n\n- Target date: June 12\n- Deliverables: 1 backdrop + 3 social teasers\n- Budget cap: MOP 25,000\n\nI'll brief the vendor once you confirm.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-05",
+        "sentence": "Kindly do the needful before Friday.",
+        "isSafe": false,
+        "category": "老套語病",
+        "verdictTag": "古董英式 ＋ 含糊唔清",
+        "cantoneseExplain": "'do the needful' 係十九世紀遺留落嚟嘅官僚用語，現代國際職場睇到會一頭霧水兼覺得你唔知自己想人做乜。",
+        "betterAlternative": "Could you please approve the invoice by Friday?"
+      },
+      {
+        "id": "sw-20",
+        "sentence": "Here's my understanding so far — please jump in if I've missed any nuance.",
+        "isSafe": true,
+        "category": "釐清需求",
+        "verdictTag": "防甩鑊留底必備",
+        "cantoneseExplain": "語氣客氣謙遜，實質幫你將模糊嘅口頭指示變成白紙黑字共識，保護自己超有用。",
+        "betterAlternative": "下面配 3 個簡潔 Bullet points，對方一眼就掃得完。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-05",
+        "tag": "老細講到一嚿雲",
+        "situation": "老細喺走廊同你講「整份大氣啲、有驚喜嘅 Q3 報告」，完全無講重點同頁數。你想問清楚又唔想顯得自己無腦，點寫信？",
+        "options": [
+          {
+            "text": "Before drafting the Q3 deck, could you walk me through what success looks like here? Are we aiming for a 5-slide exec summary or a deep-dive by region?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 老細大讚你夠醒目有條理！",
+            "outcomeDetail": "用 'what success looks like' 加二選一問題，老細 10 秒就覆你「5 頁高層摘要就夠」，慳返你成晚做白工。"
+          },
+          {
+            "text": "What do you mean by 'impressive'? Your instruction is not clear enough.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 觸發「老細覺得你質疑佢」警報",
+            "outcomeDetail": "直接話老細指示唔清楚，老細覺得你唔識變通仲串佢，結果叫你「自己諗完交兩版過嚟睇」。"
+          }
+        ]
+      },
+      {
+        "id": "sc-19",
+        "tag": "開完會驚人賴帳",
+        "situation": "啱啱開完跨部門會，設計組口頭應承星期四交初稿、法務組應承星期五批核，但你知佢哋成日轉頭就唔記得。點做最聰明？",
+        "options": [
+          {
+            "text": "Sharing a quick recap of what we aligned on today. Below are the key action items with owners and target dates...",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 全組準時交貨，無人敢失憶！",
+            "outcomeDetail": "親切有禮嘅 Recap 加上清晰 `@負責人 + 日期`，每個人都有白紙黑字記住自己嘅承諾。"
+          },
+          {
+            "text": "I am writing this down as proof so nobody can deny what they promised in the meeting.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 成為全公司最防備嘅對象",
+            "outcomeDetail": "目的係留底冇錯，但千萬唔好將「我驚你賴帳」講出口，用專業 Recap 包裝先係王道。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 06",
+    "date": "2026-12-06",
+    "category": "劃清界線",
+    "title": "劃清界線與太極推手",
+    "subtitle": "優雅擋加單、講明權責 10 詞",
+    "icon": "🥋",
+    "words": [
+      {
+        "id": "v06-01",
+        "rarity": "R",
+        "word": "boundary",
+        "pos": "n.",
+        "phonetic": "/ˈbaʊn.dri/",
+        "zhMeaning": "界線、邊界",
+        "cantoneseVibe": "「職場保命要先立好 boundaries，唔好做有求必應工具人！」",
+        "exampleEn": "Setting clear boundaries helps both teams deliver on time.",
+        "exampleZh": "劃清清晰界線有助兩個團隊都準時交貨。"
+      },
+      {
+        "id": "v06-02",
+        "rarity": "R",
+        "word": "phase",
+        "pos": "n.",
+        "phonetic": "/feɪz/",
+        "zhMeaning": "階段、期數（如 Phase 2）",
+        "cantoneseVibe": "「Phase 2 係職場最大嘅百寶袋，所有臨時加料一律掟入去！」",
+        "exampleEn": "Let's save the extra dashboard widgets for Phase 2.",
+        "exampleZh": "額外嘅儀表板組件我哋留返第二期先做啦。"
+      },
+      {
+        "id": "v06-03",
+        "rarity": "R",
+        "word": "trade-off",
+        "pos": "n.",
+        "phonetic": "/ˈtreɪd.ɒf/",
+        "zhMeaning": "取捨、權衡代價",
+        "cantoneseVibe": "「又要快又要多嘢？客觀講出 trade-off 由對方自己揀！」",
+        "exampleEn": "The trade-off is that adding new charts shifts delivery by two days.",
+        "exampleZh": "代價係加新圖表會令交貨期順延兩日。"
+      },
+      {
+        "id": "v06-04",
+        "rarity": "R",
+        "word": "backlog",
+        "pos": "n.",
+        "phonetic": "/ˈbæk.lɒɡ/",
+        "zhMeaning": "待辦清單、積壓需求池",
+        "cantoneseVibe": "「話幫佢記落 backlog，對方感覺受重視但你唔洗即時做！」",
+        "exampleEn": "I've logged that feature request in our post-launch backlog.",
+        "exampleZh": "我已經將呢個功能建議記低喺上線後嘅待辦池。"
+      },
+      {
+        "id": "v06-05",
+        "rarity": "R",
+        "word": "redirect",
+        "pos": "v.",
+        "phonetic": "/ˌriː.daɪˈrekt/",
+        "zhMeaning": "轉介、引導至正確窗口",
+        "cantoneseVibe": "「唔關你部事？優雅 redirect 對方去啱嘅部門就唔算卸膊！」",
+        "exampleEn": "Let me redirect you to our Legal desk for contract terms.",
+        "exampleZh": "等我幫你轉介去法務部處理合約條款。"
+      },
+      {
+        "id": "v06-06",
+        "rarity": "R",
+        "word": "flag",
+        "pos": "v.",
+        "phonetic": "/flæɡ/",
+        "zhMeaning": "標記提醒、預先指出風險",
+        "cantoneseVibe": "「just flagging that... — 職場最溫和又最有力嘅預警動詞！」",
+        "exampleEn": "Just flagging that extra edits will require two more days.",
+        "exampleZh": "先提一聲，額外修改會需要多兩日時間。"
+      },
+      {
+        "id": "v06-07",
+        "rarity": "SR",
+        "word": "park",
+        "pos": "v.",
+        "phonetic": "/pɑːk/",
+        "zhMeaning": "暫時擱置、先放一邊",
+        "cantoneseVibe": "「let's park this — 開會離題或者臨尾加料嘅一秒叫停詞！」",
+        "exampleEn": "Great point — let's park it for now and revisit after launch.",
+        "exampleZh": "好提議——我哋暫時擺埋一邊，上線後再返轉頭傾。"
+      },
+      {
+        "id": "v06-08",
+        "rarity": "SR",
+        "word": "jeopardize",
+        "pos": "v.",
+        "phonetic": "/ˈdʒep.ə.daɪz/",
+        "zhMeaning": "危及、令（進度／成果）面臨風險",
+        "cantoneseVibe": "「搬出『危及上線日』做理由擋加單，老細都會企你嗰邊！」",
+        "exampleEn": "Adding scope now could jeopardize Monday's launch date.",
+        "exampleZh": "而家臨時加需求好可能會影響星期一如期上線。"
+      },
+      {
+        "id": "v06-09",
+        "rarity": "SR",
+        "word": "scope creep",
+        "pos": "n.",
+        "phonetic": "/skəʊp kriːp/",
+        "zhMeaning": "需求蔓延（項目越加越多無止境）",
+        "cantoneseVibe": "「客今日加少少、聽日又加少少？呢個就係經典 scope creep！」",
+        "exampleEn": "Clear sign-off milestones help us prevent scope creep.",
+        "exampleZh": "清晰嘅階段批核可以幫我哋防止需求不斷蔓延。"
+      },
+      {
+        "id": "v06-10",
+        "rarity": "SSR",
+        "word": "remit",
+        "pos": "n.",
+        "phonetic": "/ˈriː.mɪt/",
+        "zhMeaning": "職責範圍、權限範疇",
+        "cantoneseVibe": "「outside our remit = 唔關我哋部門事（斯文高雅百倍版）！」",
+        "exampleEn": "Tax reissues fall outside our team's remit, so I'm looping in Finance.",
+        "exampleZh": "重開發票唔屬於我哋團隊職責，所以我拉埋財務部入嚟。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d06-1",
+        "rarity": "R",
+        "category": "劃清界線",
+        "phrase": "That falls outside our team's remit, so I'm looping in Finance to point you in the right direction.",
+        "shortPhrase": "falls outside our team's remit",
+        "zhMeaning": "呢部分唔係我哋部門職責範圍，我拉埋財務部入嚟帶你搵啱人跟進",
+        "cantoneseInner": "「呢壇嘢關我鬼事咩！不過我唔會就咁踢波，順手幫你拉埋負責嗰個入嚟！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "That falls outside",
+          "our team's remit,",
+          "so I'm looping in",
+          "Finance to help."
+        ],
+        "tip": "'falls outside our remit / scope' 比 'That's not my job' 斯文一百倍！重點係後半句要「順手拉啱人入嚟（loop in）」，咁就唔會畀人話你卸膊。",
+        "email": {
+          "subject": "Re: Tax invoice reissue request",
+          "highlightText": "That falls outside our team's remit, so I'm looping in Finance to point you in the right direction.",
+          "body": "Hi Patrick,\n\nThanks for reaching out. That falls outside our team's remit, so I'm looping in Finance to point you in the right direction.\n\n@Ivy — could your team advise Patrick on reissuing invoice #9921? Thanks so much!\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d06-2",
+        "rarity": "SR",
+        "category": "劃清界線",
+        "phrase": "That's a great idea — let's park it for Phase 2 so we don't jeopardize the launch date.",
+        "shortPhrase": "park it for Phase 2",
+        "zhMeaning": "呢個提議好好——不如放去第二期先做，免得影響今次如期上線",
+        "cantoneseInner": "「就嚟交貨先臨時加功能？想玩死我呀？幫你擺去第二期慢慢諗啦！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "That's a great idea —",
+          "let's park it",
+          "for Phase 2",
+          "so we don't jeopardize",
+          "the launch date."
+        ],
+        "tip": "'park it for Phase 2'（先擺埋一邊留返二期）係 IT、Marketing 同 PM 界救命神句！先讚個 Idea 好，再搬出「準時上線」做擋箭牌，無敵。",
+        "email": {
+          "subject": "Re: Adding a live chat widget before launch",
+          "highlightText": "That's a great idea — let's park it for Phase 2 so we don't jeopardize the launch date",
+          "body": "Hi Karen,\n\nThat's a great idea — let's park it for Phase 2 so we don't jeopardize the launch date next Monday.\n\nI've logged it in our post-launch backlog so we can scope it right after v1 goes live.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d06-3",
+        "rarity": "SSR",
+        "category": "劃清界線",
+        "phrase": "We're happy to include this addition; just flagging that it will shift the timeline by two days.",
+        "shortPhrase": "just flagging that it will shift the timeline",
+        "zhMeaning": "我哋好樂意加埋呢項改動；不過先提一聲，交期要順延兩日",
+        "cantoneseInner": "「加嘢可以呀，但唔好諗住要我通宵啃晒，加錢加時間天公地道！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "We're happy to include",
+          "this addition;",
+          "just flagging that",
+          "it will shift the timeline",
+          "by two days."
+        ],
+        "tip": "呢招叫「Yes, and here is the trade-off」。客或者老細臨時加料，唔好死忍硬接，用 'just flagging that...' 平靜講明代價，由佢自己決定加唔加。",
+        "email": {
+          "subject": "Re: Adding two extra data slides to Friday's deck",
+          "highlightText": "We're happy to include this addition; just flagging that it will shift the timeline by two days",
+          "body": "Hi Steven,\n\nWe're happy to include this addition; just flagging that it will shift the timeline by two days since we'll need fresh numbers from Analytics.\n\nLet me know if you'd prefer to keep Friday's deadline with the original scope, or move delivery to Tuesday with the new slides.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-15",
+        "sentence": "That's not my job. Please ask IT.",
+        "isSafe": false,
+        "category": "劃清界線",
+        "verdictTag": "態度生硬似踢波",
+        "cantoneseExplain": "就算真係唔關你事，直接講 'not my job' 會畀人標籤做「唔肯配合嘅卸膊同事」。",
+        "betterAlternative": "That falls outside our team's remit, so I'm looping in IT to point you in the right direction."
+      },
+      {
+        "id": "sw-18",
+        "sentence": "That's a great idea — let's park it for Phase 2 so we don't jeopardize the launch date.",
+        "isSafe": true,
+        "category": "劃清界線",
+        "verdictTag": "優雅防加單",
+        "cantoneseExplain": "先肯認對方想法，再搬出共同目標（如期上線）作為理據押後，拒絕得令人心服口服。",
+        "betterAlternative": "補一句 'I've logged it in our backlog'，對方會覺得你真係有認真記低。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-06",
+        "tag": "被人亂踢波",
+        "situation": "客戶服務部突然發信叫你幫個客重開舊年嘅稅務發票，但呢件事明明係財務部負責。點推走先唔會被人話卸膊？",
+        "options": [
+          {
+            "text": "That falls outside our team's remit, so I'm looping in @Ivy from Finance to help get this reissued for you.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 完美太極推手，口碑不跌反升！",
+            "outcomeDetail": "清晰劃清界線又順手幫佢接駁財務部，對方完全無得投訴仲多謝你幫手轉介。"
+          },
+          {
+            "text": "Not my job. Please go ask Finance yourself.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 遭 CC 阿頭投訴「態度不合作」",
+            "outcomeDetail": "冷冰冰一句 'Not my job' 被截圖轉發，雖然道理喺你度，但形象分直接扣清光。"
+          }
+        ]
+      },
+      {
+        "id": "sc-20",
+        "tag": "同事神救援點報答",
+        "situation": "尋日 Demo 前系統突然死機，技術部 Ben 衝出嚟幫你 15 分鐘救返好，令你順利過關。你想答謝佢，點做最識做？",
+        "options": [
+          {
+            "text": "（發信畀 Ben 同 CC 佢阿頭）Just wanted to give Ben his flowers — his quick thinking saved us hours yesterday before the client pitch!",
+            "isCorrect": true,
+            "outcomeTitle": "✅ Ben 開心到飛起，以後你有事佢一定衝第一！",
+            "outcomeDetail": "私下請飲咖啡固然好，公開 CC 佢阿頭讚佢幫到手（give him his flowers）仲幫佢儲年終考績，人脈直接拉滿！"
+          },
+          {
+            "text": "（淨係喺 Slack 覆咗個 👍 Emoji 就完）",
+            "isCorrect": false,
+            "outcomeTitle": "💀 錯過絕佳職場儲人情機會",
+            "outcomeDetail": "無做錯嘢，但對方花晒心血幫你救命只換嚟一個手指公，下次緊急關頭未必再幫你搏命。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 07",
+    "date": "2026-12-07",
+    "category": "會議跟進",
+    "title": "開會跟進與 Recap",
+    "subtitle": "會議紀要留底自保 10 詞",
+    "icon": "📝",
+    "words": [
+      {
+        "id": "v07-01",
+        "rarity": "R",
+        "word": "recap",
+        "pos": "n. / v.",
+        "phonetic": "/ˈriː.kæp/",
+        "zhMeaning": "簡要重溫、會議摘要",
+        "cantoneseVibe": "「開完會出 quick recap，白紙黑字釘死大家講過嘅嘢！」",
+        "exampleEn": "Sharing a quick recap of today's product sync below.",
+        "exampleZh": "以下分享今日產品會議嘅簡單總結。"
+      },
+      {
+        "id": "v07-02",
+        "rarity": "R",
+        "word": "action item",
+        "pos": "n.",
+        "phonetic": "/ˈæk.ʃən ˌaɪ.təm/",
+        "zhMeaning": "待辦跟進事項",
+        "cantoneseVibe": "「開會最怕吹完水無下文，最後一定要列齊 action items！」",
+        "exampleEn": "Here are the three action items agreed upon today.",
+        "exampleZh": "以下係今日達成共識嘅三項跟進事項。"
+      },
+      {
+        "id": "v07-03",
+        "rarity": "R",
+        "word": "owner",
+        "pos": "n.",
+        "phonetic": "/ˈəʊ.nər/",
+        "zhMeaning": "負責人、主導人",
+        "cantoneseVibe": "「邊個孭飛就寫喺 Owner 欄，避免下星期開會互指！」",
+        "exampleEn": "Let's assign a clear owner and due date to each task.",
+        "exampleZh": "我哋幫每項任務都指派明確負責人同完成日。"
+      },
+      {
+        "id": "v07-04",
+        "rarity": "R",
+        "word": "takeaway",
+        "pos": "n.",
+        "phonetic": "/ˈteɪk.ə.weɪ/",
+        "zhMeaning": "核心重點、結論收穫",
+        "cantoneseVibe": "「唔止係外賣！key takeaways 係報告同會議嘅核心結論！」",
+        "exampleEn": "My top takeaway from the workshop is to simplify onboarding.",
+        "exampleZh": "今次工作坊我最大嘅結論重點係要簡化新客引導流程。"
+      },
+      {
+        "id": "v07-05",
+        "rarity": "R",
+        "word": "next steps",
+        "pos": "n. (pl.)",
+        "phonetic": "/nekst steps/",
+        "zhMeaning": "下一步行動計劃",
+        "cantoneseVibe": "「一封好嘅 Recap 信尾必須有 Next Steps 先叫專業！」",
+        "exampleEn": "Please review the proposed next steps and confirm.",
+        "exampleZh": "請檢視建議嘅下一步行動並確認。"
+      },
+      {
+        "id": "v07-06",
+        "rarity": "R",
+        "word": "minutes",
+        "pos": "n. (pl.)",
+        "phonetic": "/ˈmɪn.ɪts/",
+        "zhMeaning": "正式會議紀錄（必用複數）",
+        "cantoneseVibe": "「meeting minutes 唔係『幾分鐘』，係正式會議紀錄呀！」",
+        "exampleEn": "I've filed the official meeting minutes in the project folder.",
+        "exampleZh": "我已經將正式會議紀錄歸檔喺專案資料夾。"
+      },
+      {
+        "id": "v07-07",
+        "rarity": "SR",
+        "word": "reconvene",
+        "pos": "v.",
+        "phonetic": "/ˌriː.kənˈviːn/",
+        "zhMeaning": "再次召集開會、重聚續議",
+        "cantoneseVibe": "「講 let's reconvene next Tuesday 比 meet again 型好多！」",
+        "exampleEn": "Let's reconvene next Tuesday once Legal finishes the review.",
+        "exampleZh": "等法務部審完，我哋下星期二再重新開會跟進。"
+      },
+      {
+        "id": "v07-08",
+        "rarity": "SR",
+        "word": "hold off",
+        "pos": "phr. v.",
+        "phonetic": "/həʊld ɒf/",
+        "zhMeaning": "暫緩、先按兵不動",
+        "cantoneseVibe": "「等人批核先郁手？寫 hold off on X until Y 最清晰！」",
+        "exampleEn": "We agreed to hold off on the rollout until Risk signs off.",
+        "exampleZh": "我哋同意暫緩推出，等風控部簽批先繼續。"
+      },
+      {
+        "id": "v07-09",
+        "rarity": "SR",
+        "word": "sign-off",
+        "pos": "n.",
+        "phonetic": "/ˈsaɪn.ɒf/",
+        "zhMeaning": "正式批核、簽字同意",
+        "cantoneseVibe": "「老細同客最終拍板確認，記得留低 Email sign-off 自保！」",
+        "exampleEn": "We just need final sign-off from Marketing to go live.",
+        "exampleZh": "只要市場部最終簽批，我哋就可以正式上線。"
+      },
+      {
+        "id": "v07-10",
+        "rarity": "SSR",
+        "word": "for visibility",
+        "pos": "phr.",
+        "phonetic": "/fɔː ˌvɪz.əˈbɪl.ə.ti/",
+        "zhMeaning": "為確保資訊透明、讓各方知悉",
+        "cantoneseVibe": "「跨部門自保神詞！平靜寫出卡關喺邊個位，零火藥味又唔食死貓！」",
+        "exampleEn": "For visibility, dev work is paused pending compliance sign-off.",
+        "exampleZh": "讓大家知悉，開發工作目前因等待合規簽批而暫停。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d07-1",
+        "rarity": "R",
+        "category": "會議跟進",
+        "phrase": "Sharing a quick recap of what we aligned on today.",
+        "shortPhrase": "Sharing a quick recap of what we aligned on",
+        "zhMeaning": "簡單總結一下我哋今日開會達成嘅共識",
+        "cantoneseInner": "「趁大家仲未失憶，即刻出封紀要釘死邊個應承咗做乜！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Sharing a quick recap",
+          "of what we",
+          "aligned on",
+          "today."
+        ],
+        "tip": "用 'aligned on'（達成共識）比 'talked about' 更有執行力。開完重要會議 1 個鐘內發 Recap，你喺團隊入面嘅專業度會瞬間飆升。",
+        "email": {
+          "subject": "Recap & next steps: Weekly product sync (May 14)",
+          "highlightText": "Sharing a quick recap of what we aligned on today:",
+          "body": "Hi everyone,\n\nThanks for the productive session. Sharing a quick recap of what we aligned on today:\n\n- Key decision: Launch in HK & Macau first, Taiwan in Q3\n- Next step: Legal review kicks off tomorrow\n\nFeel free to reply if I missed anything.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d07-2",
+        "rarity": "SR",
+        "category": "會議跟進",
+        "phrase": "Below are the key action items along with owners and target dates.",
+        "shortPhrase": "key action items with owners and target dates",
+        "zhMeaning": "以下係主要跟進事項，附有負責人同目標完成日期",
+        "cantoneseInner": "「名我就寫晒出嚟啦，下星期開會唔好同我講『以為係佢做』呀！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Below are the",
+          "key action items",
+          "along with owners",
+          "and target dates."
+        ],
+        "tip": "寫會議紀錄最忌得任務無名氏！一定寫明 `@人名 + 任務 + 日期`（Owner + Target Date），既清晰又唔會顯得你專登捉人痛腳。",
+        "email": {
+          "subject": "Action items: Q3 campaign kickoff",
+          "highlightText": "Below are the key action items along with owners and target dates:",
+          "body": "Hi Team,\n\nGreat energy in today's kickoff! Below are the key action items along with owners and target dates:\n\n- @Emily: Share draft media plan (by Thu)\n- @Jason: Confirm influencer shortlist (by Fri)\n- @Alex: Book photoshoot studio (by Mon)\n\nLet's reconvene next Tuesday at 10 AM.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d07-3",
+        "rarity": "SSR",
+        "category": "會議跟進",
+        "phrase": "For visibility, we agreed to hold off on X until Y is signed off.",
+        "shortPhrase": "For visibility, we agreed to hold off on X",
+        "zhMeaning": "畀大家知一聲，我哋同意暫緩 X，等 Y 批核咗先繼續",
+        "cantoneseInner": "「唔係我唔郁手做，係佢仲未簽批咋！我寫明畀全部人睇，唔好賴我！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "For visibility,",
+          "we agreed to",
+          "hold off on X",
+          "until Y is",
+          "signed off."
+        ],
+        "tip": "'For visibility'（為咗令資訊透明）係跨部門留底自保神器！語氣完全客觀中立，但老細一眼就會睇得出卡關喺邊個位。",
+        "email": {
+          "subject": "Status note: Payment gateway integration",
+          "highlightText": "For visibility, we agreed to hold off on frontend checkout changes until the compliance checklist is signed off by Risk.",
+          "body": "Hi all,\n\nFollowing up on this morning's call. For visibility, we agreed to hold off on frontend checkout changes until the compliance checklist is signed off by Risk.\n\nAs soon as we get the green light, dev will pick this right back up.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-07",
+        "sentence": "Sorry for disturb, can you check this?",
+        "isSafe": false,
+        "category": "港式英文地雷",
+        "verdictTag": "文法錯誤 ＋ 過份卑微",
+        "cantoneseExplain": "第一，'for' 後面應該跟動名詞 'disturbing'；第二，返工問公事唔洗未開口就認自己「騷擾緊人」，會削弱你嘅專業氣場。",
+        "betterAlternative": "Hi! When you have a moment, could you take a quick look at this?"
+      },
+      {
+        "id": "sw-21",
+        "sentence": "Please advise.",
+        "isSafe": false,
+        "category": "語氣太衝",
+        "verdictTag": "冷冰冰兼甩波",
+        "cantoneseExplain": "就咁掟句 'Please advise.' 喺信尾，好似你完全無諗過方案就將個波推返畀對方，加上語氣偏生硬。",
+        "betterAlternative": "I'd lean toward Option A — let me know how you'd like to proceed!"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-07",
+        "tag": "臨上線前加料",
+        "situation": "活動網頁聽日就上線，客戶今日下晝突然話想加多一個即時抽獎轉盤功能。你想守住聽日嘅上線時間，點覆？",
+        "options": [
+          {
+            "text": "Love the engagement angle — let's park the wheel for Phase 2 so we don't jeopardize tomorrow's launch, and I'll scope it right after we go live.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 客戶收貨兼準時上線！",
+            "outcomeDetail": "先讚佢個想法有創意，再以「保住聽日如期上線」為由自然移去二期，客戶覺得你極專業。"
+          },
+          {
+            "text": "No way, it's too late. We already locked the scope two weeks ago.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 客戶要求即刻開緊急投訴會",
+            "outcomeDetail": "硬碰硬講 'No way' 令客覺得你唔肯服務佢，結果你成個下晝都要陪老細氹返個客。"
+          }
+        ]
+      },
+      {
+        "id": "sc-21",
+        "tag": "中伏要幫老細拍板",
+        "situation": "星期五晚戶外客戶晚宴好可能打三號風球，你搵好咗兩個室內後備場地（A 同價但細少少；B 要改期但 4 個 VIP 唔得）。點向老細匯報？",
+        "options": [
+          {
+            "text": "I've weighed two backup options below and recommend Option A so we keep the Friday date — let me know if you'd like us to pivot.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 老細 5 秒批核，仲讚你有擔當！",
+            "outcomeDetail": "帶住分析同明確建議（Option A）去見老細，佢只需講一聲 'Approved'，呢個就係高階幕僚思維。"
+          },
+          {
+            "text": "There might be a typhoon on Friday! What should we do now? Please advise.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 老細眉頭深鎖：「你唔係負責人咩？」",
+            "outcomeDetail": "只丟問題唔比方案，將個煩惱直接掟落老細頭上，專業評分即刻大減。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 08",
+    "date": "2026-12-08",
+    "category": "跨部門求救",
+    "title": "跨部門求幫手",
+    "subtitle": "求人幫手唔食檸檬 10 詞",
+    "icon": "🤝",
+    "words": [
+      {
+        "id": "v08-01",
+        "rarity": "R",
+        "word": "favor",
+        "pos": "n.",
+        "phonetic": "/ˈfeɪ.vər/",
+        "zhMeaning": "小忙、人情（英式作 favour）",
+        "cantoneseVibe": "「Subject 寫 Quick favor: 夠晒真誠，對方一看就知唔係大麻煩！」",
+        "exampleEn": "Quick favor — could you point me to the latest logo pack?",
+        "exampleZh": "想搵你幫個小忙——可唔可以話我知最新 Logo 檔喺邊？"
+      },
+      {
+        "id": "v08-02",
+        "rarity": "R",
+        "word": "spare",
+        "pos": "adj. / v.",
+        "phonetic": "/speər/",
+        "zhMeaning": "空閒的、抽出（時間）",
+        "cantoneseVibe": "「when you have a spare moment — 減低對方壓力嘅必殺客氣話！」",
+        "exampleEn": "No rush at all, just whenever you have a spare five minutes.",
+        "exampleZh": "完全唔急，等你得閒抽到五分鐘先望下就得。"
+      },
+      {
+        "id": "v08-03",
+        "rarity": "R",
+        "word": "locate",
+        "pos": "v.",
+        "phonetic": "/ləʊˈkeɪt/",
+        "zhMeaning": "找到、定位（檔案／資料）",
+        "cantoneseVibe": "「搵唔到份檔用 couldn't locate，比 can't find 更自然專業！」",
+        "exampleEn": "I couldn't locate the FY25 brand guidelines on SharePoint.",
+        "exampleZh": "我喺共享硬碟搵唔到 25 財年嘅品牌指引。"
+      },
+      {
+        "id": "v08-04",
+        "rarity": "R",
+        "word": "context",
+        "pos": "n.",
+        "phonetic": "/ˈkɒn.tekst/",
+        "zhMeaning": "背景脈絡、前因後果",
+        "cantoneseVibe": "「求人幫手先畀兩行 context，唔好令對方估你做緊乜！」",
+        "exampleEn": "For quick context, we're prepping slides for Friday's pitch.",
+        "exampleZh": "簡單交代背景，我哋正準備星期五提案用嘅簡報。"
+      },
+      {
+        "id": "v08-05",
+        "rarity": "R",
+        "word": "snag",
+        "pos": "n.",
+        "phonetic": "/snæɡ/",
+        "zhMeaning": "小阻滯、意料外的小卡關",
+        "cantoneseVibe": "「hit a small snag = 遇到少少卡關，聽落比 huge problem 淡定好多！」",
+        "exampleEn": "We hit a small snag exporting the regional churn report.",
+        "exampleZh": "我哋匯出區域流失率報表時遇到少少卡關。"
+      },
+      {
+        "id": "v08-06",
+        "rarity": "R",
+        "word": "expertise",
+        "pos": "n.",
+        "phonetic": "/ˌek.spɜːˈtiːz/",
+        "zhMeaning": "專業知識、專長",
+        "cantoneseVibe": "「求人前戴頂高帽讚佢 expertise，成功率即刻翻倍！」",
+        "exampleEn": "We'd really value your expertise on the tax clauses.",
+        "exampleZh": "我哋好重視你喺稅務條款方面嘅專業意見。"
+      },
+      {
+        "id": "v08-07",
+        "rarity": "SR",
+        "word": "pick your brain",
+        "pos": "idiom",
+        "phonetic": "/pɪk jɔː breɪn/",
+        "zhMeaning": "向你請教、借重你的智慧",
+        "cantoneseVibe": "「外國職場超親切請教講法，暗讚對方好叻仔！」",
+        "exampleEn": "Could I pick your brain on CRM filters when you have a moment?",
+        "exampleZh": "你得閒嗰陣可唔可以向你請教一下 CRM 篩選設定？"
+      },
+      {
+        "id": "v08-08",
+        "rarity": "SR",
+        "word": "sanity check",
+        "pos": "n.",
+        "phonetic": "/ˈsæn.ə.ti tʃek/",
+        "zhMeaning": "快速合理性檢查、把關覆核",
+        "cantoneseVibe": "「唔係叫你做，係叫你幫我望一眼睇下有冇離譜錯漏！」",
+        "exampleEn": "Would you mind doing a quick sanity check on my formulas?",
+        "exampleZh": "介唔介意幫我快速望一望啲 Excel 公式合唔合理？"
+      },
+      {
+        "id": "v08-09",
+        "rarity": "SR",
+        "word": "point in the right direction",
+        "pos": "idiom",
+        "phonetic": "/pɔɪnt ɪn ðə raɪt dɪˈrek.ʃən/",
+        "zhMeaning": "指點迷津、引路",
+        "cantoneseVibe": "「講明只係求指條明路，門檻極低，同事九成肯幫！」",
+        "exampleEn": "Could you point me in the right direction for vendor onboarding?",
+        "exampleZh": "可唔可以指點下我供應商建檔流程應該搵邊個部門？"
+      },
+      {
+        "id": "v08-10",
+        "rarity": "SSR",
+        "word": "legwork",
+        "pos": "n.",
+        "phonetic": "/ˈleɡ.wɜːk/",
+        "zhMeaning": "前期跑腿／資料蒐集等基礎功夫",
+        "cantoneseVibe": "「話畀對方聽 I've done the legwork（前期功夫我做晒），人哋至肯出手！」",
+        "exampleEn": "I've done the initial legwork and highlighted the only two new lines.",
+        "exampleZh": "前期準備功夫我已經做晒，仲高亮咗唯二新增嘅兩行。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d08-1",
+        "rarity": "R",
+        "category": "跨部門求救",
+        "phrase": "Would you happen to have 5 minutes to point me in the right direction?",
+        "shortPhrase": "point me in the right direction",
+        "zhMeaning": "你方唔方便抽 5 分鐘幫我指點下條路？",
+        "cantoneseInner": "「我真係搵唔到份嘢喺邊，救下我啦大佬，唔會阻你好耐！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Would you happen to",
+          "have 5 minutes",
+          "to point me",
+          "in the right direction?"
+        ],
+        "tip": "求人幫手最緊要「降低對方心理門檻」，講明只需 5 分鐘同埋只係求指路，對方九成都會好樂意答你。",
+        "email": {
+          "subject": "Quick favor: Where to find FY25 brand assets?",
+          "highlightText": "Would you happen to have 5 minutes to point me in the right direction?",
+          "body": "Hi Natalie,\n\nHope your week's going well! I'm putting together a partner deck and couldn't locate the updated logo pack on Drive.\n\nWould you happen to have 5 minutes to point me in the right direction? Totally fine whenever you have a spare moment.\n\nThanks a ton,\nAlex"
+        }
+      },
+      {
+        "id": "d08-2",
+        "rarity": "SR",
+        "category": "跨部門求救",
+        "phrase": "Could I pick your brain on this when you have a moment?",
+        "shortPhrase": "Could I pick your brain on this?",
+        "zhMeaning": "你得閒嗰陣可唔可以向你請教一下意見？",
+        "cantoneseInner": "「呢範你最熟，不如畀兩句貼士我，順便戴下你高帽！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Could I",
+          "pick your brain",
+          "on this",
+          "when you have",
+          "a moment?"
+        ],
+        "tip": "'pick your brain' 暗含「你好叻、我想借下你智慧」嘅讚美，特別適合搵資深同事或者其他 Team 專家幫手。記得附上背景資料唔好空手去問！",
+        "email": {
+          "subject": "Quick question on CRM export settings",
+          "highlightText": "could I pick your brain on this when you have a moment?",
+          "body": "Hi Derek,\n\nYou did an awesome job migrating the CRM last quarter. We're hitting a small snag pulling regional churn metrics — could I pick your brain on this when you have a moment?\n\nI've attached a screenshot of the filter we tried so you don't have to dig.\n\nThanks!\nAlex"
+        }
+      },
+      {
+        "id": "d08-3",
+        "rarity": "SSR",
+        "category": "跨部門求救",
+        "phrase": "I've done the initial legwork here — would you mind doing a quick sanity check?",
+        "shortPhrase": "done the initial legwork ... quick sanity check",
+        "zhMeaning": "前期功夫我已經做好咗——介唔介意幫手快速望一望有冇大問題？",
+        "cantoneseInner": "「唔係叫你幫我做晒呀，我已經做好 90%，你幫我望一眼睇下有冇計錯數就得！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "I've done the",
+          "initial legwork here —",
+          "would you mind doing",
+          "a quick sanity check?"
+        ],
+        "tip": "'legwork'（前期跑腿／整理功夫）＋ 'sanity check'（快速把關睇下合唔合理）係跨部門合作王牌組合！人哋最怕你掟個爛攤子過去，見你做足功課一定肯幫。",
+        "email": {
+          "subject": "Quick sanity check: Promo terms & conditions",
+          "highlightText": "I've done the initial legwork here — would you mind doing a quick sanity check",
+          "body": "Hi Clara,\n\nI've drafted the promo T&Cs based on last year's approved template and highlighted the only two new clauses in yellow.\n\nI've done the initial legwork here — would you mind doing a quick sanity check before we send it to external counsel?\n\nReally appreciate it,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-14",
+        "sentence": "I've done the initial legwork here — would you mind doing a quick sanity check?",
+        "isSafe": true,
+        "category": "跨部門求救",
+        "verdictTag": "高成功率求人句",
+        "cantoneseExplain": "講明前期功夫自己做晒，對方只需快速把關，跨部門同事見到會安心好多兼肯爽快幫手。",
+        "betterAlternative": "順手標明你最想佢幫手睇邊兩行／邊一頁，成功率接近 100%！"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-08",
+        "tag": "報表計錯細數",
+        "situation": "同事幫你覆核簡報時，發現第 8 頁嘅百分比加埋係 101%（因為四捨五入無對齊）。點回覆先顯得大體？",
+        "options": [
+          {
+            "text": "Good catch — I've adjusted the rounding on slide 8 and refreshed the link. Thanks for the sharp eye!",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 專業冷靜，同事對你好感加倍！",
+            "outcomeDetail": "乾脆承認＋迅速修正＋讚對方好眼力，成個過程唔到 30 秒就體面收科。"
+          },
+          {
+            "text": "Well, Excel automatically rounded it so it wasn't really my fault, but fine I will change it.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 獲封「死撐王」稱號",
+            "outcomeDetail": "怪 Excel 怪系統兼話 'fine'，同事以後見到你有錯都唔會再提你，等你出大醜。"
+          }
+        ]
+      },
+      {
+        "id": "sc-22",
+        "tag": "客戶臨尾加兩頁新圖表",
+        "situation": "原本星期五交簡報，客戶星期四下晝突然叫你加多兩頁要重新跑數據嘅圖表。你可以做，但咁樣星期五肯定交唔到。點講？",
+        "options": [
+          {
+            "text": "We're happy to include the two new charts; just flagging that it will shift delivery to Tuesday morning. Would you prefer Tuesday with the new data, or Friday as originally scoped?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 客戶揀咗照舊星期五交，你唔洗加班！",
+            "outcomeDetail": "清楚展示「時間 vs 範圍」嘅取捨，客戶自己權衡完發覺趕星期五緊要啲，主動放棄加料！"
+          },
+          {
+            "text": "Okay sure, we will add them! （然後自己默默通宵做到凌晨 4 點）",
+            "isCorrect": false,
+            "outcomeTitle": "💀 達成「無限免費 OT 工具人」成就",
+            "outcomeDetail": "客以為加兩頁好輕鬆，以後次次都死線前一日先叫你大改，搞到你身心俱疲。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 09",
+    "date": "2026-12-09",
+    "category": "向上管理",
+    "title": "向上管理與匯報功勞",
+    "subtitle": "畀老細睇見你嘅價值 10 詞",
+    "icon": "📈",
+    "words": [
+      {
+        "id": "v09-01",
+        "rarity": "R",
+        "word": "FYI",
+        "pos": "abbr.",
+        "phonetic": "/ˌef.waɪˈaɪ/",
+        "zhMeaning": "僅供參考知悉（For Your Information）",
+        "cantoneseVibe": "「老細睇到 Subject 寫 FYI 即刻鬆一口氣，知唔洗佢親自救火！」",
+        "exampleEn": "FYI: App v2.4 passed QA and launches tomorrow at 9 AM.",
+        "exampleZh": "僅供參考：App 2.4 版已通過測試，聽朝九點準時上線。"
+      },
+      {
+        "id": "v09-02",
+        "rarity": "R",
+        "word": "milestone",
+        "pos": "n.",
+        "phonetic": "/ˈmaɪl.stəʊn/",
+        "zhMeaning": "重要里程碑、關鍵階段成果",
+        "cantoneseVibe": "「匯報講達成邊個 milestone，比講『做咗好多細嘢』更有份量！」",
+        "exampleEn": "We hit a major milestone today by completing Macau store testing.",
+        "exampleZh": "我哋今日達成咗重要里程碑，完成澳門門市系統測試。"
+      },
+      {
+        "id": "v09-03",
+        "rarity": "R",
+        "word": "highlight",
+        "pos": "v. / n.",
+        "phonetic": "/ˈhaɪ.laɪt/",
+        "zhMeaning": "強調、亮點成果",
+        "cantoneseVibe": "「每週總結用 Weekly Highlights，自然又有條理展示成績！」",
+        "exampleEn": "Wanted to highlight our 14% jump in onboarding activation.",
+        "exampleZh": "想特別分享一下我哋新用戶激活率上升咗 14%。"
+      },
+      {
+        "id": "v09-04",
+        "rarity": "R",
+        "word": "recommend",
+        "pos": "v.",
+        "phonetic": "/ˌrek.əˈmend/",
+        "zhMeaning": "建議、推薦方案",
+        "cantoneseVibe": "「見老細唔好淨係問點算，講出 I recommend Option A 顯得有擔當！」",
+        "exampleEn": "I recommend Option A since it keeps our original Friday date.",
+        "exampleZh": "我建議揀方案 A，因為可以保住原定星期五嘅日期。"
+      },
+      {
+        "id": "v09-05",
+        "rarity": "R",
+        "word": "rollout",
+        "pos": "n.",
+        "phonetic": "/ˈrəʊl.aʊt/",
+        "zhMeaning": "正式推出、分階段上線",
+        "cantoneseVibe": "「系統／活動／新政策推出市場統統叫 rollout！」",
+        "exampleEn": "The regional rollout kicks off smoothly next Monday.",
+        "exampleZh": "區域性推廣將於下星期一順利啟動。"
+      },
+      {
+        "id": "v09-06",
+        "rarity": "R",
+        "word": "replicate",
+        "pos": "v.",
+        "phonetic": "/ˈrep.lɪ.keɪt/",
+        "zhMeaning": "複製成功模式、套用到其他項目",
+        "cantoneseVibe": "「報完好消息再加句『點樣 replicate 去下一季』，老細會眼前一亮！」",
+        "exampleEn": "We're documenting the playbook to replicate this win in Q3.",
+        "exampleZh": "我哋正整理操作手冊，將今次成功經驗複製去第三季。"
+      },
+      {
+        "id": "v09-07",
+        "rarity": "SR",
+        "word": "pulse check",
+        "pos": "n.",
+        "phonetic": "/pʌls tʃek/",
+        "zhMeaning": "快速狀態簡報、進度把脈",
+        "cantoneseVibe": "「比 status report 輕盈時尚，3 行 Bullet 搞掂向上匯報！」",
+        "exampleEn": "Quick pulse check on where things stand — no action needed.",
+        "exampleZh": "快速簡報一下目前進度，你暫時唔需要採取任何行動。"
+      },
+      {
+        "id": "v09-08",
+        "rarity": "SR",
+        "word": "quick win",
+        "pos": "n.",
+        "phonetic": "/kwɪk wɪn/",
+        "zhMeaning": "小勝果、快速見效的好成績",
+        "cantoneseVibe": "「自然邀功神詞！報個 quick win 既唔浮誇又顯得你夠進取！」",
+        "exampleEn": "Wanted to share a quick win from this week's email redesign.",
+        "exampleZh": "想分享一個今星期郵件改版帶嚟嘅好消息。"
+      },
+      {
+        "id": "v09-09",
+        "rarity": "SR",
+        "word": "weigh",
+        "pos": "v.",
+        "phonetic": "/weɪ/",
+        "zhMeaning": "權衡、比較利弊",
+        "cantoneseVibe": "「I've weighed two options — 證明你已經深思熟慮過先嚟匯報！」",
+        "exampleEn": "I've weighed the cost and speed of both backup venues.",
+        "exampleZh": "我已經權衡過兩個後備場地嘅成本同速度。"
+      },
+      {
+        "id": "v09-10",
+        "rarity": "SSR",
+        "word": "pivot",
+        "pos": "v. / n.",
+        "phonetic": "/ˈpɪv.ət/",
+        "zhMeaning": "靈活轉向、調整策略方向",
+        "cantoneseVibe": "「'let me know if you'd like us to pivot' — 畀足老細決策權兼顯專業彈性！」",
+        "exampleEn": "We're set for Option A — let me know if you'd like us to pivot.",
+        "exampleZh": "我哋已準備好行方案 A，如果你想轉向隨時話我知。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d09-1",
+        "rarity": "R",
+        "category": "向上管理",
+        "phrase": "Quick pulse check on where things stand — no action needed from you.",
+        "shortPhrase": "Quick pulse check — no action needed",
+        "zhMeaning": "快速匯報一下目前進度——你唔需要做任何嘢，睇過知聲就得",
+        "cantoneseInner": "「老細你唔洗煩，所有嘢喺我掌控之中，順便畀你知我做緊好多嘢！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Quick pulse check",
+          "on where things stand —",
+          "no action needed",
+          "from you."
+        ],
+        "tip": "老細每日收幾百封信，見到 'no action needed from you' 會即刻鬆一口氣兼對你印象極好（心諗：呢個下屬好醒目唔洗我操心）。",
+        "email": {
+          "subject": "FYI: Weekly pulse check — App v2.4 rollout",
+          "highlightText": "Quick pulse check on where things stand — no action needed from you.",
+          "body": "Hi Boss,\n\nQuick pulse check on where things stand — no action needed from you.\n\n- QA passed with zero P0 bugs\n- Customer support FAQ is live\n- Rollout starts tomorrow at 9 AM HKT\n\nI'll send a post-launch summary Friday afternoon.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d09-2",
+        "rarity": "SR",
+        "category": "向上管理",
+        "phrase": "Wanted to flag a quick win from this week's campaign:",
+        "shortPhrase": "Wanted to flag a quick win",
+        "zhMeaning": "想同你分享一個今個星期活動嘅好消息／小勝果：",
+        "cantoneseInner": "「我今個星期做到啲靚數出嚟，一定要自然啲講畀老細聽，費事白做！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Wanted to flag",
+          "a quick win",
+          "from this week's",
+          "campaign:"
+        ],
+        "tip": "唔洗怕邀功肉麻！用 'quick win' 配實質數字（例如 +18% 轉換率、慳咗 6 個鐘），再順手提下幫過手嘅隊友，老細會覺得你有視野又識帶 Team。",
+        "email": {
+          "subject": "Quick win: Email onboarding redesign results",
+          "highlightText": "Wanted to flag a quick win from this week's campaign:",
+          "body": "Hi Rebecca,\n\nWanted to flag a quick win from this week's campaign: after simplifying the signup flow with Design, activation jumped 14% week-over-week with zero extra ad spend.\n\nWe're documenting what worked so we can replicate it for the Q3 launch.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d09-3",
+        "rarity": "SSR",
+        "category": "向上管理",
+        "phrase": "I've weighed two options below and recommend Option A for speed — let me know if you'd like us to pivot.",
+        "shortPhrase": "recommend Option A — let me know if you'd like to pivot",
+        "zhMeaning": "我比較咗以下兩個方案，建議行方案 A 夠快——如果你想轉方向隨時話我知",
+        "cantoneseInner": "「我唔係嚟問你點做，我已經諗好方案同建議，你點個頭我就去馬！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "I've weighed two options",
+          "below and recommend",
+          "Option A for speed —",
+          "let me know if",
+          "you'd like us to pivot."
+        ],
+        "tip": "由「打工仔」升格做「核心骨幹」嘅關鍵句式：唔好問 'What should we do?'，永遠帶住 2 個選項＋你嘅建議去見老細。",
+        "email": {
+          "subject": "Recommendation: Backup venue for Friday client dinner",
+          "highlightText": "I've weighed two options below and recommend Option A for speed — let me know if you'd like us to pivot.",
+          "body": "Hi Daniel,\n\nWith typhoon signal 3 possible on Friday, I've lined up two indoor backup rooms.\n\nI've weighed two options below and recommend Option A for speed — let me know if you'd like us to pivot.\n\n- Option A: Hotel ballroom (same price, confirmed available)\n- Option B: Postpone to next Thursday (4 VIPs have conflicts)\n\nHolding Option A until 4 PM today.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-09",
+        "sentence": "You forgot to attach the file.",
+        "isSafe": false,
+        "category": "語氣太衝",
+        "verdictTag": "直白指責",
+        "cantoneseExplain": "一開頭就用 'You forgot...' 似阿媽鬧仔，就算係事實，收件人睇到都難免有啲尷尬或者唔順氣。",
+        "betterAlternative": "Looks like the attachment didn't come through — mind resending when you have a sec?"
+      },
+      {
+        "id": "sw-16",
+        "sentence": "Quick pulse check on where things stand — no action needed from you.",
+        "isSafe": true,
+        "category": "向上管理",
+        "verdictTag": "老細最愛收到",
+        "cantoneseExplain": "主動匯報又講明 'no action needed'，幫老細減低資訊焦慮，建立高度可靠形象！",
+        "betterAlternative": "Subject 順手加上 'FYI:'，老細一眼就知唔係火燒眼眉嘅急件。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-09",
+        "tag": "老細幫手介紹人脈",
+        "situation": "你老細發了一封介紹信，把合作夥伴 Jamie 介紹畀你（老細喺 To/CC 裡面）。你回覆 Jamie 約傾合作時，老細個 Email 應該點處理？",
+        "options": [
+          {
+            "text": "Hi Jamie, moving @David to BCC to spare his inbox — thanks for the intro! Lovely to e-meet you...",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 老細內心狂俾 100 分！",
+            "outcomeDetail": "老細唔洗再收你哋之後來回夾時間嘅 10 封廢信，仲覺得你好識大體，帶出街唔會失禮。"
+          },
+          {
+            "text": "（直接按 Reply All，之後來回 12 封約時間嘅信全部 CC 住老細）",
+            "isCorrect": false,
+            "outcomeTitle": "💀 洗爆老細收件匣被暗中扣分",
+            "outcomeDetail": "老細喺高鐵上收到 12 封「星期二下晝三點得唔得？」嘅通知，面色越睇越黑。"
+          }
+        ]
+      },
+      {
+        "id": "sc-23",
+        "tag": "同事忘記附檔點提佢",
+        "situation": "外部合作夥伴發咗封好詳細嘅信叫你睇附件份合約，但佢根本漏咗夾附件。點提佢先最有禮貌？",
+        "options": [
+          {
+            "text": "Thanks for sending this over! Looks like the attachment didn't come through — mind resending when you have a quick sec?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 優雅提水，對方好感激你給足面子！",
+            "outcomeDetail": "將責任推畀系統（didn't come through）而唔係講 'You forgot'，對方秒速補發兼好感度上升。"
+          },
+          {
+            "text": "You forgot the attachment again.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 氣氛突然變得超尷尬",
+            "outcomeDetail": "仲要加多個 'again'，睇落似嘲諷對方唔專業，影響合作關係。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 10",
+    "date": "2026-12-10",
+    "category": "請假交接",
+    "title": "請假、WFH 與交接",
+    "subtitle": "安心熄電話放假必備 10 詞",
+    "icon": "✈️",
+    "words": [
+      {
+        "id": "v10-01",
+        "rarity": "R",
+        "word": "OOO",
+        "pos": "abbr.",
+        "phonetic": "/ˌəʊ.əʊˈəʊ/",
+        "zhMeaning": "不在辦公室／休假中（Out of Office）",
+        "cantoneseVibe": "「放假前校好 OOO 自動回覆，先可以安心飛去旅行！」",
+        "exampleEn": "Just a quick reminder that I'll be OOO this Thursday and Friday.",
+        "exampleZh": "輕輕提一聲，我今個星期四、五將會休假。"
+      },
+      {
+        "id": "v10-02",
+        "rarity": "R",
+        "word": "handover",
+        "pos": "n.",
+        "phonetic": "/ˈhænd.əʊ.vər/",
+        "zhMeaning": "工作交接",
+        "cantoneseVibe": "「放假或離職前寫清楚 handover notes，做個好人緣同事！」",
+        "exampleEn": "I've shared the handover doc with Mandy ahead of my leave.",
+        "exampleZh": "放假前我已經將交接文件交咗畀 Mandy。"
+      },
+      {
+        "id": "v10-03",
+        "rarity": "R",
+        "word": "annual leave",
+        "pos": "n.",
+        "phonetic": "/ˌæn.ju.əl ˈliːv/",
+        "zhMeaning": "年假（英式／港澳職場最常用）",
+        "cantoneseVibe": "「港澳講 AL 就係 annual leave；美資公司常講 PTO (Paid Time Off)。」",
+        "exampleEn": "I'll be on annual leave from Dec 18 through Dec 21.",
+        "exampleZh": "我會由 12 月 18 號至 21 號放年假。"
+      },
+      {
+        "id": "v10-04",
+        "rarity": "R",
+        "word": "cover for",
+        "pos": "phr. v.",
+        "phonetic": "/ˈkʌv.ər fɔː/",
+        "zhMeaning": "替班、暫代處理工作",
+        "cantoneseVibe": "「放假搵邊個同事頂住？講 Mandy is kindly covering for me！」",
+        "exampleEn": "Mandy is kindly covering for me while I'm away.",
+        "exampleZh": "我休假期間多謝 Mandy 幫手暫代處理。"
+      },
+      {
+        "id": "v10-05",
+        "rarity": "R",
+        "word": "recharge",
+        "pos": "v.",
+        "phonetic": "/ˌriːˈtʃɑːdʒ/",
+        "zhMeaning": "休息叉電、恢復精力",
+        "cantoneseVibe": "「請病假或年假話 to recharge，聽落陽光健康又自然！」",
+        "exampleEn": "Taking a quick sick day today to rest and recharge.",
+        "exampleZh": "今日請一日病假休息叉返電。"
+      },
+      {
+        "id": "v10-06",
+        "rarity": "R",
+        "word": "urgent",
+        "pos": "adj.",
+        "phonetic": "/ˈɜː.dʒənt/",
+        "zhMeaning": "緊急的、刻不容緩的",
+        "cantoneseVibe": "「OOO 必寫：For urgent matters, please contact...」",
+        "exampleEn": "For urgent account requests, please reach out to Ben.",
+        "exampleZh": "如有緊急客戶事宜，請聯絡 Ben。"
+      },
+      {
+        "id": "v10-07",
+        "rarity": "SR",
+        "word": "limited access",
+        "pos": "n. phr.",
+        "phonetic": "/ˈlɪm.ɪ.tɪd ˈæk.ses/",
+        "zhMeaning": "有限度查看／不太方便收信",
+        "cantoneseVibe": "「唔會答你嘅斯文講法：with limited access to email！」",
+        "exampleEn": "I'll be away with limited access to email until Monday.",
+        "exampleZh": "我星期一前都喺外面，好少會睇到 Email。"
+      },
+      {
+        "id": "v10-08",
+        "rarity": "SR",
+        "word": "keep an eye on",
+        "pos": "idiom",
+        "phonetic": "/kiːp ən aɪ ɒn/",
+        "zhMeaning": "幫忙留意、照看",
+        "cantoneseVibe": "「搵隊友幫手睇住個共享 Inbox，語氣親切又唔似派 Job！」",
+        "exampleEn": "Ben will keep an eye on the client inbox while I'm out.",
+        "exampleZh": "我唔喺度嗰陣 Ben 會幫手留意住客戶收件匣。"
+      },
+      {
+        "id": "v10-09",
+        "rarity": "SR",
+        "word": "point of contact",
+        "pos": "n. phr.",
+        "phonetic": "/pɔɪnt əv ˈkɒn.tækt/",
+        "zhMeaning": "主要聯絡窗口（簡稱 POC）",
+        "cantoneseVibe": "「寫明你放假期間邊個係 POC，客就唔會奪命連環 Call 你！」",
+        "exampleEn": "Mandy will be your main point of contact until Monday.",
+        "exampleZh": "星期一之前，Mandy 將會係你嘅主要聯絡窗口。"
+      },
+      {
+        "id": "v10-10",
+        "rarity": "SSR",
+        "word": "under the weather",
+        "pos": "idiom",
+        "phonetic": "/ˌʌn.də ðə ˈweð.ər/",
+        "zhMeaning": "身體微恙、不太舒服",
+        "cantoneseVibe": "「請病假金詞！唔洗自爆發燒肚痛細節，一句 under the weather 滿分！」",
+        "exampleEn": "I'm feeling a bit under the weather today, so I'll take a sick day.",
+        "exampleZh": "今日身體有啲唔舒服，所以我請一日病假休息。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d10-1",
+        "rarity": "R",
+        "category": "請假交接",
+        "phrase": "I'll be out of the office with limited access to email until Monday.",
+        "shortPhrase": "out of the office with limited access to email",
+        "zhMeaning": "我將會放假至星期一，期間好少睇 Email",
+        "cantoneseInner": "「我飛去日本食拉麵啦，唔好搵我，有睇到都當睇唔到！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "I'll be out of",
+          "the office with",
+          "limited access",
+          "to email",
+          "until Monday."
+        ],
+        "tip": "寫 'limited access to email' 比 'I will NOT reply' 體面得多，同時又清楚設定預期，唔會令對方以為你隨時秒覆。",
+        "email": {
+          "subject": "Out of Office: Alex (Dec 18 – Dec 21)",
+          "highlightText": "I'll be out of the office with limited access to email until Monday, Dec 22.",
+          "body": "Hi there,\n\nThanks for your email! I'll be out of the office with limited access to email until Monday, Dec 22.\n\nFor urgent account matters, please reach out to Mandy (mandy@company.com). Otherwise, I'll respond once I'm back.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d10-2",
+        "rarity": "SR",
+        "category": "請假交接",
+        "phrase": "Mandy is kindly covering for me while I'm away and has full context.",
+        "shortPhrase": "kindly covering for me ... has full context",
+        "zhMeaning": "我放假期間多謝 Mandy 幫手頂住，佢亦完全清楚成件事嘅背景",
+        "cantoneseInner": "「我已經交帶晒後事畀 Mandy，有急事搵佢啦，唔洗再解釋由頭講起！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Mandy is kindly",
+          "covering for me",
+          "while I'm away",
+          "and has",
+          "full context."
+        ],
+        "tip": "順手加個 'kindly' 畀同事留個靚面子，同埋講明 'has full context'，可以大幅減少客或者老細依然打電話嚟追你嘅機率。",
+        "email": {
+          "subject": "Handover note ahead of my annual leave (Thu–Fri)",
+          "highlightText": "Mandy is kindly covering for me while I'm away and has full context",
+          "body": "Hi Client Team,\n\nQuick heads-up that I'll be on leave this Thursday and Friday. Mandy is kindly covering for me while I'm away and has full context on the Q4 deliverables.\n\nI've CC'd her here so you have her direct contact if anything urgent pops up.\n\nWarm regards,\nAlex"
+        }
+      },
+      {
+        "id": "d10-3",
+        "rarity": "SSR",
+        "category": "請假交接",
+        "phrase": "I'm feeling under the weather today, so I'll be taking a sick day to recharge.",
+        "shortPhrase": "feeling under the weather ... taking a sick day",
+        "zhMeaning": "今日身體唔太舒服，要請一日病假休息叉返電",
+        "cantoneseInner": "「病到七彩頂唔順，唔洗交代詳細病情，正經請日病假抖下先！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "I'm feeling",
+          "under the weather",
+          "today, so I'll be",
+          "taking a sick day",
+          "to recharge."
+        ],
+        "tip": "請病假唔洗詳述自己發燒 38.5 度定肚瀉幾次！一句地道嘅 'feeling under the weather' 乾淨俐落又得體，附上一句緊急事項交帶就滿分。",
+        "email": {
+          "subject": "Sick leave today — Alex",
+          "highlightText": "I'm feeling under the weather today, so I'll be taking a sick day to recharge.",
+          "body": "Hi Michael,\n\nI'm feeling under the weather today, so I'll be taking a sick day to recharge.\n\nNothing urgent is due before tomorrow, and I've asked Ben to keep an eye on the client inbox just in case. Hoping to be back online tomorrow morning.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-28",
+        "sentence": "I'm feeling under the weather today, so I'll be taking a sick day to recharge.",
+        "isSafe": true,
+        "category": "請假交接",
+        "verdictTag": "地道自然",
+        "cantoneseExplain": "唔洗詳述嘔吐發燒細節，一句 'under the weather' 夠晒地道乾淨，附一句工作交接就完美。",
+        "betterAlternative": "如果仲頂得順想 WFH 可以寫：'Working from home today as I'm a bit under the weather.'"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-10",
+        "tag": "跨部門求救無門",
+        "situation": "你要寫一份市場條款，唔確定其中兩條有冇觸犯法規，想搵法務部同事 Clara 幫手睇下。點開口最易令佢肯幫？",
+        "options": [
+          {
+            "text": "I've done the initial legwork using last year's approved template and highlighted the only two new lines — would you mind doing a quick sanity check?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ Clara 十幾分鐘就幫你睇完！",
+            "outcomeDetail": "見你做足功課兼 Highlight 埋重點，法務部同事只需花 3 分鐘，梗係爽快幫手啦！"
+          },
+          {
+            "text": "Hi Clara, please help review this 12-page contract and tell me if anything is wrong. Thanks!",
+            "isCorrect": false,
+            "outcomeTitle": "💀 收到自動回覆：「排期需時 10 個工作天」",
+            "outcomeDetail": "掟一份 12 頁唔講重點嘅大檔過去，法務部見到即刻頭痛，直接把你張單排到下個月。"
+          }
+        ]
+      },
+      {
+        "id": "sc-24",
+        "tag": "自己闖咗對外小禍",
+        "situation": "你幫公司發畀媒體嘅新聞稿解禁日期寫錯早咗三日，已經發咗出去，好彩仲未到解禁期。你點向團隊同老細交代？",
+        "options": [
+          {
+            "text": "That was an oversight on my part. Here's how I'm fixing it right now: I've already re-sent the corrected date to all media contacts and confirmed receipt with PR.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 危機秒拆，老細反而更信任你！",
+            "outcomeDetail": "主動認數、零藉口、帶埋已執行嘅補救清單匯報，係最能贏得信任嘅危機處理方式。"
+          },
+          {
+            "text": "The media date was wrong because someone gave me an old brief earlier. Should I email the reporters?",
+            "isCorrect": false,
+            "outcomeTitle": "💀 卸膊＋唔郁手，老細血壓急升",
+            "outcomeDetail": "出事第一時間先推卸責任仲要問老細點補救，專業信任度直接破產。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 11",
+    "date": "2026-12-11",
+    "category": "化解衝突",
+    "title": "化解尷尬與難纏客",
+    "subtitle": "冷靜反擊、降溫破冰 10 詞",
+    "icon": "🧊",
+    "words": [
+      {
+        "id": "v11-01",
+        "rarity": "R",
+        "word": "frustration",
+        "pos": "n.",
+        "phonetic": "/frʌsˈtreɪ.ʃən/",
+        "zhMeaning": "沮喪、不滿、忟憎情緒",
+        "cantoneseVibe": "「接住發火客嘅情緒：I completely understand the frustration。」",
+        "exampleEn": "I completely understand the frustration with this morning's outage.",
+        "exampleZh": "我完全明白今朝系統故障令你好忟憎。"
+      },
+      {
+        "id": "v11-02",
+        "rarity": "R",
+        "word": "clarity",
+        "pos": "n.",
+        "phonetic": "/ˈklær.ə.ti/",
+        "zhMeaning": "清晰度、清楚交代",
+        "cantoneseVibe": "「for clarity — 貼證據打臉前必加嘅專業緩衝詞！」",
+        "exampleEn": "Sharing the email timeline below for clarity.",
+        "exampleZh": "以下貼返郵件時間線以便釐清情況。"
+      },
+      {
+        "id": "v11-03",
+        "rarity": "R",
+        "word": "perspective",
+        "pos": "n.",
+        "phonetic": "/pəˈspek.tɪv/",
+        "zhMeaning": "角度、觀點立場",
+        "cantoneseVibe": "「唔同意對方？先講 I see your perspective 再轉入你嘅理據！」",
+        "exampleEn": "Thanks for sharing your perspective — here's how we're viewing it.",
+        "exampleZh": "多謝你分享你嘅角度——以下係我哋呢邊嘅睇法。"
+      },
+      {
+        "id": "v11-04",
+        "rarity": "R",
+        "word": "patch",
+        "pos": "n. / v.",
+        "phonetic": "/pætʃ/",
+        "zhMeaning": "修復程式、補丁",
+        "cantoneseVibe": "「系統出 Bug 安撫客必用：deploying a patch right now！」",
+        "exampleEn": "Our engineers are deploying a patch to restore full speed.",
+        "exampleZh": "我哋嘅工程師正部署修復補丁以恢復正常速度。"
+      },
+      {
+        "id": "v11-05",
+        "rarity": "R",
+        "word": "common ground",
+        "pos": "n. phr.",
+        "phonetic": "/ˌkɒm.ən ˈɡraʊnd/",
+        "zhMeaning": "共同立場、共識基礎",
+        "cantoneseVibe": "「拗到僵持唔落？先搵大家嘅 common ground 先有得傾落去！」",
+        "exampleEn": "Let's find common ground on the delivery terms first.",
+        "exampleZh": "我哋先就交貨條款搵出大家嘅共識基礎。"
+      },
+      {
+        "id": "v11-06",
+        "rarity": "R",
+        "word": "constructive",
+        "pos": "adj.",
+        "phonetic": "/kənˈstrʌk.tɪv/",
+        "zhMeaning": "有建設性的",
+        "cantoneseVibe": "「將火藥味拉返去解決問題：keep the conversation constructive。」",
+        "exampleEn": "Let's keep our feedback constructive and solution-focused.",
+        "exampleZh": "我哋一齊保持具建設性兼以解決方案為本嘅討論。"
+      },
+      {
+        "id": "v11-07",
+        "rarity": "SR",
+        "word": "back and forth",
+        "pos": "phr.",
+        "phonetic": "/bæk ænd fɔːθ/",
+        "zhMeaning": "來回拉鋸、反覆往來",
+        "cantoneseVibe": "「Email 互射三四封越覆越燥？叫停講 Avoid going back and forth！」",
+        "exampleEn": "Rather than going back and forth over email, let's do a 5-min call.",
+        "exampleZh": "與其喺 Email 來回互射，不如傾個 5 分鐘電話搞掂。"
+      },
+      {
+        "id": "v11-08",
+        "rarity": "SR",
+        "word": "edge case",
+        "pos": "n.",
+        "phonetic": "/edʒ keɪs/",
+        "zhMeaning": "邊緣特殊情況、例外細節",
+        "cantoneseVibe": "「同人拗極唔埋？歸類做 edge case 即刻將分歧縮到最細！」",
+        "exampleEn": "We're aligned on 90% of this and only differing on one edge case.",
+        "exampleZh": "我哋九成都達成共識，只係喺一個特殊情況睇法唔同。"
+      },
+      {
+        "id": "v11-09",
+        "rarity": "SR",
+        "word": "de-escalate",
+        "pos": "v.",
+        "phonetic": "/ˌdiːˈes.kə.leɪt/",
+        "zhMeaning": "緩和局勢、替衝突降溫",
+        "cantoneseVibe": "「大客發火嗰陣你最需要做嘅動作就係 de-escalate！」",
+        "exampleEn": "A quick phone call helped de-escalate the misunderstanding.",
+        "exampleZh": "一通簡短電話好快幫今次誤會降咗溫。"
+      },
+      {
+        "id": "v11-10",
+        "rarity": "SSR",
+        "word": "disconnect",
+        "pos": "n.",
+        "phonetic": "/ˌdɪs.kəˈnekt/",
+        "zhMeaning": "資訊落差、認知脫節",
+        "cantoneseVibe": "「高情商翻譯：'a slight disconnect' = 『你講嘅嘢同事實唔符！』零開火又夠企硬！」",
+        "exampleEn": "There seems to be a slight disconnect on the delivery dates.",
+        "exampleZh": "我哋喺交貨日期上似乎有少少資訊落差。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d11-1",
+        "rarity": "R",
+        "category": "化解衝突",
+        "phrase": "I completely understand the frustration — let's focus on getting this resolved quickly.",
+        "shortPhrase": "understand the frustration ... get this resolved",
+        "zhMeaning": "完全明白你點解咁忟憎——我哋即刻集中處理點樣快啲解決佢",
+        "cantoneseInner": "「知你好激氣啦，唔好再互插邊個錯，拆掂件事先算！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "I completely understand",
+          "the frustration —",
+          "let's focus on",
+          "getting this resolved",
+          "quickly."
+        ],
+        "tip": "遇到激動客或者燥底同事，先「接住情緒（understand the frustration）」，即刻將話題拉去「解決方案（getting this resolved）」，唔好同佢逐句拗。",
+        "email": {
+          "subject": "Re: Urgent — Dashboard downtime this morning",
+          "highlightText": "I completely understand the frustration — let's focus on getting this resolved quickly.",
+          "body": "Hi Mr. Wong,\n\nI completely understand the frustration — let's focus on getting this resolved quickly.\n\nOur engineers identified the caching issue 10 minutes ago and are deploying a patch right now. I'll personally confirm once your dashboard is back at 100%.\n\nBest regards,\nAlex"
+        }
+      },
+      {
+        "id": "d11-2",
+        "rarity": "SR",
+        "category": "化解衝突",
+        "phrase": "There seems to be a slight disconnect here — let me share the timeline for clarity.",
+        "shortPhrase": "a slight disconnect ... share the timeline",
+        "zhMeaning": "我哋兩邊似乎有少少資訊落差——等我貼返個時間線釐清一下",
+        "cantoneseInner": "「明明係你記錯同講大話！不過我客客氣氣話係『資訊落差』，順便貼證據打你臉！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "There seems to be",
+          "a slight disconnect here —",
+          "let me share",
+          "the timeline",
+          "for clarity."
+        ],
+        "tip": "高段位職場翻譯：'a slight disconnect' = 「你講嘅嘢同事實唔符」！完全無指責字眼，但後面列晒日期證據，旁觀嘅老細一眼就睇清係邊個啱。",
+        "email": {
+          "subject": "Re: Missing deliverable from last week",
+          "highlightText": "There seems to be a slight disconnect here — let me share the timeline for clarity:",
+          "body": "Hi Victor,\n\nThere seems to be a slight disconnect here — let me share the timeline for clarity:\n\n- May 5: Draft sent to your team for review\n- May 8: Followed up for feedback (no changes requested)\n- May 10: Final version uploaded as agreed\n\nHappy to jump on a quick 5-min call if we need to revisit any section.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d11-3",
+        "rarity": "SSR",
+        "category": "化解衝突",
+        "phrase": "Rather than going back and forth over email, shall we hop on a quick 5-minute call?",
+        "shortPhrase": "Rather than going back and forth over email",
+        "zhMeaning": "與其喺 Email 來回互射咁浪費時間，不如傾 5 分鐘電話直接講掂佢？",
+        "cantoneseInner": "「再覆落去大家火都嚟埋兼變寫論文，直接打個電話講清講楚好過！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Rather than going",
+          "back and forth",
+          "over email,",
+          "shall we hop on",
+          "a quick 5-minute call?"
+        ],
+        "tip": "當一封 Email 來回超過 3 次兼語氣越嚟越僵，呢句就係最佳煞車掣！文字最易誤解語氣，講 5 分鐘電話往往即刻破冰。",
+        "email": {
+          "subject": "Re: Re: Re: Attribution rules for Q2 leads",
+          "highlightText": "Rather than going back and forth over email, shall we hop on a quick 5-minute call at 2:30 PM?",
+          "body": "Hi Michelle,\n\nI think we're actually aligned on 90% of this and just looking at the edge case differently. Rather than going back and forth over email, shall we hop on a quick 5-minute call at 2:30 PM?\n\nWe can summarize what we agree on right after.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-11",
+        "sentence": "Why didn't you tell me earlier?",
+        "isSafe": false,
+        "category": "語氣太衝",
+        "verdictTag": "質問語氣易開戰",
+        "cantoneseExplain": "職場大忌用 'Why didn't you...' 開頭，睇落似審犯。就算好嬲，想推動件事應該望向前而唔係純粹追究。",
+        "betterAlternative": "Going forward, could we loop each other in earlier so we have more buffer?"
+      },
+      {
+        "id": "sw-22",
+        "sentence": "Rather than going back and forth over email, shall we hop on a quick 5-minute call?",
+        "isSafe": true,
+        "category": "化解衝突",
+        "verdictTag": "破冰煞車神句",
+        "cantoneseExplain": "當來回覆信越覆越有火藥味嗰陣，主動提出 5 分鐘短 Call 既專業又顯得你想真正解決問題。",
+        "betterAlternative": "講完電話記得補返一封 3 行嘅 Recap Email 留底。"
+      },
+      {
+        "id": "sw-25",
+        "sentence": "Hope you can understand my difficulty.",
+        "isSafe": false,
+        "category": "港式英文地雷",
+        "verdictTag": "直譯中式英文",
+        "cantoneseExplain": "「希望你體諒我嘅難處」逐字直譯！母語者睇到會覺得偏情緒勒索同唔專業，職場應講事實與方案。",
+        "betterAlternative": "Really appreciate your flexibility on this."
+      },
+      {
+        "id": "sw-27",
+        "sentence": "Actually, you are wrong about the deadline.",
+        "isSafe": false,
+        "category": "化解衝突",
+        "verdictTag": "正面開炮大忌",
+        "cantoneseExplain": "喺 Email 白紙黑字寫 'you are wrong'（仲要加個 'Actually'！）係極高危地雷，隨時令對方落唔到台同你硬撼。",
+        "betterAlternative": "There seems to be a slight disconnect on the dates — here's the timeline we locked last week."
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-11",
+        "tag": "客寫錯嘢仲賴你",
+        "situation": "客戶發火話你哋無交上星期份報告，但你明明上星期三已經發咗兼催過佢覆，而佢全部無睇。你點反擊先穩陣？",
+        "options": [
+          {
+            "text": "There seems to be a slight disconnect here — sharing the timeline below along with the file we sent on May 5 for easy access.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 溫柔打臉，客戶收聲兼道歉！",
+            "outcomeDetail": "零指責字眼，但白紙黑字貼晒日期記錄，客戶睇完自己理虧，火氣全消仲客氣咗。"
+          },
+          {
+            "text": "As per my last email on May 5, we already sent it! You clearly didn't read your inbox.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 客戶嬲到直接寫信去你老闆度投訴",
+            "outcomeDetail": "雖然你 100% 啱，但正面刺穿對方無睇信令佢落唔到台，結果贏咗場交、輸咗個客。"
+          }
+        ]
+      },
+      {
+        "id": "sc-25",
+        "tag": "收到憤怒客戶投訴信",
+        "situation": "大客朝早登入唔到後台，發咗封全大楷字（ALL CAPS）嘅投訴信過嚟。工程師啱啱搵到問題，10 分鐘後修復。點第一時間覆？",
+        "options": [
+          {
+            "text": "I completely understand the frustration — let's focus on getting this resolved quickly. Our engineers found the root cause and are deploying a fix now; I'll confirm once you're back at 100%.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 瞬間降溫，客戶平靜等待修復！",
+            "outcomeDetail": "先接住對方情緒，再畀出具體進度同個人承諾跟進，係客服同 Account Manager 教科書級示範。"
+          },
+          {
+            "text": "Please calm down. Technical glitches happen sometimes and our team is already working on it.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 「叫人冷靜」火上加油！",
+            "outcomeDetail": "全宇宙最易激怒發火人士嘅一句就係 'Please calm down'，客戶火勢即刻由 5 級升到 10 級。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 12",
+    "date": "2026-12-12",
+    "category": "附件與CC",
+    "title": "附件、CC 與抄送禮儀",
+    "subtitle": "職場收發郵件細節 10 詞",
+    "icon": "📎",
+    "words": [
+      {
+        "id": "v12-01",
+        "rarity": "R",
+        "word": "attach",
+        "pos": "v.",
+        "phonetic": "/əˈtætʃ/",
+        "zhMeaning": "附上（檔案）",
+        "cantoneseVibe": "「千祈唔好寫完 I've attached 然後唔記得夾檔呀！」",
+        "exampleEn": "I've attached the updated rate card for your review.",
+        "exampleZh": "我已附上最新刊例價目表供你查閱。"
+      },
+      {
+        "id": "v12-02",
+        "rarity": "R",
+        "word": "CC",
+        "pos": "n. / v.",
+        "phonetic": "/ˌsiːˈsiː/",
+        "zhMeaning": "副本抄送（Carbon Copy）",
+        "cantoneseVibe": "「中途加人入 CC 記得喺第一行講聲，唔好偷偷摸摸！」",
+        "exampleEn": "CC'ing Sarah here as she's leading on-site setup.",
+        "exampleZh": "呢度抄送埋 Sarah，因為佢會負責現場佈置。"
+      },
+      {
+        "id": "v12-03",
+        "rarity": "R",
+        "word": "BCC",
+        "pos": "n. / v.",
+        "phonetic": "/ˌbiː.siːˈsiː/",
+        "zhMeaning": "密件副本（Blind Carbon Copy）",
+        "cantoneseVibe": "「收到介紹信即刻 move introducer to BCC，幫人慳收件匣空間！」",
+        "exampleEn": "Moving David to BCC to spare his inbox — thanks for connecting us!",
+        "exampleZh": "將 David 移去密件副本免洗版——多謝牽線介紹！"
+      },
+      {
+        "id": "v12-04",
+        "rarity": "R",
+        "word": "inbox",
+        "pos": "n.",
+        "phonetic": "/ˈɪn.bɒks/",
+        "zhMeaning": "收件匣",
+        "cantoneseVibe": "「spare his inbox = 唔洗爆佢收件匣，極有同理心嘅外企習慣！」",
+        "exampleEn": "I'll keep this brief to respect your inbox.",
+        "exampleZh": "我會精簡啲寫，唔佔你太多睇信時間。"
+      },
+      {
+        "id": "v12-05",
+        "rarity": "R",
+        "word": "intro",
+        "pos": "n.",
+        "phonetic": "/ˈɪn.trəʊ/",
+        "zhMeaning": "介紹、牽線（introduction 簡稱）",
+        "cantoneseVibe": "「多謝同事幫手介紹新客／拍檔：Thanks for the warm intro!」",
+        "exampleEn": "Thanks so much for the intro, David!",
+        "exampleZh": "David，好多謝你幫我哋牽線介紹！"
+      },
+      {
+        "id": "v12-06",
+        "rarity": "R",
+        "word": "double email",
+        "pos": "n. phr.",
+        "phonetic": "/ˈdʌb.əl ˈiː.meɪl/",
+        "zhMeaning": "連發兩封信（常指漏附檔補發）",
+        "cantoneseVibe": "「補發附件嗰陣講句 Sorry for the double email，輕鬆自然！」",
+        "exampleEn": "Here's the PDF — sorry for the double email!",
+        "exampleZh": "PDF 喺呢度——唔好意思連發咗兩封信！"
+      },
+      {
+        "id": "v12-07",
+        "rarity": "SR",
+        "word": "in the loop",
+        "pos": "idiom",
+        "phonetic": "/ɪn ðə luːp/",
+        "zhMeaning": "知情、掌握最新消息",
+        "cantoneseVibe": "「keep someone in the loop = 等佢知最新情況，唔好漏咗老細呀！」",
+        "exampleEn": "Adding Sarah in CC so she stays in the loop.",
+        "exampleZh": "將 Sarah 加落 CC 等佢一直掌握最新進度。"
+      },
+      {
+        "id": "v12-08",
+        "rarity": "SR",
+        "word": "loop in",
+        "pos": "phr. v.",
+        "phonetic": "/luːp ɪn/",
+        "zhMeaning": "拉某人加入對話／郵件串",
+        "cantoneseVibe": "「比 add someone 更地道！跨部門協作每日必講 loop in。」",
+        "exampleEn": "Looping in Ops to confirm the delivery window.",
+        "exampleZh": "拉埋營運組入嚟一齊確認送貨時段。"
+      },
+      {
+        "id": "v12-09",
+        "rarity": "SR",
+        "word": "e-meet",
+        "pos": "v.",
+        "phonetic": "/ˈiː.miːt/",
+        "zhMeaning": "線上認識、透過電郵初見",
+        "cantoneseVibe": "「Lovely to e-meet you! — 未見過真人嘅網上初識必用破冰句！」",
+        "exampleEn": "Lovely to e-meet you, Jamie — excited to explore this together.",
+        "exampleZh": "好高興喺線上認識你 Jamie，好期待一齊傾呢個合作。"
+      },
+      {
+        "id": "v12-10",
+        "rarity": "SSR",
+        "word": "come through",
+        "pos": "phr. v.",
+        "phonetic": "/kʌm θruː/",
+        "zhMeaning": "順利傳送到（委婉提對方漏附檔）",
+        "cantoneseVibe": "「唔好講 You forgot! 講 'Looks like the file didn't come through' 當系統問題，超高情商！」",
+        "exampleEn": "Looks like the attachment didn't come through — mind resending?",
+        "exampleZh": "好似個附件傳唔過嚟，介唔介意再發一次？"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d12-1",
+        "rarity": "R",
+        "category": "附件與CC",
+        "phrase": "Adding Sarah in CC so she stays in the loop.",
+        "shortPhrase": "Adding Sarah in CC ... in the loop",
+        "zhMeaning": "拉埋 Sarah 入 CC，等佢都知最新情況",
+        "cantoneseInner": "「同你講聲我拉咗老細／相關同事入嚟睇住，大家都醒醒定定！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Adding Sarah",
+          "in CC",
+          "so she stays",
+          "in the loop."
+        ],
+        "tip": "中途加人入 CC 一定要喺信頭第一句交帶一聲（禮貌規則）！否則收件人會覺得你暗中篤背脊，寫明 'so she stays in the loop' 就大方光明。",
+        "email": {
+          "subject": "Re: Store opening logistics — Macau",
+          "highlightText": "Adding Sarah in CC so she stays in the loop",
+          "body": "Hi Kelvin,\n\nAdding Sarah in CC so she stays in the loop as she'll be overseeing on-site setup.\n\nCould you confirm the delivery truck arrival window by tomorrow noon?\n\nThanks,\nAlex"
+        }
+      },
+      {
+        "id": "d12-2",
+        "rarity": "SR",
+        "category": "附件與CC",
+        "phrase": "Moving @David to BCC to spare his inbox — thanks for the intro!",
+        "shortPhrase": "Moving @David to BCC to spare his inbox",
+        "zhMeaning": "將 David 移去密件副本費事洗佢版——多謝介紹！",
+        "cantoneseInner": "「老細／介紹人唔洗再睇我哋之後傾細節嘅十幾封信，幫你解放收件匣！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Moving @David",
+          "to BCC",
+          "to spare",
+          "his inbox —",
+          "thanks for the intro!"
+        ],
+        "tip": "外企超加分嘅禮儀細節！當老細或同事幫你做完 Email Introduction，回覆時第一句講明將介紹人移去 BCC（'to spare his/her inbox'），介紹人會感激涕零。",
+        "email": {
+          "subject": "Re: Intro: Alex <> Jamie (Media Partnership)",
+          "highlightText": "Moving @David to BCC to spare his inbox — thanks for the intro!",
+          "body": "Hi Jamie,\n\nMoving @David to BCC to spare his inbox — thanks for the intro!\n\nLovely to e-meet you. Would you have 15 minutes next week to chat about the autumn co-marketing idea?\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d12-3",
+        "rarity": "SSR",
+        "category": "附件與CC",
+        "phrase": "Helps if I actually attach the file! Here it is — sorry for the double email.",
+        "shortPhrase": "Helps if I actually attach the file!",
+        "zhMeaning": "真係附上個檔先有用嘛！喺呢度——唔好意思發多咗一封信",
+        "cantoneseInner": "「哎呀又漏咗附件社死現場！自嘲一句輕鬆帶過就無人會介意！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Helps if I",
+          "actually attach",
+          "the file!",
+          "Here it is —",
+          "sorry for the double email."
+        ],
+        "tip": "每個人返工都試過寫完 'Please find attached' 但唔記得夾檔！唔洗驚青寫長篇道歉，用呢句輕鬆自嘲化解尷尬（對特別嚴肅嘅外部客戶可改做 'Apologies — attaching the file mentioned in my previous note.'）。",
+        "email": {
+          "subject": "Re: Q3 Media Rate Card",
+          "highlightText": "Helps if I actually attach the file! Here it is — sorry for the double email.",
+          "body": "Hi Zoe,\n\nHelps if I actually attach the file! Here it is — sorry for the double email.\n\nLet me know once you've had a chance to look through page 3.\n\nCheers,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-08",
+        "sentence": "Moving @Sarah to BCC to spare her inbox — thanks for the intro!",
+        "isSafe": true,
+        "category": "附件與CC",
+        "verdictTag": "外企滿分禮儀",
+        "cantoneseExplain": "幫介紹人解放收件匣，係極具細心同專業度嘅動作，收到介紹信第一時間必用！",
+        "betterAlternative": "記得真係要手動將對方個名由 CC 欄搬去 BCC 欄，唔好寫咗唔搬呀！"
+      },
+      {
+        "id": "sw-26",
+        "sentence": "Adding Sarah in CC so she stays in the loop.",
+        "isSafe": true,
+        "category": "附件與CC",
+        "verdictTag": "透明專業",
+        "cantoneseExplain": "中途加人入 CC 寫明原因，大方得體，避免收件人胡思亂想你係咪喺度打小報告。",
+        "betterAlternative": "如果係踢走某人出 CC，可以寫 'Dropping Tom to BCC so we don't clutter his inbox.'"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-12",
+        "tag": "報告趕唔切交",
+        "situation": "原本應承今日收工交 Q4 預測表，但區域同事晏晝四點先交數據畀你，你肯定趕唔切今日校對完。幾點講同點講？",
+        "options": [
+          {
+            "text": "Wanted to give you an early heads-up: regional figures just landed, so I can share a WIP draft today with final numbers locked by 11 AM tomorrow.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 提早打底＋分段交付，老細完全收貨！",
+            "outcomeDetail": "老細有 WIP 草稿睇住個框架，又知聽朝 11 點一定有最終數字，完全無鬧你仲覺得你有交帶。"
+          },
+          {
+            "text": "（等到收工 6:05pm 先發信）Sorry, I didn't finish it because regional team was late. I will try my best tomorrow.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 觸發「死線後突襲＋卸膊」雙重扣分",
+            "outcomeDetail": "過咗死線先講＋講 'try my best' 無交明時間，老細聽朝開會完全無晒預算。"
+          }
+        ]
+      },
+      {
+        "id": "sc-26",
+        "tag": "卡關唔係因為你",
+        "situation": "上線進度卡住咗三日，全因風險合規部仲未批份表，但你驚星期五高層睇進度表會以為係你哋團隊做嘢慢。點寫進度備忘？",
+        "options": [
+          {
+            "text": "For visibility, we agreed to hold off on frontend checkout changes until the compliance checklist is signed off by Risk. Ready to resume as soon as we get the green light.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 高層一眼睇清卡關位，完全冇得罪人！",
+            "outcomeDetail": "客觀中立嘅 'For visibility' 加上隨時待命嘅積極態度，既幫自己完美留底又唔會似喺度告狀。"
+          },
+          {
+            "text": "We are totally blocked because Risk team is super slow and still hasn't signed off!",
+            "isCorrect": false,
+            "outcomeTitle": "💀 觸發部門大戰，Risk 團隊從此專針對你",
+            "outcomeDetail": "公開批評兄弟部門慢只會製造敵人，平靜陳述事實其實老細已經完全心領神會。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 13",
+    "date": "2026-12-13",
+    "category": "延期預警",
+    "title": "專案延期提早預警",
+    "subtitle": "交唔切貨提早打底 10 詞",
+    "icon": "⏳",
+    "words": [
+      {
+        "id": "v13-01",
+        "rarity": "R",
+        "word": "heads-up",
+        "pos": "n.",
+        "phonetic": "/ˌhedzˈʌp/",
+        "zhMeaning": "提前預告、先打底通知",
+        "cantoneseVibe": "「early heads-up = 提早打底！職場最忌死線最後一秒先爆鑊。」",
+        "exampleEn": "Wanted to give you an early heads-up on tomorrow's delivery.",
+        "exampleZh": "想關於聽日嘅交貨時間提早同你打定底。"
+      },
+      {
+        "id": "v13-02",
+        "rarity": "R",
+        "word": "behind",
+        "pos": "adv. / prep.",
+        "phonetic": "/bɪˈhaɪnd/",
+        "zhMeaning": "落後於進度（behind schedule）",
+        "cantoneseVibe": "「tracking slightly behind = 慢咗少少，溫和客觀唔會嚇親老細！」",
+        "exampleEn": "The workbook is tracking slightly behind due to late data.",
+        "exampleZh": "因為數據遲到，份表目前進度比原定慢咗少少。"
+      },
+      {
+        "id": "v13-03",
+        "rarity": "R",
+        "word": "buffer",
+        "pos": "n.",
+        "phonetic": "/ˈbʌf.ər/",
+        "zhMeaning": "緩衝時間、預留空間",
+        "cantoneseVibe": "「報交期一定要留 buffer，唔好計到盡一分一秒！」",
+        "exampleEn": "Let's build in a one-day buffer for sound mixing.",
+        "exampleZh": "我哋預留多一日緩衝時間畀混音工序啦。"
+      },
+      {
+        "id": "v13-04",
+        "rarity": "R",
+        "word": "dependency",
+        "pos": "n.",
+        "phonetic": "/dɪˈpen.dən.si/",
+        "zhMeaning": "前置依賴項目（卡住你嘅上游步驟）",
+        "cantoneseVibe": "「唔係你慢，係上游未交貨！講 upstream dependency 專業過講佢拖累我！」",
+        "exampleEn": "Our only dependency is waiting on Finance's final margin figures.",
+        "exampleZh": "我哋唯一嘅前置依賴係等財務部嘅最終利潤數字。"
+      },
+      {
+        "id": "v13-05",
+        "rarity": "R",
+        "word": "bear with",
+        "pos": "phr. v.",
+        "phonetic": "/beər wɪð/",
+        "zhMeaning": "包涵一下、稍作耐心等候",
+        "cantoneseVibe": "「Thanks for bearing with me — 趕工交貨時最暖心嘅結尾客氣句！」",
+        "exampleEn": "Thanks for bearing with me while we verify the numbers.",
+        "exampleZh": "多謝你包涵等多陣，等我哋核實埋啲數字。"
+      },
+      {
+        "id": "v13-06",
+        "rarity": "R",
+        "word": "eta",
+        "pos": "abbr.",
+        "phonetic": "/ˌiː.tiːˈeɪ/",
+        "zhMeaning": "預計完成／抵達時間（ETA）",
+        "cantoneseVibe": "「提早講延期一定要附埋新嘅 ETA，對方先至唔會焦慮！」",
+        "exampleEn": "My updated ETA for the final deck is 11 AM tomorrow.",
+        "exampleZh": "最終版簡報最新預計交付時間係聽朝十一點。"
+      },
+      {
+        "id": "v13-07",
+        "rarity": "SR",
+        "word": "slip",
+        "pos": "v.",
+        "phonetic": "/slɪp/",
+        "zhMeaning": "滑坡、走樣、延誤（常指品質或排期）",
+        "cantoneseVibe": "「make sure quality doesn't slip — 話延期係為咗保住質素！」",
+        "exampleEn": "We shifted delivery by a day so quality wouldn't slip.",
+        "exampleZh": "我哋將交貨延後一日，確保成品質素唔會走樣。"
+      },
+      {
+        "id": "v13-08",
+        "rarity": "SR",
+        "word": "WIP",
+        "pos": "abbr.",
+        "phonetic": "/ˌdʌb.əl.juː.aɪˈpiː/",
+        "zhMeaning": "進行中草稿（Work in Progress）",
+        "cantoneseVibe": "「交唔切完整版？先交份 WIP 草稿畀老細定定驚，高招！」",
+        "exampleEn": "I can share a WIP draft tonight and lock the numbers by noon.",
+        "exampleZh": "我今晚可以先發一份進行中草稿，聽日中午再鎖定最終數字。"
+      },
+      {
+        "id": "v13-09",
+        "rarity": "SR",
+        "word": "bottleneck",
+        "pos": "n.",
+        "phonetic": "/ˈbɒt.əl.nek/",
+        "zhMeaning": "瓶頸位、卡關環節",
+        "cantoneseVibe": "「精準指出成個流程塞車喺邊個位：identify the bottleneck！」",
+        "exampleEn": "Legal sign-off has become our main bottleneck this week.",
+        "exampleZh": "法務批核成為咗我哋今個星期主要嘅卡關位。"
+      },
+      {
+        "id": "v13-10",
+        "rarity": "SSR",
+        "word": "mitigate",
+        "pos": "v.",
+        "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+        "zhMeaning": "緩解、降低（延期／風險）影響",
+        "cantoneseVibe": "「報壞消息配埋點樣 mitigate the impact，老細即刻覺得你超成熟！」",
+        "exampleEn": "To mitigate the delay, we're prepping the visuals in parallel.",
+        "exampleZh": "為咗減低延期影響，我哋正同步製作視覺素材。"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d13-1",
+        "rarity": "R",
+        "category": "延期預警",
+        "phrase": "Wanted to give you an early heads-up that this is tracking slightly behind.",
+        "shortPhrase": "give you an early heads-up",
+        "zhMeaning": "想提早同你打定底，呢項工作進度比原定慢咗少少",
+        "cantoneseInner": "「講定先呀應該趕唔切，早啲話你知好過聽日交白卷畀你殺死！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Wanted to give you",
+          "an early heads-up",
+          "that this is tracking",
+          "slightly behind."
+        ],
+        "tip": "職場鐵律：遲交最死係「死線前 10 分鐘先講」。提早一日用 'early heads-up' 打底，老細有心理準備兼有時間調動，怒氣值會跌 80%。",
+        "email": {
+          "subject": "Heads-up: Q4 forecast timing update",
+          "highlightText": "Wanted to give you an early heads-up that this is tracking slightly behind",
+          "body": "Hi Wendy,\n\nWanted to give you an early heads-up that this is tracking slightly behind because the regional sales figures arrived late today.\n\nI'll have the cleaned workbook in your inbox by 11 AM tomorrow instead of EOD today.\n\nThanks for bearing with me,\nAlex"
+        }
+      },
+      {
+        "id": "d13-2",
+        "rarity": "SR",
+        "category": "延期預警",
+        "phrase": "To make sure the quality doesn't slip, I'd recommend moving delivery to Thursday.",
+        "shortPhrase": "make sure the quality doesn't slip",
+        "zhMeaning": "為咗確保成品唔會因為趕工而走樣，建議將交貨期移去星期四",
+        "cantoneseInner": "「逼我今晚交只會出垃圾，多畀一日我先交到好貨，你都唔想出醜㗎嘛！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "To make sure",
+          "the quality doesn't slip,",
+          "I'd recommend moving",
+          "delivery to Thursday."
+        ],
+        "tip": "延期唔好淨係話「我做唔切」，將延期原因扣連到「保障質素（quality doesn't slip）」，聽落既專業又有說服力。",
+        "email": {
+          "subject": "Timing check: Video edit v2",
+          "highlightText": "To make sure the quality doesn't slip, I'd recommend moving delivery to Thursday",
+          "body": "Hi Chris,\n\nThe voiceover re-recording took longer than expected today. To make sure the quality doesn't slip, I'd recommend moving delivery to Thursday at 2 PM so we have proper time for sound mixing.\n\nLet me know if Thursday still works for the social schedule.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d13-3",
+        "rarity": "SSR",
+        "category": "延期預警",
+        "phrase": "I can share a work-in-progress draft today, with final numbers locked by noon tomorrow.",
+        "shortPhrase": "share a work-in-progress draft today",
+        "zhMeaning": "我今日可以先比一份進度草稿你睇住先，聽日中午再鎖定最終數字",
+        "cantoneseInner": "「全套真係趕唔切，但我交咗八成初稿畀你定定驚，顯得我好有誠意！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "I can share a",
+          "work-in-progress draft",
+          "today, with final numbers",
+          "locked by noon tomorrow."
+        ],
+        "tip": "化解延期危機嘅王炸策略叫「分段交付」！交個 WIP（Work-in-Progress）草稿畀對方先過目架構，佢有嘢睇住就唔會焦慮催命。",
+        "email": {
+          "subject": "WIP draft: Board presentation deck",
+          "highlightText": "I can share a work-in-progress draft today, with final numbers locked by noon tomorrow.",
+          "body": "Hi Boss,\n\nWe're waiting on Finance to finalize the Macau store margins. I can share a work-in-progress draft today, with final numbers locked by noon tomorrow.\n\nThat way you can review the storyline tonight and flag any structural tweaks early.\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-13",
+        "sentence": "Noted with thanks.",
+        "isSafe": false,
+        "category": "港式英文地雷",
+        "verdictTag": "港澳味極濃 ＋ 偏冷冰冰",
+        "cantoneseExplain": "雖然港澳好多人用，但喺母語者耳中 'Noted' 帶少少冷漠同「好啦知啦唔好再講」嘅味道，唔太適合同客或者表達真誠感謝。",
+        "betterAlternative": "Thanks for the update — got it!"
+      },
+      {
+        "id": "sw-24",
+        "sentence": "Wanted to give you an early heads-up that this is tracking slightly behind.",
+        "isSafe": true,
+        "category": "延期預警",
+        "verdictTag": "成熟風險管理",
+        "cantoneseExplain": "提早打定底係成熟打工仔嘅標誌！用 'tracking slightly behind' 客觀描述進度，比 'I will be late' 專業好多。",
+        "betterAlternative": "記得跟手講埋「新嘅預計交付時間」，老細就完全唔會慌。"
+      },
+      {
+        "id": "sw-31",
+        "sentence": "I will try my best to finish it.",
+        "isSafe": false,
+        "category": "延期預警",
+        "verdictTag": "承諾含糊易出事",
+        "cantoneseExplain": "廣東話「我盡力啦」直譯，外國上司聽到 'try my best' 會心驚膽跳，因為即係你無把握又無比出確定時間。",
+        "betterAlternative": "I can share a work-in-progress draft today, with the final version locked by noon tomorrow."
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-13",
+        "tag": "病假請得夠專業",
+        "situation": "朝早起身發燒喉嚨痛，真係返唔到工。你要發信畀老細請一日病假，應該點寫？",
+        "options": [
+          {
+            "text": "I'm feeling under the weather today, so I'll be taking a sick day to recharge. Ben is kindly watching the client inbox for anything urgent.",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 老細即刻覆「Get well soon!」",
+            "outcomeDetail": "簡潔、地道、唔會過分分享病徵，而且交帶好邊個幫手睇住急事，安心瞓返個覺先！"
+          },
+          {
+            "text": "I threw up twice last night and have diarrhea, so I cannot come. Don't call me.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 TMI (資訊過量) 嚇親老細",
+            "outcomeDetail": "老細食緊早餐睇到你嘅腸胃細節，仲加句 'Don't call me'，印象非常微妙。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 14",
+    "date": "2026-12-14",
+    "category": "結案致謝",
+    "title": "結案收尾與高情商致謝",
+    "subtitle": "完 Project 儲人脈必備 10 詞",
+    "icon": "🥂",
+    "words": [
+      {
+        "id": "v14-01",
+        "rarity": "R",
+        "word": "wrap-up",
+        "pos": "n.",
+        "phonetic": "/ˈræp.ʌp/",
+        "zhMeaning": "結案總結、圓滿收尾",
+        "cantoneseVibe": "「完 Project 發封 Campaign Wrap-up，有頭有尾超有儀式感！」",
+        "exampleEn": "Sharing our final wrap-up and assets in the link below.",
+        "exampleZh": "下面條連結係今次活動嘅結案報告同最終素材。"
+      },
+      {
+        "id": "v14-02",
+        "rarity": "R",
+        "word": "shout-out",
+        "pos": "n.",
+        "phonetic": "/ˈʃaʊt.aʊt/",
+        "zhMeaning": "公開表揚、特別點名致謝",
+        "cantoneseVibe": "「Huge shout-out to Design! — 公開讚隊友，下次搵幫手特別爽快！」",
+        "exampleEn": "Huge shout-out to Ops for the late-night polish!",
+        "exampleZh": "大力表揚營運組昨晚通宵幫手執靚細節！"
+      },
+      {
+        "id": "v14-03",
+        "rarity": "R",
+        "word": "partner",
+        "pos": "v.",
+        "phonetic": "/ˈpɑːt.nər/",
+        "zhMeaning": "拍檔合作、並肩協作",
+        "cantoneseVibe": "「講 partnering with you 比 working with you 多一份平等尊重！」",
+        "exampleEn": "Really enjoyed partnering with your team on this launch.",
+        "exampleZh": "今次同你哋團隊拍住上搞呢個發佈好愉快。"
+      },
+      {
+        "id": "v14-04",
+        "rarity": "R",
+        "word": "kudos",
+        "pos": "n.",
+        "phonetic": "/ˈkjuː.dɒs/",
+        "zhMeaning": "讚賞、致敬、功勞肯定",
+        "cantoneseVibe": "「Kudos to Ben! — 國際職場超常用嘅簡短暖心讚美詞！」",
+        "exampleEn": "Kudos to everyone who kept the launch running smoothly.",
+        "exampleZh": "為每一位令今次上線順順利利嘅隊友鼓掌！"
+      },
+      {
+        "id": "v14-05",
+        "rarity": "R",
+        "word": "hiccup",
+        "pos": "n.",
+        "phonetic": "/ˈhɪk.ʌp/",
+        "zhMeaning": "小插曲、小波折",
+        "cantoneseVibe": "「zero hiccups = 零蝦碌順利上線，充滿畫面感！」",
+        "exampleEn": "The campaign went live at 9 AM with zero hiccups.",
+        "exampleZh": "活動朝早九點準時上線，全程零蝦碌。"
+      },
+      {
+        "id": "v14-06",
+        "rarity": "R",
+        "word": "breather",
+        "pos": "n.",
+        "phonetic": "/ˈbriː.ðər/",
+        "zhMeaning": "喘息時間、好好歇一歇",
+        "cantoneseVibe": "「忙完大單祝對方 Weekend 抖返夠：well-deserved breather！」",
+        "exampleEn": "Hope you get a well-deserved breather this weekend!",
+        "exampleZh": "希望你今個週末可以好好抖返夠本！"
+      },
+      {
+        "id": "v14-07",
+        "rarity": "SR",
+        "word": "finish line",
+        "pos": "n. phr.",
+        "phonetic": "/ˈfɪn.ɪʃ laɪn/",
+        "zhMeaning": "終點線（引申為完成專案）",
+        "cantoneseVibe": "「get this across the finish line — 齊齊衝過終點線嘅熱血收尾！」",
+        "exampleEn": "Thanks for helping get this project across the finish line.",
+        "exampleZh": "多謝你幫手將呢個專案順利推到終點線。"
+      },
+      {
+        "id": "v14-08",
+        "rarity": "SR",
+        "word": "nail it",
+        "pos": "idiom",
+        "phonetic": "/neɪl ɪt/",
+        "zhMeaning": "完美搞掂、表現極出色",
+        "cantoneseVibe": "「提案大成功！講句 We nailed it! 全組即刻士氣爆棚！」",
+        "exampleEn": "Couldn't have nailed the client pitch without your help.",
+        "exampleZh": "無你幫手，我哋今次客戶提案點可能咁完美！"
+      },
+      {
+        "id": "v14-09",
+        "rarity": "SR",
+        "word": "above and beyond",
+        "pos": "idiom",
+        "phonetic": "/əˈbʌv ænd bɪˈjɒnd/",
+        "zhMeaning": "超額付出、遠超預期",
+        "cantoneseVibe": "「隊友為你兩肋插刀？寫封信讚佢 went above and beyond！」",
+        "exampleEn": "Chloe went above and beyond to proofread the deck overnight.",
+        "exampleZh": "Chloe 超額付出，通宵幫我哋校對好成份簡報。"
+      },
+      {
+        "id": "v14-10",
+        "rarity": "SSR",
+        "word": "give someone their flowers",
+        "pos": "idiom",
+        "phonetic": "/ɡɪv ˈsʌm.wʌn ðeə ˈflaʊ.əz/",
+        "zhMeaning": "公開肯定並讚美某人的貢獻",
+        "cantoneseVibe": "「近年歐美職場爆紅暖心詞！CC 隊友阿頭公開讚佢，人情儲爆分！」",
+        "exampleEn": "Just wanted to give Ben his flowers for saving yesterday's demo.",
+        "exampleZh": "專登想公開讚下 Ben，尋日全靠佢救返場示範！"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d14-1",
+        "rarity": "R",
+        "category": "結案致謝",
+        "phrase": "Huge shout-out to everyone who helped get this across the finish line.",
+        "shortPhrase": "get this across the finish line",
+        "zhMeaning": "大力表揚每一位幫手將個 Project 順利推到終點嘅拍檔",
+        "cantoneseInner": "「終於搞掂收工啦！順手多謝埋成班戰友，下次搵佢哋幫手都好講嘢啲！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Huge shout-out to",
+          "everyone who helped",
+          "get this across",
+          "the finish line."
+        ],
+        "tip": "'get across the finish line'（衝過終點線）畫面感好強，完咗辛苦嘅大 Project 發全組信必用，比乾巴巴寫 'Thank you for your hard work' 溫暖好多。",
+        "email": {
+          "subject": "We're live! 🎉 Autumn Campaign Wrap-up",
+          "highlightText": "Huge shout-out to everyone who helped get this across the finish line",
+          "body": "Hi Team,\n\nThe autumn campaign officially went live at 9 AM with zero hiccups! Huge shout-out to everyone who helped get this across the finish line — especially Design and Ops for the late-night polish.\n\nFirst-day metrics coming your way tomorrow afternoon.\n\nCheers,\nAlex"
+        }
+      },
+      {
+        "id": "d14-2",
+        "rarity": "SR",
+        "category": "結案致謝",
+        "phrase": "Really enjoyed partnering with you on this — looking forward to the next one.",
+        "shortPhrase": "Really enjoyed partnering with you",
+        "zhMeaning": "今次同你合作得好愉快——期待下次再一齊拍住上",
+        "cantoneseInner": "「呢個客／拍檔真係好合作唔麻煩，留句靚尾下次有好嘢再搵你！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Really enjoyed",
+          "partnering with you",
+          "on this —",
+          "looking forward to",
+          "the next one."
+        ],
+        "tip": "用 'partnering with you'（拍檔式合作）取代 'working with you'，多咗一份平起平坐嘅尊重感，對外對客同跨部門收尾都一流。",
+        "email": {
+          "subject": "Wrap-up & final assets — Summer Pop-up",
+          "highlightText": "Really enjoyed partnering with you on this — looking forward to the next one.",
+          "body": "Hi Sophie,\n\nI've archived all final photos and the post-event report in the shared link below. Really enjoyed partnering with you on this — looking forward to the next one.\n\nHope you get a well-deserved breather this weekend!\n\nWarm regards,\nAlex"
+        }
+      },
+      {
+        "id": "d14-3",
+        "rarity": "SSR",
+        "category": "結案致謝",
+        "phrase": "Just wanted to give Ben his flowers — his quick thinking saved us hours yesterday.",
+        "shortPhrase": "give Ben his flowers — saved us hours",
+        "zhMeaning": "專登想公開讚下 Ben——佢尋日轉數夠快，幫我哋慳返幾個鐘",
+        "cantoneseInner": "「神隊友幫咗大忙，特登 CC 埋佢阿頭讚佢一句，職場人情儲爆分！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Just wanted to",
+          "give Ben his flowers —",
+          "his quick thinking",
+          "saved us hours",
+          "yesterday."
+        ],
+        "tip": "'give someone their flowers' 係近年外企超流行嘅暖心講法（意思係「即刻公開讚美／給予應得肯定」）。CC 對方上司發呢類「讚人信」，係職場最頂級嘅人脈投資。",
+        "email": {
+          "subject": "Kudos to Ben for saving the demo! 🌟",
+          "highlightText": "Just wanted to give Ben his flowers — his quick thinking saved us hours yesterday",
+          "body": "Hi Rita (CC'ing Ben),\n\nJust wanted to give Ben his flowers — his quick thinking saved us hours yesterday when the staging database timed out 20 minutes before our client pitch.\n\nThanks again, Ben — couldn't have nailed it without you!\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-32",
+        "sentence": "Huge shout-out to everyone who helped get this across the finish line.",
+        "isSafe": true,
+        "category": "結案致謝",
+        "verdictTag": "高情商收尾",
+        "cantoneseExplain": "充滿團隊凝聚力又唔肉麻，完 Project 發全組信必備佳句！",
+        "betterAlternative": "如果某位同事幫咗特別大忙，記得點名讚埋佢（give them a shout-out）。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-14",
+        "tag": "想約高層傾 15 分鐘",
+        "situation": "你想約隔籬部門總監傾 15 分鐘講下新合作方案，唔想來回發五封信先夾到時間。點開場最好？",
+        "options": [
+          {
+            "text": "Would love 15 minutes to share a quick Q3 co-marketing idea. Would any of these slots work on your end: Tue 10:30 AM, Wed 2:30 PM, or Thu 11 AM HKT?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 一封信即刻約實星期三下晝！",
+            "outcomeDetail": "講明只需要 15 分鐘＋畀埋三個選擇連時區，總監一秒就覆 'Wed 2:30 works'。"
+          },
+          {
+            "text": "Hi, I want to talk to you about an idea. When are you free next week?",
+            "isCorrect": false,
+            "outcomeTitle": "💀 石沉大海 5 日無人覆",
+            "outcomeDetail": "無講清楚講幾耐、講乜主題，仲要對方自己去翻月曆諗時間，忙人九成會放埋一邊唔覆。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Day 15",
+    "date": "2026-12-15",
+    "category": "談判報價",
+    "title": "報價與議價技巧",
+    "subtitle": "傾價錢唔傷和氣必備 10 詞",
+    "icon": "💼",
+    "words": [
+      {
+        "id": "v15-01",
+        "rarity": "R",
+        "word": "quote",
+        "pos": "n. / v.",
+        "phonetic": "/kwəʊt/",
+        "zhMeaning": "報價單、報價",
+        "cantoneseVibe": "「問供應商攞報價單，講 send over a quote 最自然！」",
+        "exampleEn": "Could you send over an updated quote by Thursday?",
+        "exampleZh": "可唔可以喺星期四前發一份最新報價單過嚟？"
+      },
+      {
+        "id": "v15-02",
+        "rarity": "R",
+        "word": "budget cap",
+        "pos": "n. phr.",
+        "phonetic": "/ˈbʌdʒ.ɪt kæp/",
+        "zhMeaning": "預算上限",
+        "cantoneseVibe": "「講明公司嘅 budget cap，等對方識做唔好開天殺價！」",
+        "exampleEn": "Our annual budget cap for this software is HKD 80,000.",
+        "exampleZh": "我哋呢套軟件嘅全年預算上限係港幣八萬。"
+      },
+      {
+        "id": "v15-03",
+        "rarity": "R",
+        "word": "breakdown",
+        "pos": "n.",
+        "phonetic": "/ˈbreɪk.daʊn/",
+        "zhMeaning": "費用明細、細項分拆",
+        "cantoneseVibe": "「對方報個總數嚇死人？叫佢比個 cost breakdown 睇清楚！」",
+        "exampleEn": "Could you share an itemized cost breakdown for the production?",
+        "exampleZh": "可唔可以提供製作費用嘅逐項明細？"
+      },
+      {
+        "id": "v15-04",
+        "rarity": "R",
+        "word": "retainer",
+        "pos": "n.",
+        "phonetic": "/rɪˈteɪ.nər/",
+        "zhMeaning": "長期月費合約、顧問費",
+        "cantoneseVibe": "「同 Agency 簽長期合作叫 monthly retainer，通常可以傾平啲！」",
+        "exampleEn": "We're open to a 12-month retainer if the monthly fee drops 10%.",
+        "exampleZh": "如果月費減一成，我哋好樂意簽十二個月長期合約。"
+      },
+      {
+        "id": "v15-05",
+        "rarity": "R",
+        "word": "renewal",
+        "pos": "n.",
+        "phonetic": "/rɪˈnjuː.əl/",
+        "zhMeaning": "續約、續期",
+        "cantoneseVibe": "「就快到期續約？續約前一個月係講價最好時機！」",
+        "exampleEn": "Ahead of our Q2 renewal, let's review the active user seats.",
+        "exampleZh": "喺第二季續約之前，我哋先覆核一下實際活躍帳號數目。"
+      },
+      {
+        "id": "v15-06",
+        "rarity": "R",
+        "word": "tier",
+        "pos": "n.",
+        "phonetic": "/tɪər/",
+        "zhMeaning": "收費等級、方案級別",
+        "cantoneseVibe": "「SaaS 或供應商報價成日分唔同 pricing tiers！」",
+        "exampleEn": "Which pricing tier includes priority phone support?",
+        "exampleZh": "邊一個收費方案先包優先電話支援？"
+      },
+      {
+        "id": "v15-07",
+        "rarity": "SR",
+        "word": "itemized",
+        "pos": "adj.",
+        "phonetic": "/ˈaɪ.tə.maɪzd/",
+        "zhMeaning": "逐項列明的",
+        "cantoneseVibe": "「叫財務或 Vendor 出 itemized quote，避免隱藏收費！」",
+        "exampleEn": "Finance requires an itemized invoice before releasing payment.",
+        "exampleZh": "財務部批款前需要一張逐項列明明細嘅發票。"
+      },
+      {
+        "id": "v15-08",
+        "rarity": "SR",
+        "word": "waive",
+        "pos": "v.",
+        "phonetic": "/weɪv/",
+        "zhMeaning": "豁免、免除（手續費／設定費）",
+        "cantoneseVibe": "「減唔到月費？問佢可唔可以 waive the setup fee（免設定費）！」",
+        "exampleEn": "Would you be able to waive the setup fee if we sign this week?",
+        "exampleZh": "如果我哋今個星期簽約，可唔可以豁免一次性設定費？"
+      },
+      {
+        "id": "v15-09",
+        "rarity": "SR",
+        "word": "upfront",
+        "pos": "adj. / adv.",
+        "phonetic": "/ˌʌpˈfrʌnt/",
+        "zhMeaning": "預付的、預先講明的",
+        "cantoneseVibe": "「傾價錢最怕臨尾先加收費，問清楚 upfront cost 同可唔可以分期！」",
+        "exampleEn": "Can we split the upfront payment into two installments?",
+        "exampleZh": "我哋可唔可以將預付款項分開兩期繳付？"
+      },
+      {
+        "id": "v15-10",
+        "rarity": "SSR",
+        "word": "wiggle room",
+        "pos": "idiom",
+        "phonetic": "/ˈwɪɡ.əl ruːm/",
+        "zhMeaning": "商量餘地、講價轉圜空間",
+        "cantoneseVibe": "「商務議價神詞！問 'Is there any wiggle room?' 比直接叫減價斯文一百倍！」",
+        "exampleEn": "Is there any wiggle room on pricing if we commit annually?",
+        "exampleZh": "如果我哋承諾簽年約，價錢方面有冇商量空間？"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d15-1",
+        "rarity": "R",
+        "phrase": "Could you share an itemized breakdown so we can review it with Finance?",
+        "shortPhrase": "share an itemized breakdown",
+        "zhMeaning": "可唔可以提供逐項明細，方便我哋同財務部一齊審核？",
+        "cantoneseInner": "「條數點計出嚟貴咁多呀？拆細啲比我睇清楚先！」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Could you share",
+          "an itemized breakdown",
+          "so we can review it",
+          "with Finance?"
+        ],
+        "tip": "把查數責任溫和交畀「財務部流程（review with Finance）」，供應商唔會覺得你針對佢。",
+        "email": {
+          "subject": "Re: Q2 Campaign Production Quote",
+          "highlightText": "Could you share an itemized breakdown so we can review it with Finance?",
+          "body": "Hi Kevin,\n\nThanks for sending over the proposal so promptly. Could you share an itemized breakdown so we can review it with Finance?\n\nOnce we confirm the line items, we'll aim to wrap up approval by Friday.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d15-2",
+        "rarity": "SR",
+        "phrase": "Would you be open to waiving the setup fee if we sign by Friday?",
+        "shortPhrase": "waiving the setup fee if we sign by Friday",
+        "zhMeaning": "如果我哋星期五前簽約，你方唔方便豁免一次性設定費？",
+        "cantoneseInner": "「我爽快今個星期落實簽約，你免咗我筆開戶費雙贏啦！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Would you be open to",
+          "waiving the setup fee",
+          "if we sign",
+          "by Friday?"
+        ],
+        "tip": "談判黃金法則：永遠用「我畀到你嘅好處（快啲簽約）」去換「對方嘅讓步（免設定費）」。",
+        "email": {
+          "subject": "Re: Annual CRM Subscription Renewal",
+          "highlightText": "Would you be open to waiving the setup fee if we sign by Friday?",
+          "body": "Hi Rachel,\n\nThe Pro tier looks like a strong fit for our Macau and HK teams. Would you be open to waiving the setup fee if we sign by Friday?\n\nHappy to jump on a quick call if helpful.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d15-3",
+        "rarity": "SSR",
+        "phrase": "This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?",
+        "shortPhrase": "sits above our cap — any wiggle room?",
+        "zhMeaning": "呢個報價比我哋 Q2 上限高咗少少——如果簽足一年約，有冇商量空間？",
+        "cantoneseInner": "「超出咗我預算少少啦，我同你簽長約，價錢有冇得傾平啲？」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "This sits slightly above",
+          "our Q2 cap —",
+          "is there any wiggle room",
+          "if we commit to",
+          "a 12-month term?"
+        ],
+        "tip": "用 'sits slightly above our cap' 代替 'too expensive'，完全客觀唔傷和氣，成功率極高！",
+        "email": {
+          "subject": "Re: Creative Agency Retainer Proposal",
+          "highlightText": "This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?",
+          "body": "Hi David,\n\nWe really loved the creative direction your team pitched. This sits slightly above our Q2 cap — is there any wiggle room if we commit to a 12-month term?\n\nLooking forward to finding a structure that works for both sides.\n\nWarm regards,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-33",
+        "sentence": "Your quote is way too expensive. Give us 20% off.",
+        "isSafe": false,
+        "category": "談判報價",
+        "verdictTag": "壓價太衝易談崩",
+        "cantoneseExplain": "直接貶低對方貴兼命令減兩成，供應商好易企硬或者偷工減料。",
+        "betterAlternative": "This sits slightly above our budget cap — is there any wiggle room if we adjust the deliverables?"
+      },
+      {
+        "id": "sw-34",
+        "sentence": "Could you share an itemized breakdown so we can align with Finance?",
+        "isSafe": true,
+        "category": "談判報價",
+        "verdictTag": "專業又客觀",
+        "cantoneseExplain": "用財務部審核作為理由要求拆明細，大方得體零火藥味！",
+        "betterAlternative": "順手寫明預計批核時間，對方會更加快覆你。"
+      },
+      {
+        "id": "sw-35",
+        "sentence": "Other vendors are much cheaper than you. Please match their price.",
+        "isSafe": false,
+        "category": "談判報價",
+        "verdictTag": "硬踩對方失大方",
+        "cantoneseExplain": "直接話人哋唔值呢個價容易激嬲合作夥伴，就算勉強接單合作體驗都唔好。",
+        "betterAlternative": "We're comparing two proposals within a tighter budget — would you be open to adjusting the licensing tier?"
+      },
+      {
+        "id": "sw-36",
+        "sentence": "Would you be open to waiving the setup fee if we sign this week?",
+        "isSafe": true,
+        "category": "談判報價",
+        "verdictTag": "雙贏談判神句",
+        "cantoneseExplain": "以「今星期落實簽約」交換豁免設定費，銷售人員最鍾意聽！",
+        "betterAlternative": "月尾或季尾同 SaaS 供應商傾呢招成功率最高！"
+      },
+      {
+        "id": "sw-37",
+        "sentence": "Please revert back your lowest price ASAP.",
+        "isSafe": false,
+        "category": "港式英文地雷",
+        "verdictTag": "中式語病＋太粗魯",
+        "cantoneseExplain": "'revert back' 係典型中式重複語病，加埋 'lowest price ASAP' 似喺街市講價。",
+        "betterAlternative": "Could you share your best revised quote by Thursday afternoon?"
+      },
+      {
+        "id": "sw-38",
+        "sentence": "Looking forward to finding a structure that works for both sides.",
+        "isSafe": true,
+        "category": "談判報價",
+        "verdictTag": "高情商雙贏收尾",
+        "cantoneseExplain": "展現合作誠意同平等夥伴心態，令對方更願意幫你爭取內部折扣。",
+        "betterAlternative": "適合放喺每一封議價 Email 嘅最後一段！"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-27",
+        "tag": "報價高出預算 15%",
+        "situation": "心儀嘅設計公司報價超出你 Q2 預算 15%，但你真心想搵佢哋做。點寫信議價最穩陣？",
+        "options": [
+          {
+            "text": "We loved your pitch, though this sits slightly above our Q2 cap. Is there any wiggle room if we commit to a 12-month term?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 成功拎到 12% 折扣兼贏得好感！",
+            "outcomeDetail": "先肯定專業，再用長約換取空間，供應商爽快答應讓步。"
+          },
+          {
+            "text": "Your price is too expensive. Please cut 15% immediately or we will find another agency.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 對方禮貌拒接，你要臨急重搵供應商",
+            "outcomeDetail": "威脅式壓價會嚇走優質合作夥伴。"
+          }
+        ]
+      },
+      {
+        "id": "sc-28",
+        "tag": "報價單得一個總數",
+        "situation": "外判商發咗份報價單，上面只寫咗一句「活動製作費：MOP 80,000」，完全無寫細項。你點問？",
+        "options": [
+          {
+            "text": "Thanks for sending this over! Could you share an itemized breakdown so we can review it smoothly with Finance?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 半個鐘內收到清清楚楚嘅明細表！",
+            "outcomeDetail": "搬出財務部流程客觀要求拆細項，對方即刻明白兼照做。"
+          },
+          {
+            "text": "Why is it MOP 80,000? Are you overcharging us?",
+            "isCorrect": false,
+            "outcomeTitle": "💀 氣氛即刻變僵，合作未開始就結怨",
+            "outcomeDetail": "未了解細節就質疑對方劏客係商務大忌。"
+          }
+        ]
+      },
+      {
+        "id": "sc-29",
+        "tag": "對方企硬唔減月費",
+        "situation": "軟件商話月費牌價公司規定唔減得，你想再試下爭取其他著數。點開口？",
+        "options": [
+          {
+            "text": "Totally understand on the base rate — would you be open to waiving the one-time setup fee if we sign by Friday?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 幫公司慳返萬幾蚊開戶費！",
+            "outcomeDetail": "唔死拗牌價，靈活轉攻豁免設定費（waive setup fee），雙贏！"
+          },
+          {
+            "text": "No discount means no deal. Please ask your boss again.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 談判破裂，專案被迫延期兩星期",
+            "outcomeDetail": "硬碰硬逼人找老細通常只會令對方更加企硬。"
+          }
+        ]
+      },
+      {
+        "id": "sc-30",
+        "tag": "要一次過預付全額",
+        "situation": "新供應商條款寫明要簽約即付 100% 全額，但公司財務政策唔批一次過預付咁大筆錢。點傾？",
+        "options": [
+          {
+            "text": "Could we split the upfront payment into two installments — 50% upon signing and 50% upon delivery?",
+            "isCorrect": true,
+            "outcomeTitle": "✅ 供應商爽快答應分兩期付款！",
+            "outcomeDetail": "提出具體又公平嘅 50/50 分期方案，財務部即刻批核！"
+          },
+          {
+            "text": "100% upfront is ridiculous. Nobody pays before seeing the work.",
+            "isCorrect": false,
+            "outcomeTitle": "💀 對方覺得你唔信任佢，直接企硬唔讓步",
+            "outcomeDetail": "批評對方條款荒謬只會引起防衛心，唔如直接提出替代方案。"
+          }
+        ]
+      }
+    ]
+  }
+]
