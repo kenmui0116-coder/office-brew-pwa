@@ -2,8 +2,9 @@ name: Daily Sync from Google Sheet & Drive (Office Brew · 返工嘆英文)
 
 on:
   schedule:
-    # Daily sync at 08:15 (Asia/Macau) -> UTC cron "15 0 * * *"
-    - cron: "15 0 * * *"
+    # Twice-daily sync at 09:00 and 13:00 (Asia/Macau, UTC+8)
+    - cron: "0 1 * * *"
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:
