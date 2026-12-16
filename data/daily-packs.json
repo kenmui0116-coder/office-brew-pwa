@@ -3811,5 +3811,328 @@
         ]
       }
     ]
+  },
+  {
+    "day": "Day 16",
+    "date": "",
+    "category": "簡報演講",
+    "title": "簡報開場與 Q&A 拆彈",
+    "subtitle": "上台唔怯場、轉場夠絲滑，被老闆問到口啞點優雅兜底",
+    "icon": "🎤",
+    "words": [
+      {
+        "id": "v16-01",
+        "rarity": "R",
+        "word": "deck",
+        "pos": "n.",
+        "phonetic": "/dek/",
+        "zhMeaning": "簡報投影片（整份 PPT）",
+        "cantoneseVibe": "「外企無人講『my PPT』，個個都講『let me pull up the deck』，一講即刻似足資深顧問！」",
+        "exampleEn": "I'll share the updated deck with everyone right after this session.",
+        "exampleZh": "會議結束後我會立即將最新簡報發給大家。"
+      },
+      {
+        "id": "v16-02",
+        "rarity": "R",
+        "word": "dive into",
+        "pos": "phr. v.",
+        "phonetic": "/daɪv ˈɪntuː/",
+        "zhMeaning": "直接切入（正題／細節）",
+        "cantoneseVibe": "「開場寒暄完想直入主題？講『Let's dive right into the numbers』，乾淨俐落唔拖泥帶水。」",
+        "exampleEn": "Without further ado, let's dive into our Q4 performance highlights.",
+        "exampleZh": "事不宜遲，讓我們直接切入第四季業績重點。"
+      },
+      {
+        "id": "v16-03",
+        "rarity": "R",
+        "word": "keynote",
+        "pos": "n.",
+        "phonetic": "/ˈkiːnəʊt/",
+        "zhMeaning": "主題演講；核心基調",
+        "cantoneseVibe": "「公司 Town Hall 或者大型發布會嘅壓軸演講就叫 keynote，聽到老細要你幫手寫 keynote 就知要打醒十二分精神。」",
+        "exampleEn": "Our VP is delivering the opening keynote at tomorrow's summit.",
+        "exampleZh": "我們的副總裁將在明天的峰會上發表開幕主題演講。"
+      },
+      {
+        "id": "v16-04",
+        "rarity": "R",
+        "word": "segue",
+        "pos": "v./n.",
+        "phonetic": "/ˈseɡweɪ/",
+        "zhMeaning": "自然過渡、流暢轉場",
+        "cantoneseVibe": "「講完 A 部分想駁去 B 部分唔好硬生生講『Next page』，用『That segues nicely into...』全場覺得你好順滑！」",
+        "exampleEn": "That segues nicely into our next topic on customer retention.",
+        "exampleZh": "這正好自然過渡到我們下一個關於客戶留存的主題。"
+      },
+      {
+        "id": "v16-05",
+        "rarity": "R",
+        "word": "hand over",
+        "pos": "phr. v.",
+        "phonetic": "/hænd ˈəʊvə/",
+        "zhMeaning": "交棒、交由（下一位講者）發言",
+        "cantoneseVibe": "「Team presentation 講完自己嗰 part 交波俾拍檔，千祈唔好講『Now is Amy's turn』咁似小學雞，講『I'll hand it over to Amy』先專業。」",
+        "exampleEn": "I'll now hand over to Marcus to walk you through the product demo.",
+        "exampleZh": "現在我將時間交給 Marcus，由他為大家示範產品。"
+      },
+      {
+        "id": "v16-06",
+        "rarity": "R",
+        "word": "circle back",
+        "pos": "phr. v.",
+        "phonetic": "/ˈsɜːkl bæk/",
+        "zhMeaning": "稍後再跟進／回頭再答覆",
+        "cantoneseVibe": "「Q&A 俾人問到一啲手頭上無數據嘅刁鑽問題，唔好死撐亂噏，講句『Let me circle back to you on that』即刻全身而退！」",
+        "exampleEn": "Great question — let me double-check the exact figures and circle back to you by tomorrow.",
+        "exampleZh": "好問題——讓我再核實一下準確數字，明天再向你跟進答覆。"
+      },
+      {
+        "id": "v16-07",
+        "rarity": "SR",
+        "word": "unpack",
+        "pos": "v.",
+        "phonetic": "/ʌnˈpæk/",
+        "zhMeaning": "逐層拆解、深入剖析（複雜概念）",
+        "cantoneseVibe": "「見到一張密密麻麻嘅數據圖表，講『Let's unpack what these numbers actually mean』，即刻有種抽絲剝繭嘅專業氣場。」",
+        "exampleEn": "There's a lot on this slide, so let's unpack the three main drivers behind the surge.",
+        "exampleZh": "這張投影片資訊量較多，讓我們逐一拆解這次增長背後的三大動力。"
+      },
+      {
+        "id": "v16-08",
+        "rarity": "SR",
+        "word": "gloss over",
+        "pos": "phr. v.",
+        "phonetic": "/ɡlɒs ˈəʊvə/",
+        "zhMeaning": "輕描淡寫帶過、敷衍略過",
+        "cantoneseVibe": "「做簡報最忌對住壞消息『gloss over』，老細一定追問；反而主動講『I don't want to gloss over the risks』會令你顯得好誠懇。」",
+        "exampleEn": "I don't want to gloss over the challenges we faced during the migration.",
+        "exampleZh": "我不想輕描淡寫帶過我們在系統遷移期間遇到的挑戰。"
+      },
+      {
+        "id": "v16-09",
+        "rarity": "SR",
+        "word": "off the top of my head",
+        "pos": "idiom",
+        "phonetic": "/ɒf ðə tɒp əv maɪ hed/",
+        "zhMeaning": "憑記憶即時回答、手頭無資料下粗略估計",
+        "cantoneseVibe": "「Q&A 突襲問到冷門數字，加個安全氣袋『Off the top of my head, it's around 15%, though I'll verify after the call』，錯咗都有下台階！」",
+        "exampleEn": "Off the top of my head, the conversion rate was around 12%, but I'll confirm the exact figure.",
+        "exampleZh": "憑印象轉化率大約是 12%，不過我稍後會再確認準確數字。"
+      },
+      {
+        "id": "v16-10",
+        "rarity": "SSR",
+        "word": "put someone on the spot",
+        "pos": "idiom",
+        "phonetic": "/pʊt ˈsʌmwʌn ɒn ðə spɒt/",
+        "zhMeaning": "當眾逼人表態／令人難堪地即時作答",
+        "cantoneseVibe": "「老細喺幾十人面前突然點名問你意見，或者你想客氣咁問人之前加句『I don't mean to put you on the spot, but...』，高情商保命神句！」",
+        "exampleEn": "I don't mean to put you on the spot, Sarah, but do you have an early read on the Q1 budget?",
+        "exampleZh": "Sarah，我無意當眾為難你，但你對第一季預算有初步看法嗎？"
+      }
+    ],
+    "emails": [
+      {
+        "id": "d16-1",
+        "rarity": "R",
+        "phrase": "Sharing the deck from today's presentation along with a quick summary of what we covered.",
+        "shortPhrase": "Sharing the deck from today's presentation.",
+        "zhMeaning": "附上今天簡報的投影片及重點摘要。",
+        "cantoneseVibe": "「做完 Presentation 趁大家仲有記憶即刻 send deck，順手幫自己留個專業紀錄。」",
+        "tone": "中性專業",
+        "scrambleChunks": [
+          "Sharing the deck",
+          "from today's presentation",
+          "along with",
+          "a quick summary",
+          "of what we covered."
+        ],
+        "tip": "記住講 deck 唔好講 PPT file；如果份檔好大，最好放雲端連結並確認開咗權限。",
+        "email": {
+          "subject": "Deck & Key Takeaways: Q4 Marketing Review",
+          "highlightText": "Sharing the deck from today's presentation along with a quick summary of what we covered.",
+          "body": "Hi Team,\n\nThanks everyone for joining and for the great discussion earlier.\n\nSharing the deck from today's presentation along with a quick summary of what we covered. As discussed, our primary focus for next month will be optimizing the onboarding flow.\n\nPlease feel free to drop any further questions in the thread.\n\nBest,\nAlex"
+        }
+      },
+      {
+        "id": "d16-2",
+        "rarity": "SR",
+        "phrase": "Thanks for raising that point during Q&A — I've checked with the data team and wanted to circle back with the exact breakdown.",
+        "shortPhrase": "Wanted to circle back with the exact breakdown.",
+        "zhMeaning": "感謝你在 Q&A 環節提出這一點——我已向數據團隊核實，現回覆詳細分項數據。",
+        "cantoneseVibe": "「上台唔識答唔緊要，最緊要散會後真係有跟進，呢封信一寄出即刻加晒分！」",
+        "tone": "溫和",
+        "scrambleChunks": [
+          "Thanks for raising that point",
+          "during Q&A —",
+          "I've checked with the data team",
+          "and wanted to circle back",
+          "with the exact breakdown."
+        ],
+        "tip": "同一個 email thread 入面用「circle back」回應會上未答到嘅問題，最能體現你做事有交帶。",
+        "email": {
+          "subject": "Follow-up from today's product briefing",
+          "highlightText": "Thanks for raising that point during Q&A — I've checked with the data team and wanted to circle back with the exact breakdown.",
+          "body": "Hi Rachel,\n\nThanks for raising that point during Q&A — I've checked with the data team and wanted to circle back with the exact breakdown.\n\nAcross the APAC region, mobile traffic accounted for 68% of total sign-ups in November, up 9% month-on-month.\n\nLet me know if you need any further detail for your regional report.\n\nBest regards,\nAlex"
+        }
+      },
+      {
+        "id": "d16-3",
+        "rarity": "SSR",
+        "phrase": "Rather than taking up everyone's time on the broader call, let's take this offline so we can dig into the technical specifics directly.",
+        "shortPhrase": "Let's take this offline to dig into specifics.",
+        "zhMeaning": "為免佔用全體與會者的時間，我們會後私下再深入討論技術細節吧。",
+        "cantoneseVibe": "「Q&A 遇到有同事死纏爛打問啲超冷門技術細節，用呢句『take this offline』禮貌截停，全場多謝你！」",
+        "tone": "堅定企硬",
+        "scrambleChunks": [
+          "Rather than taking up",
+          "everyone's time",
+          "on the broader call,",
+          "let's take this offline",
+          "so we can dig into",
+          "the technical specifics directly."
+        ],
+        "tip": "「take this offline」唔係叫人真係斷網，而係「會後我哋兩個私下傾」，係主持會議同 Q&A 控場必學嘅高情商拆彈句。",
+        "email": {
+          "subject": "Technical follow-up: API migration timeline",
+          "highlightText": "Rather than taking up everyone's time on the broader call, let's take this offline so we can dig into the technical specifics directly.",
+          "body": "Hi Kevin,\n\nAppreciate your thorough questions during this morning's review.\n\nRather than taking up everyone's time on the broader call, let's take this offline so we can dig into the technical specifics directly. Are you free for a quick 15-minute chat at 3:00 PM today?\n\nBest,\nAlex"
+        }
+      }
+    ],
+    "sweeper": [
+      {
+        "id": "sw-39",
+        "sentence": "Today I will present my PPT to all of you, please listen carefully.",
+        "isSafe": false,
+        "category": "中式開場",
+        "verdictTag": "教科書腔踩雷",
+        "cantoneseExplain": "一開口講「present my PPT」同「listen carefully」好似小學老師訓話，外企聽落會覺得好生硬。",
+        "betterAlternative": "Thanks everyone for joining — today I'll walk you through our Q4 deck."
+      },
+      {
+        "id": "sw-40",
+        "sentence": "I don't know the answer, you can ask Finance yourself.",
+        "isSafe": false,
+        "category": "Q&A 推卸責任",
+        "verdictTag": "態度生硬地雷",
+        "cantoneseExplain": "喺大會 Q&A 直接話唔知仲叫人自己去問，會令老闆同客戶覺得你毫無準備又推卸責任。",
+        "betterAlternative": "I don't have the exact figures handy right now, so let me check with Finance and circle back to you."
+      },
+      {
+        "id": "sw-41",
+        "sentence": "Next page, next page, time is running out so I speak faster.",
+        "isSafe": false,
+        "category": "轉場失控",
+        "verdictTag": "慌張失禮地雷",
+        "cantoneseExplain": "狂叫「Next page」再話自己要講快啲，只會暴露你時間管理失控，令聽眾更加唔想聽。",
+        "betterAlternative": "Mindful of time, I'll jump straight to the key takeaways on Slide 8."
+      },
+      {
+        "id": "sw-42",
+        "sentence": "That segues nicely into our next pillar — customer onboarding.",
+        "isSafe": true,
+        "category": "絲滑轉場",
+        "verdictTag": "地道流暢表達",
+        "cantoneseExplain": "用「segue into」自然連接上下部分，語氣從容專業，完全係外企高管簡報水準。",
+        "betterAlternative": "完全得體，可以直接喺簡報轉場時使用！"
+      },
+      {
+        "id": "sw-43",
+        "sentence": "Off the top of my head, it's around 20%, though I'll verify that right after the session.",
+        "isSafe": true,
+        "category": "Q&A 安全兜底",
+        "verdictTag": "高情商保命句",
+        "cantoneseExplain": "先講「off the top of my head」表明係粗略記憶，再補句會後核實，既展現反應快又留足後路。",
+        "betterAlternative": "完全得體，Q&A 被突襲問數字時必用！"
+      },
+      {
+        "id": "sw-44",
+        "sentence": "Before we wrap up, I'd love to open the floor for any questions.",
+        "isSafe": true,
+        "category": "開放發問",
+        "verdictTag": "標準會議主持",
+        "cantoneseExplain": "「open the floor for questions」係地道邀請全場發問嘅講法，比問「Any question?」大方得多。",
+        "betterAlternative": "完全得體，適合用於簡報結尾正式進入 Q&A 環節。"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sc-31",
+        "tag": "Q&A 突襲",
+        "situation": "簡報去到 Q&A 環節，隔離部門總監突然問一條超尖銳嘅系統架構細節，全場望住你，而個問題其實唔關你負責嗰 part 事，你會點答？",
+        "options": [
+          {
+            "text": "「Great question — rather than taking up everyone's time here, let's take this offline with our tech lead after the call.」",
+            "isCorrect": true,
+            "outcomeTitle": "成功拆彈兼控場！",
+            "outcomeDetail": "既肯定對方問題，又保住會議節奏唔會離題，仲順理成章拉埋技術負責人一齊跟進，全場高層對你刮目相看。"
+          },
+          {
+            "text": "「Sorry, this is not my job scope, please ask the IT guy sitting over there.」",
+            "isCorrect": false,
+            "outcomeTitle": "當眾卸膊大扣分！",
+            "outcomeDetail": "喺眾人面前直接推波俾 IT 同事，即時得罪隔離部門，老闆亦會覺得你缺乏團隊大局觀。"
+          }
+        ]
+      },
+      {
+        "id": "sc-32",
+        "tag": "時間唔夠",
+        "situation": "前面講者超時，輪到你上台時原本 15 分鐘嘅簡報只剩 5 分鐘，成份 Deck 有 18 張 Slide，點算好？",
+        "options": [
+          {
+            "text": "「Mindful of the clock, I'll skip the background slides and jump straight to our core recommendations.」",
+            "isCorrect": true,
+            "outcomeTitle": "果斷聚焦贏掌聲！",
+            "outcomeDetail": "主動體諒大家時間、直接跳去核心結論，展現極強嘅商業判斷力同應變能力。"
+          },
+          {
+            "text": "每張 Slide 照讀如儀，用兩倍語速狂飆，最後超時 10 分鐘先講完。",
+            "isCorrect": false,
+            "outcomeTitle": "全場靈魂出竅！",
+            "outcomeDetail": "聽眾根本吸收唔到重點，仲要拖延後面議程，大家只會記得你超時而唔記得你講過乜。"
+          }
+        ]
+      },
+      {
+        "id": "sc-33",
+        "tag": "數字答唔出",
+        "situation": "老闆喺 Q&A 突然問：「上個月澳門區新客嘅留存率係幾多？」你一時記唔起準確小數點，你會點回應？",
+        "options": [
+          {
+            "text": "「Off the top of my head, it's roughly 74%, though let me confirm the exact figure and circle back right after this.」",
+            "isCorrect": true,
+            "outcomeTitle": "穩陣得體有交帶！",
+            "outcomeDetail": "先俾出大約範圍顯示你對業務有概念，同時講明會後核實回覆，誠實又可靠。"
+          },
+          {
+            "text": "隨口亂吹一個「85%」頂住先，諗住老闆散會後應該唔會再查。",
+            "isCorrect": false,
+            "outcomeTitle": "埋下計時炸彈！",
+            "outcomeDetail": "散會後財務部一對數即刻穿煲，誠信大打折扣，仲難補鑊。"
+          }
+        ]
+      },
+      {
+        "id": "sc-34",
+        "tag": "交棒拍檔",
+        "situation": "你講完市場分析部分，準備將簡報交棒俾拍檔 Ben 示範產品 Demo，點講最自然？",
+        "options": [
+          {
+            "text": "「That covers the market landscape — I'll now hand it over to Ben to walk you through the live demo.」",
+            "isCorrect": true,
+            "outcomeTitle": "無縫銜接超專業！",
+            "outcomeDetail": "先用一句總結自己部分，再用「hand it over to...」順暢交棒，整個團隊配合度滿分。"
+          },
+          {
+            "text": "講完最後一隻字直接企定定望住 Ben，細細聲講：「到你喇。」",
+            "isCorrect": false,
+            "outcomeTitle": "空氣突然安靜 5 秒！",
+            "outcomeDetail": "線上線下聽眾以為網絡斷線或者簡報卡住，氣氛瞬間變得極度尷尬。"
+          }
+        ]
+      }
+    ]
   }
 ]
